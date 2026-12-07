@@ -5,6 +5,8 @@ import { listaAEnlace, enlaceALista } from './enlace.js';
 
 const KEY = 'compras.v1';
 const PASAJE = 500; // pasaje de bus aproximado: evita mandarla a 2 súper por ahorrar unos colones
+const DE_SIEMPRE = 'Maxi Palí'; // el de Palmares (Cruz Roja 100 m N): sin pasaje
+const pasajeDe = nombre => nombre === DE_SIEMPRE ? 0 : PASAJE;
 const TIENDAS = ['Pali', 'CoopePalmares', 'Compre Bien', 'Los Chinos de Carranza', 'Masxmenos'];
 const $ = sel => document.querySelector(sel);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -33,7 +35,7 @@ async function iniciar() {
     if (!cat) { document.querySelector('main').innerHTML = '<p class="card aviso">Abra la app con internet la primera vez para preparar la lista.</p>'; return; }
     s = {
       v: 1,
-      tiendas: TIENDAS.map(nombre => ({ id: uid(), nombre, costoViaje: nombre === 'Pali' ? 0 : PASAJE })), // Pali de Palmares: el de siempre
+      tiendas: TIENDAS.map(nombre => ({ id: uid(), nombre, costoViaje: pasajeDe(nombre) })),
       productos: cat.map(p => ({ id: uid(), ...p })),
       precios: [], lista: [],
       ajustes: { presupuesto: null, periodo: 'quincena' },
@@ -41,8 +43,13 @@ async function iniciar() {
     localStorage.setItem(KEY, JSON.stringify(s));
   }
   s.historial ??= [];
-  // Una sola vez para quien ya tenía la app: Pali en ₡0 si nadie le cambió el pasaje.
-  if (!s.paliCero) { const p = tiendaPorNombre('Pali'); if (p?.costoViaje === PASAJE) p.costoViaje = 0; s.paliCero = true; }
+  // Una sola vez para quien ya tenía la app: Maxi Palí en ₡0 y Pali de vuelta a ₡500, si nadie los cambió.
+  if (!s.maxiCero) {
+    const m = tiendaPorNombre(DE_SIEMPRE), p = tiendaPorNombre('Pali');
+    if (m?.costoViaje === PASAJE) m.costoViaje = 0;
+    if (s.paliCero && p?.costoViaje === 0) p.costoViaje = PASAJE;
+    delete s.paliCero; s.maxiCero = true;
+  }
   navigator.storage?.persist?.();
   fetch('catalogo.json').then(r => r.json()).then(mezclarCatalogo).catch(() => {});
   recibirLista();
@@ -55,7 +62,7 @@ async function iniciar() {
     for (const nombre of new Set(j.precios.map(p => p.tienda))) {
       if (s.webVistas.includes(nombre)) continue; // si el usuario la borró, no volver a agregarla
       s.webVistas.push(nombre);
-      if (!tiendaPorNombre(nombre)) s.tiendas.push({ id: uid(), nombre, costoViaje: PASAJE });
+      if (!tiendaPorNombre(nombre)) s.tiendas.push({ id: uid(), nombre, costoViaje: pasajeDe(nombre) });
     }
     guardar();
   }).catch(() => {});
