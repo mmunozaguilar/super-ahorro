@@ -33,7 +33,7 @@ async function iniciar() {
     if (!cat) { document.querySelector('main').innerHTML = '<p class="card aviso">Abra la app con internet la primera vez para preparar la lista.</p>'; return; }
     s = {
       v: 1,
-      tiendas: TIENDAS.map(nombre => ({ id: uid(), nombre, costoViaje: PASAJE })),
+      tiendas: TIENDAS.map(nombre => ({ id: uid(), nombre, costoViaje: nombre === 'Pali' ? 0 : PASAJE })), // Pali de Palmares: el de siempre
       productos: cat.map(p => ({ id: uid(), ...p })),
       precios: [], lista: [],
       ajustes: { presupuesto: null, periodo: 'quincena' },
@@ -41,6 +41,8 @@ async function iniciar() {
     localStorage.setItem(KEY, JSON.stringify(s));
   }
   s.historial ??= [];
+  // Una sola vez para quien ya tenía la app: Pali en ₡0 si nadie le cambió el pasaje.
+  if (!s.paliCero) { const p = tiendaPorNombre('Pali'); if (p?.costoViaje === PASAJE) p.costoViaje = 0; s.paliCero = true; }
   navigator.storage?.persist?.();
   fetch('catalogo.json').then(r => r.json()).then(mezclarCatalogo).catch(() => {});
   recibirLista();
