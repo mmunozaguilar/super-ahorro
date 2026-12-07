@@ -1,6 +1,6 @@
 import { optimizar, preciosVigentes } from './optimizador.js';
 import { leerTiquete, adivinarProducto, normalizar } from './tiquete.js';
-import { sugerir } from './sugerencias.js';
+import { sugerir, buscarProductos } from './sugerencias.js';
 import { listaAEnlace, enlaceALista } from './enlace.js';
 
 const KEY = 'compras.v1';
@@ -19,7 +19,10 @@ let s;
 function cargar() {
   try { return JSON.parse(localStorage.getItem(KEY)); } catch { return null; }
 }
+const PASILLOS = ['Frutas y verduras', 'Carnes', 'Lácteos', 'Panadería', 'Granos', 'Despensa', 'Bebidas', 'Limpieza', 'Higiene'];
+const pasillo = i => { const k = PASILLOS.indexOf(prod(i.productoId)?.categoria); return k < 0 ? 99 : k; };
 function guardar() {
+  s.lista.sort((a, b) => pasillo(a) - pasillo(b)); // en el orden en que se recorre el súper
   localStorage.setItem(KEY, JSON.stringify(s));
   render();
 }
@@ -39,6 +42,7 @@ async function iniciar() {
   }
   s.historial ??= [];
   navigator.storage?.persist?.();
+  fetch('catalogo.json').then(r => r.json()).then(mezclarCatalogo).catch(() => {});
   recibirLista();
   render();
   // Precios en línea (los baja a diario GitHub Actions); sin internet se usa la copia en caché o nada.
@@ -65,6 +69,17 @@ function recibirLista() {
 }
 const enlaceLista = () => location.origin + location.pathname + listaAEnlace(s.lista.map(i => ({ ...i, nombre: prod(i.productoId).nombre, unidad: prod(i.productoId).unidad })));
 
+// Productos nuevos del catálogo, emoji y sinónimos; no toca lo que ella cambió (unidad, prioridad).
+function mezclarCatalogo(cat) {
+  for (const c of cat) {
+    const p = porNombre(c.nombre);
+    if (p) Object.assign(p, { emoji: c.emoji, alias: c.alias, categoria: p.categoria === 'Otros' ? c.categoria : p.categoria });
+    else s.productos.push({ id: uid(), ...c });
+  }
+  guardar();
+}
+addEventListener('hashchange', () => { recibirLista(); guardar(); }); // enlace tocado con la app ya abierta
+
 let web = null;
 const tiendaPorNombre = n => s.tiendas.find(t => t.nombre.toLowerCase() === n.toLowerCase());
 // Precios propios + en línea. Los propios van después: con la misma fecha, ganan.
@@ -78,7 +93,7 @@ function todosPrecios() {
 
 const prod = id => s.productos.find(p => p.id === id);
 const tienda = id => s.tiendas.find(t => t.id === id);
-const porNombre = n => s.productos.find(p => p.nombre.toLowerCase() === n.trim().toLowerCase());
+const porNombre = n => s.productos.find(p => normalizar(p.nombre) === normalizar(n)); // "platano" = "Plátano"
 
 // Busca el producto por nombre o lo crea con la unidad elegida.
 function asegurarProducto(nombre, unidad) {
@@ -96,6 +111,7 @@ function render() {
 }
 
 const cap = x => x.charAt(0).toUpperCase() + x.slice(1);
+const nomE = p => `${p.emoji ? `<span class="emo" aria-hidden="true">${p.emoji}</span>` : ''}${esc(cap(p.nombre))}`;
 const UNI = { kg: ['kg', 'kg'], L: ['litro', 'litros'], u: ['unidad', 'unidades'] };
 const cantTxt = (c, unidad) => `${String(c).replace('.', ',')} ${(UNI[unidad] ?? [unidad, unidad])[c == 1 ? 0 : 1]}`;
 const paso = unidad => unidad === 'u' ? 1 : 0.5;
@@ -119,7 +135,7 @@ function renderLista() {
   if (quitado) $('#deshacer-aviso').innerHTML = `Quitó ${esc(prod(quitado.item.productoId).nombre)}. <button id="deshacer" class="btn btn-suave" style="flex:0 0 auto;min-height:52px;padding:0 18px;margin-left:auto">↩ Deshacer</button>`;
   $('#items').innerHTML = s.lista.map((i, k) => {
     const p = prod(i.productoId);
-    return `<li><span class="nom">${esc(cap(p.nombre))}${i.prioridad === 3 ? ' <small class="tag">si alcanza</small>' : ''}</span>
+    return `<li><span class="nom">${nomE(p)}${i.prioridad === 3 ? ' <small class="tag">si alcanza</small>' : ''}</span>
       <span class="cant"><button data-menos="${k}" aria-label="Menos ${esc(p.nombre)}">−</button>
       <b>${cantTxt(i.cantidad, p.unidad)}</b>
       <button data-mas="${k}" aria-label="Más ${esc(p.nombre)}">+</button></span>
@@ -128,9 +144,10 @@ function renderLista() {
 
   sugeridas = sugerir({ historial: s.historial, productos: s.productos, lista: s.lista, max: 12 });
   $('#sugerencias').hidden = vacia || !sugeridas.length;
-  $('#chips').innerHTML = sugeridas.map((x, k) => `<button data-sug="${k}">+ ${esc(cap(prod(x.productoId).nombre))} · ${cantTxt(x.cantidad, prod(x.productoId).unidad)}</button>`).join('');
+  $('#chips').innerHTML = sugeridas.map((x, k) => `<button data-sug="${k}">+ ${nomE(prod(x.productoId))} · ${cantTxt(x.cantidad, prod(x.productoId).unidad)}</button>`).join('');
 
   $('#bloque-resultado').hidden = vacia;
+  $('#barra-enviar').hidden = vacia;
   if (vacia) return;
   const { precios, r } = calcular();
   const pres = s.ajustes.presupuesto;
@@ -141,9 +158,13 @@ function renderLista() {
     if (pres != null) h += `<p class="${gasto <= pres ? 'ok' : 'mal'}">${gasto <= pres ? `Le sobran ${col(pres - gasto)} de sus ${col(pres)}` : `Se pasa por ${col(gasto - pres)}`}</p>`;
     if (r.viaje) h += `<p class="sub">Incluye ${col(r.viaje)} de pasajes</p>`;
     for (const t of r.tiendas) {
-      const items = r.asignacion.filter(a => a.tiendaId === t);
-      h += `<h3>🏪 ${esc(tienda(t).nombre)} <small>${col(items.reduce((x, a) => x + a.costo, 0))}</small></h3><ul class="compra">` +
-        items.map(a => `<li>${esc(cap(prod(a.productoId).nombre))} <small>${cantTxt(a.cantidad, prod(a.productoId).unidad)}</small><span>${col(a.costo)}</span></li>`).join('') + '</ul>';
+      const hecho = a => s.lista.find(i => i.productoId === a.productoId)?.hecho;
+      const items = r.asignacion.filter(a => a.tiendaId === t).sort((a, b) => !!hecho(a) - !!hecho(b));
+      const faltan = items.filter(a => !hecho(a)).length;
+      h += `<h3>🏪 ${esc(tienda(t).nombre)} <small>${col(items.reduce((x, a) => x + a.costo, 0))}</small></h3>
+        <p class="sub" style="margin:0 0 6px">${faltan ? `Faltan ${faltan} de ${items.length} · toque lo que ya echó al carrito` : '✅ Todo listo en esta tienda'}</p><ul class="compra">` +
+        items.map(a => `<li><button class="marca${hecho(a) ? ' hecho' : ''}" data-marcar="${a.productoId}" aria-pressed="${!!hecho(a)}">
+          <span class="caja" aria-hidden="true">${hecho(a) ? '✅' : '⬜'}</span><span class="nom">${nomE(prod(a.productoId))} <small>${cantTxt(a.cantidad, prod(a.productoId).unidad)}</small></span><span class="precio">${col(a.costo)}</span></button></li>`).join('') + '</ul>';
     }
     // Ahorro frente a comprar todo en la mejor tienda sola.
     const sola = s.tiendas.map(t => optimizar({ tiendas: [t], precios, lista: s.lista }))
@@ -171,7 +192,7 @@ const pc = n => '¢' + String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.
 async function crearPDF() {
   const { jsPDF } = await import(JSPDF);
   const { r } = calcular();
-  const doc = new jsPDF({ unit: 'mm', format: 'a4' });
+  const doc = new jsPDF({ unit: 'mm', format: [148, 297] }); // ancho A5: en el teléfono se lee sin zoom
   const pres = s.ajustes.presupuesto, gasto = r.total + r.viaje;
   let y = 18;
   const linea = (txt, { size = 13, bold = false, precio = null, casilla = false, sangria = 0 } = {}) => {
@@ -179,7 +200,7 @@ async function crearPDF() {
     doc.setFont('helvetica', bold ? 'bold' : 'normal').setFontSize(size);
     if (casilla) doc.rect(15 + sangria, y - 4, 4.5, 4.5);
     doc.text(txt, 15 + sangria + (casilla ? 8 : 0), y);
-    if (precio != null) doc.text(precio, 195, y, { align: 'right' });
+    if (precio != null) doc.text(precio, 133, y, { align: 'right' });
     y += size * 0.5 + 2;
   };
   const fecha = new Date().toLocaleDateString('es-CR', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -195,7 +216,7 @@ async function crearPDF() {
   }
   const otros = [...r.faltantes, ...r.sinPrecio];
   if (otros.length) {
-    linea('Comprar donde convenga (sin precio todavía)', { size: 16, bold: true });
+    linea('Sin precio: donde convenga', { size: 16, bold: true });
     for (const i of otros) linea(`${cap(prod(i.productoId).nombre)} — ${cantTxt(i.cantidad, prod(i.productoId).unidad)}`, { casilla: true, sangria: 2 });
     y += 3;
   }
@@ -266,7 +287,12 @@ for (const [inp, uni, pri] of [['#prod-lista', '#uni-lista', '#pri-lista'], ['#p
 
 $('#form-lista').addEventListener('submit', e => {
   e.preventDefault();
-  const p = asegurarProducto($('#prod-lista').value, $('#uni-lista').value);
+  agregar(asegurarProducto($('#prod-lista').value, $('#uni-lista').value));
+  e.target.reset();
+  $('#resultados-busqueda').innerHTML = '';
+  document.activeElement?.blur(); // cierra el teclado para que vea la lista
+});
+function agregar(p) {
   const ultima = [...s.historial].reverse().flatMap(c => c.items).find(i => i.productoId === p.id);
   const ya = s.lista.find(i => i.productoId === p.id);
   const c = num($('#cant-lista').value);
@@ -275,9 +301,11 @@ $('#form-lista').addEventListener('submit', e => {
   const prioridad = $('#pri-lista').closest('details').open ? Number($('#pri-lista').value) : ya?.prioridad ?? 2;
   ya ? Object.assign(ya, { cantidad, prioridad }) : s.lista.push({ productoId: p.id, cantidad, prioridad });
   quitado = null;
-  e.target.reset();
   guardar();
-  document.activeElement?.blur(); // cierra el teclado para que vea la lista
+}
+$('#prod-lista').addEventListener('input', e => {
+  $('#resultados-busqueda').innerHTML = buscarProductos(e.target.value, s.productos)
+    .map(p => `<button type="button" data-elegir="${p.id}">+ ${nomE(p)}</button>`).join('');
 });
 
 $('#form-precio').addEventListener('submit', e => {
@@ -320,10 +348,16 @@ document.addEventListener('click', e => {
   else if (e.target.id === 'llenar') quitado = null, s.lista.push(...sugerir({ historial: s.historial, productos: s.productos, lista: s.lista, max: 60 }));
   else if (e.target.id === 'enviar-pdf') return enviarPDF(e.target);
   else if (e.target.id === 'deshacer') { if (!s.lista.some(i => i.productoId === quitado.item.productoId)) s.lista.splice(quitado.k, 0, quitado.item); quitado = null; }
+  else if (d.marcar) { const i = s.lista.find(x => x.productoId === d.marcar); i.hecho = !i.hecho; }
+  else if (d.elegir) { agregar(prod(d.elegir)); $('#form-lista').reset(); $('#resultados-busqueda').innerHTML = ''; document.activeElement?.blur(); }
   else if (e.target.id === 'ya-compre') {
-    if (!confirm('¿Ya hizo la compra? Se guarda en su historial y la lista queda limpia para la próxima vez.')) return;
-    s.historial.push({ fecha: hoy(), total: Number(d.total) || 0, items: s.lista.map(({ productoId, cantidad, prioridad }) => ({ productoId, cantidad, prioridad })) });
-    s.lista = [];
+    // Si marcaron cosas en la tienda, se guarda solo lo comprado y lo demás queda para después.
+    const marcados = s.lista.filter(i => i.hecho), comprados = marcados.length ? marcados : s.lista;
+    if (!confirm(marcados.length && marcados.length < s.lista.length
+      ? `¿Ya se hizo la compra? Se guardan las ${marcados.length} cosas marcadas; las otras ${s.lista.length - marcados.length} quedan en la lista.`
+      : '¿Ya se hizo la compra? Se guarda en su historial y la lista queda limpia para la próxima vez.')) return;
+    s.historial.push({ fecha: hoy(), total: Number(d.total) || 0, items: comprados.map(({ productoId, cantidad, prioridad }) => ({ productoId, cantidad, prioridad })) });
+    s.lista = s.lista.filter(i => !comprados.includes(i));
     quitado = null;
     mensaje = '✅ ¡Listo! Su compra quedó guardada. La próxima lista se arma con lo que compró.';
     scrollTo(0, 0);

@@ -38,3 +38,20 @@ test('redondeo amable', () => {
   assert.equal(redondear(0.1, 'L'), 0.5);
   assert.equal(redondear(0.2, 'u'), 1);
 });
+
+test('buscador: plural, tildes y sinónimos', async () => {
+  const { buscarProductos } = await import('./sugerencias.js');
+  const ps = [
+    { id: 1, nombre: 'queso fresco', prioridad: 2 },
+    { id: 2, nombre: 'frescos de paquete', alias: 'fresco en polvo, tang, zuko', prioridad: 2 },
+    { id: 3, nombre: 'plátano', prioridad: 1 },
+    { id: 4, nombre: 'frijoles negros', prioridad: 1 },
+  ];
+  const ids = q => buscarProductos(q, ps).map(p => p.id);
+  assert.deepEqual(ids('frescos de paquete'), [2]);
+  assert.deepEqual(ids('zuko'), [2]);
+  assert.deepEqual(ids('fresco').sort(), [1, 2]);
+  assert.deepEqual(ids('platano'), [3]);
+  assert.deepEqual(ids('frijol negro'), [4]);
+  assert.deepEqual(ids('de'), []);
+});

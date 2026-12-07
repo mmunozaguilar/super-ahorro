@@ -18,7 +18,7 @@ const pega = (a, b) => { const k = Math.min(4, a.length, b.length); return k >= 
 
 // Entre los resultados de búsqueda, elige la opción más barata por kg/L/u que de verdad sea ese producto.
 export function elegir(cat, resultados) {
-  const ws = normalizar(cat.nombre).split(' ').filter(w => w.length >= 3);
+  const ws = normalizar(cat.coincide ?? cat.nombre).split(' ').filter(w => w.length >= 3);
   let mejor = null;
   for (const r of resultados) {
     if (!(r.precio > 0) || !(r.disponible > 0)) continue;
@@ -29,7 +29,8 @@ export function elegir(cat, resultados) {
     // Frescos: solo de la sección de frutas y verduras (evita "papas tostadas", "jugo de tomate").
     if (cat.categoria === 'Frutas y verduras' && !/frutas y verduras/i.test(r.categorias ?? '')) continue;
     // Lo que se vende por peso (measurementUnit kg) trae el precio por kg; si no, el tamaño sale del nombre o "unidad" = 1.
-    const t = r.porKg ? { tamano: 1, unidad: 'kg' } : tamanoDe(r.nombre) ?? (pals.includes('UNIDAD') ? { tamano: 1, unidad: 'u' } : null);
+    // cadaUno: se cuenta por paquete/lata/sobre aunque el nombre traiga gramos.
+    const t = cat.cadaUno ? { tamano: 1, unidad: 'u' } : r.porKg ? { tamano: 1, unidad: 'kg' } : tamanoDe(r.nombre) ?? (pals.includes('UNIDAD') ? { tamano: 1, unidad: 'u' } : null);
     if (!t || t.unidad !== cat.unidad || !(t.tamano > 0) || t.tamano > TOPE[t.unidad]) continue;
     const c = { nombre: r.nombre, precio: r.precio, tamano: t.tamano, url: r.url };
     if (!mejor || c.precio / c.tamano < mejor.precio / mejor.tamano) mejor = c;

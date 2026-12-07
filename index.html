@@ -42,6 +42,15 @@
   .cant b { min-width:76px; text-align:center; }
   #tiendas .nom { flex-basis:100%; } #tiendas label { flex:1; } #tiendas .x { margin-left:auto; }
   .tag { background:var(--acento); color:#2e2118; border-radius:8px; padding:2px 8px; font-size:15px; font-weight:600; }
+  button * { pointer-events:none; } /* tocar el emoji o el texto cuenta como tocar el botón */
+  .emo { font-size:1.35em; margin-right:8px; vertical-align:-2px; }
+  #barra-enviar { position:sticky; bottom:84px; z-index:2; margin:12px 0; }
+  #barra-enviar .btn { box-shadow:0 4px 14px rgba(0,0,0,.25); }
+  .compra li { padding:0; }
+  .marca { display:flex; align-items:center; gap:10px; width:100%; min-height:60px; padding:8px 4px; background:none; border:0; color:var(--ink); text-align:left; font-size:inherit; font-weight:400; }
+  .compra .marca span { margin-left:0; } .compra .marca .precio { margin-left:auto; font-weight:600; }
+  .marca .caja { font-size:26px; }
+  .marca.hecho .nom, .marca.hecho .precio { text-decoration:line-through; color:var(--sub); }
   .chips { display:flex; flex-wrap:wrap; gap:10px; }
   .chips button { min-height:56px; border-radius:28px; padding:8px 18px; background:var(--card); border:2px solid var(--pri); color:var(--ink); font-weight:600; }
   .total { display:flex; justify-content:space-between; align-items:baseline; font-size:21px; } .total b { font-size:32px; color:var(--pri); }
@@ -88,24 +97,25 @@
 
     <form id="form-lista" class="card">
       <label for="prod-lista" style="color:var(--ink);font-weight:600;flex-basis:100%">Agregar otra cosa</label>
-      <input id="prod-lista" list="productos" placeholder="Escriba, por ejemplo: arroz" required autocomplete="off">
+      <input id="prod-lista" placeholder="Escriba, por ejemplo: frescos" required autocomplete="off" aria-describedby="resultados-busqueda">
+      <div id="resultados-busqueda" class="chips" style="flex-basis:100%" aria-live="polite"></div>
       <details style="flex-basis:100%">
         <summary>Más opciones (cantidad, importancia)</summary>
         <div class="fila">
           <input id="cant-lista" type="text" inputmode="decimal" placeholder="Cantidad" aria-label="Cantidad">
-          <select id="uni-lista" aria-label="Unidad"><option value="kg">kilos</option><option value="L">litros</option><option value="u">unidades</option></select>
+          <select id="uni-lista" aria-label="Unidad"><option value="u" selected>unidades</option><option value="kg">kilos</option><option value="L">litros</option></select>
           <select id="pri-lista" aria-label="Importancia"><option value="1">Muy necesario</option><option value="2" selected>Necesario</option><option value="3">Si alcanza</option></select>
         </div>
       </details>
       <button type="submit">➕ Agregar</button>
     </form>
 
+    <div id="barra-enviar" hidden><button id="enviar-pdf" class="btn btn-grande">📤 Enviar lista en PDF</button></div>
+
     <div id="bloque-resultado" hidden>
       <h2>Dónde le sale más barato</h2>
       <div id="resultado" class="card"></div>
-      <button id="enviar-pdf" class="btn btn-grande btn-suave">📤 Enviar lista en PDF</button>
-      <p class="sub" style="text-align:center;margin-top:6px">Para mandarla por WhatsApp o correo.</p>
-      <button id="ya-compre" class="btn btn-grande">✅ Ya hice la compra</button>
+      <button id="ya-compre" class="btn btn-grande">✅ Ya se hizo la compra</button>
       <p class="sub" style="text-align:center">Al tocarlo se guarda en su historial y la próxima lista se arma sola.</p>
     </div>
   </section>

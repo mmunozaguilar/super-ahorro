@@ -55,3 +55,9 @@ test('unidades y rollos cuentan como u', () => {
   assert.equal(elegir({ nombre: 'huevos', unidad: 'u' }, [R('Huevos Kikiriki - 30 Unidades', 4200)]).tamano, 30);
   assert.equal(elegir({ nombre: 'papel higiénico', unidad: 'u' }, [R('Papel Higiénico Nevax 12 rollos', 5000)]).tamano, 12);
 });
+
+test('frescos de paquete: coincide con otro nombre y cuenta por sobre', () => {
+  const cat = { nombre: 'frescos de paquete', coincide: 'bebida zuko', unidad: 'u', cadaUno: true };
+  const m = elegir(cat, [R('Bebida Zuko Durazno - 13 g', 180), R('BebidaZuko En Polvo Maracuyá - 315 g', 1450), R('Queso fresco 500 g', 1500)]);
+  assert.deepEqual([m.precio, m.tamano], [180, 1]);
+});
