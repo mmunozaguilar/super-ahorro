@@ -1,4 +1,5 @@
 import { optimizar, preciosVigentes } from './optimizador.js';
+import { leerTiquete, adivinarProducto, normalizar } from './tiquete.js';
 
 const KEY = 'compras.v1';
 const TIENDAS = ['Pali', 'CoopePalmares', 'Compre Bien', 'Los Chinos de Carranza', 'Masxmenos'];
@@ -45,7 +46,9 @@ function asegurarProducto(nombre, unidad) {
 
 function render() {
   $('#productos').innerHTML = s.productos.map(p => `<option value="${esc(p.nombre)}">`).join('');
+  const sel = $('#tienda-precio').value; // conservar la tienda elegida al redibujar
   $('#tienda-precio').innerHTML = s.tiendas.map(t => `<option value="${t.id}">${esc(t.nombre)}</option>`).join('');
+  if (tienda(sel)) $('#tienda-precio').value = sel;
   $('#presupuesto').value = s.ajustes.presupuesto ?? '';
   $('#periodo').value = s.ajustes.periodo;
   renderLista(); renderPrecios(); renderTiendas();
@@ -128,9 +131,7 @@ $('#form-precio').addEventListener('submit', e => {
   if (!(precio > 0 && tamano > 0)) return;
   const p = asegurarProducto($('#prod-precio').value, $('#uni-precio').value);
   s.precios.push({ productoId: p.id, tiendaId: $('#tienda-precio').value, precio, tamano, fecha: hoy() });
-  const t = $('#tienda-precio').value;
   e.target.reset();
-  $('#tienda-precio').value = t; // misma tienda para anotar el tiquete seguido
   guardar();
   $('#prod-precio').focus();
 });
@@ -187,6 +188,79 @@ $('#importar').addEventListener('change', async e => {
     guardar();
   } catch { alert('Archivo no válido: no es un respaldo de Súper Ahorro.'); }
   e.target.value = '';
+});
+
+// Foto del tiquete → OCR en el teléfono (Tesseract, sin enviar la foto a ningún servidor) → revisar → guardar.
+let filas = [];
+$('#foto').addEventListener('change', async e => {
+  const f = e.target.files[0];
+  e.target.value = '';
+  if (!f) return;
+  const estado = $('#ocr-estado');
+  estado.hidden = false;
+  estado.textContent = 'Preparando lector (la primera vez descarga ~5 MB)…';
+  $('#revision').innerHTML = '';
+  let worker;
+  try {
+    const { default: { createWorker } } = await import('https://cdn.jsdelivr.net/npm/tesseract.js@7.0.0/dist/tesseract.esm.min.js');
+    worker = await createWorker('spa', 1, {
+      logger: m => { if (m.status === 'recognizing text') estado.textContent = `Leyendo tiquete… ${Math.round(m.progress * 100)}%`; },
+    });
+    const { data } = await worker.recognize(f);
+    filas = leerTiquete(data.text).map(l => {
+      const p = prod(adivinarProducto(l.texto, s.productos, s.alias));
+      return { ...l, nombre: p?.nombre ?? '', unidad: p?.unidad ?? l.unidad ?? 'u', tamano: l.tamano ?? '' };
+    });
+    estado.textContent = filas.length
+      ? `Encontré ${filas.length} líneas. Revise nombre, precio y tamaño; desmarque lo que no sirva.`
+      : 'No encontré precios. Pruebe otra foto: tiquete plano, con buena luz y de cerca.';
+    renderRevision();
+  } catch (err) {
+    estado.textContent = 'No se pudo leer el tiquete (¿sin internet la primera vez?). ' + err.message;
+  } finally {
+    worker?.terminate();
+  }
+});
+
+function renderRevision() {
+  $('#revision').innerHTML = filas.length ? '<ul>' + filas.map((r, k) => `<li>
+    <input type="checkbox" data-fila="${k}" ${r.nombre ? 'checked' : ''} aria-label="Guardar línea ${k + 1}">
+    <input type="text" list="productos" value="${esc(r.nombre)}" data-campo="nombre" data-k="${k}" placeholder="¿Qué producto es?" aria-label="Producto">
+    <input class="n" type="text" inputmode="numeric" value="${r.precio}" data-campo="precio" data-k="${k}" aria-label="Precio">
+    <input class="n" type="text" inputmode="decimal" value="${r.tamano}" data-campo="tamano" data-k="${k}" placeholder="tam." aria-label="Tamaño"> <small>${esc(r.texto)} · ${r.unidad}</small></li>`).join('') +
+    '</ul><button id="guardar-tiquete" class="btn" style="width:100%;margin-top:8px">Guardar marcados</button>' : '';
+}
+
+$('#revision').addEventListener('input', e => {
+  const { campo, k, fila } = e.target.dataset;
+  if (fila != null) return;
+  if (campo) filas[k][campo] = e.target.value;
+  if (campo === 'nombre') {
+    const p = porNombre(e.target.value);
+    if (p) filas[k].unidad = p.unidad;
+    e.target.closest('li').querySelector('[data-fila]').checked = !!e.target.value.trim();
+  }
+});
+
+$('#revision').addEventListener('click', e => {
+  if (e.target.id !== 'guardar-tiquete') return;
+  const tiendaId = $('#tienda-precio').value;
+  s.alias ??= {};
+  let ok = 0, malos = 0;
+  document.querySelectorAll('#revision [data-fila]').forEach(cb => {
+    if (!cb.checked) return;
+    const r = filas[cb.dataset.fila];
+    const precio = num(r.precio), tamano = num(r.tamano);
+    if (!r.nombre.trim() || !(precio > 0) || !(tamano > 0)) return malos++;
+    const p = asegurarProducto(r.nombre, r.unidad);
+    s.precios.push({ productoId: p.id, tiendaId, precio, tamano, fecha: hoy() });
+    s.alias[normalizar(r.texto)] = p.id; // la próxima vez reconoce esta línea sola
+    ok++;
+  });
+  filas = [];
+  $('#revision').innerHTML = '';
+  $('#ocr-estado').textContent = `Guardé ${ok} precios en ${tienda(tiendaId).nombre}.` + (malos ? ` ${malos} sin nombre, precio o tamaño no se guardaron.` : '');
+  guardar();
 });
 
 const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
