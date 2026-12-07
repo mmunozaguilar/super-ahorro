@@ -33,6 +33,29 @@ async function iniciar() {
   }
   navigator.storage?.persist?.();
   render();
+  // Precios en línea (los baja a diario GitHub Actions); sin internet se usa la copia en caché o nada.
+  fetch('precios-online.json').then(r => r.ok ? r.json() : null).then(j => {
+    if (!j?.precios) return;
+    web = j;
+    s.webVistas ??= [];
+    for (const nombre of new Set(j.precios.map(p => p.tienda))) {
+      if (s.webVistas.includes(nombre)) continue; // si el usuario la borró, no volver a agregarla
+      s.webVistas.push(nombre);
+      if (!tiendaPorNombre(nombre)) s.tiendas.push({ id: uid(), nombre, costoViaje: 0 });
+    }
+    guardar();
+  }).catch(() => {});
+}
+
+let web = null;
+const tiendaPorNombre = n => s.tiendas.find(t => t.nombre.toLowerCase() === n.toLowerCase());
+// Precios propios + en línea. Los propios van después: con la misma fecha, ganan.
+function todosPrecios() {
+  const extra = (web?.precios ?? []).flatMap(w => {
+    const p = porNombre(w.producto), t = tiendaPorNombre(w.tienda);
+    return p && t ? [{ productoId: p.id, tiendaId: t.id, precio: w.precio, tamano: w.tamano, fecha: web.actualizado, web: w }] : [];
+  });
+  return [...extra, ...s.precios];
 }
 
 const prod = id => s.productos.find(p => p.id === id);
@@ -63,7 +86,8 @@ function renderLista() {
       <button class="x" data-quitar="${k}" aria-label="Quitar ${esc(p.nombre)}">×</button></li>`;
   }).join('') : '<li class="vacio">Lista vacía. Agregue lo que necesita.</li>';
 
-  const r = optimizar({ tiendas: s.tiendas, precios: s.precios, lista: s.lista, presupuesto: s.ajustes.presupuesto });
+  const precios = todosPrecios();
+  const r = optimizar({ tiendas: s.tiendas, precios, lista: s.lista, presupuesto: s.ajustes.presupuesto });
   const pres = s.ajustes.presupuesto;
   const gasto = r.total + r.viaje;
   let h = '';
@@ -77,7 +101,7 @@ function renderLista() {
         items.map(a => `<li>${esc(prod(a.productoId).nombre)} <small>${a.cantidad} ${prod(a.productoId).unidad}</small><span>${col(a.costo)}</span></li>`).join('') + '</ul>';
     }
     // Ahorro frente a comprar todo en la mejor tienda sola.
-    const sola = s.tiendas.map(t => optimizar({ tiendas: [t], precios: s.precios, lista: s.lista }))
+    const sola = s.tiendas.map(t => optimizar({ tiendas: [t], precios, lista: s.lista }))
       .filter(x => x.faltantes.length === 0 && x.tiendas.length).sort((a, b) => a.total + a.viaje - b.total - b.viaje)[0];
     if (sola && r.tiendas.length > 1 && sola.total + sola.viaje > gasto) h += `<p class="ok">Ahorra ${col(sola.total + sola.viaje - gasto)} frente a ir solo a ${esc(tienda(sola.tiendas[0]).nombre)}</p>`;
   }
@@ -89,14 +113,16 @@ function renderLista() {
 }
 
 function renderPrecios() {
-  const vig = [...preciosVigentes(s.precios).values()];
+  const vig = [...preciosVigentes(todosPrecios()).values()];
   const grupos = s.productos.map(p => ({ p, xs: vig.filter(x => x.productoId === p.id).sort((a, b) => a.precio / a.tamano - b.precio / b.tamano) })).filter(g => g.xs.length);
-  $('#tabla-precios').innerHTML = grupos.length ? grupos.map(({ p, xs }) => `<div class="card"><h3>${esc(p.nombre)}</h3><ul>` +
+  const nota = web ? `<p class="sub">Incluye precios en línea de ${esc([...new Set(web.precios.map(p => p.tienda))].join(', '))} al ${web.actualizado}. Pueden diferir de la tienda física.</p>` : '';
+  $('#tabla-precios').innerHTML = nota + (grupos.length ? grupos.map(({ p, xs }) => `<div class="card"><h3>${esc(p.nombre)}</h3><ul>` +
     xs.map((x, k) => `<li class="${k === 0 && xs.length > 1 ? 'mejor' : ''}">${esc(tienda(x.tiendaId)?.nombre ?? '?')}
-      <small>${col(x.precio)} / ${x.tamano} ${p.unidad} · ${x.fecha}</small>
+      <small>${col(x.precio)} / ${x.tamano} ${p.unidad} · ${x.web ? esc(x.web.nombre) : x.fecha}</small>
       <b>${col(x.precio / x.tamano)}/${p.unidad}</b>
-      <button class="x" data-borrar-precio="${s.precios.indexOf(x)}" aria-label="Borrar precio">×</button></li>`).join('') + '</ul></div>').join('')
-    : '<p class="sub">Aún no hay precios. Anote los de su próximo tiquete.</p>';
+      ${x.web ? `<a class="x" href="${esc(x.web.url)}" target="_blank" rel="noopener" aria-label="Ver en el sitio">↗</a>`
+    : `<button class="x" data-borrar-precio="${s.precios.indexOf(x)}" aria-label="Borrar precio">×</button>`}</li>`).join('') + '</ul></div>').join('')
+    : '<p class="sub">Aún no hay precios. Anote los de su próximo tiquete.</p>');
 }
 
 function renderTiendas() {

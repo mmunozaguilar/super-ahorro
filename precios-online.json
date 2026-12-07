@@ -1,0 +1,789 @@
+{
+ "actualizado": "2026-12-07",
+ "precios": [
+  {
+   "producto": "arroz",
+   "tienda": "Walmart",
+   "nombre": "Arroz indiana 80% grano entero - 3000 g",
+   "precio": 1000,
+   "tamano": 3,
+   "url": "https://www.walmart.co.cr/arroz-indiana-80-grano-entero-3000-g/p"
+  },
+  {
+   "producto": "frijoles negros",
+   "tienda": "Walmart",
+   "nombre": "Frijoles Ducal negros enteros - 1820 g",
+   "precio": 1600,
+   "tamano": 1.82,
+   "url": "https://www.walmart.co.cr/frijoles-ducal-negros-enteros-1820-g-7/p"
+  },
+  {
+   "producto": "lentejas",
+   "tienda": "Walmart",
+   "nombre": "Lentejas Indiana empacadas - 400 g",
+   "precio": 485,
+   "tamano": 0.4,
+   "url": "https://www.walmart.co.cr/lentejas-indiana-400g-5847-6-6/p"
+  },
+  {
+   "producto": "avena en hojuelas",
+   "tienda": "Walmart",
+   "nombre": "Avena Great Value En Hojuelas - 1.2 kg",
+   "precio": 1800,
+   "tamano": 1.2,
+   "url": "https://www.walmart.co.cr/avena-great-value-en-hojuelas-1-2-kg-7/p"
+  },
+  {
+   "producto": "leche",
+   "tienda": "Walmart",
+   "nombre": "Leche Coronado 100% Nutritiva 3 Pack - 3 L",
+   "precio": 2470,
+   "tamano": 3,
+   "url": "https://www.walmart.co.cr/leche-coronado-nutritiva-3-pack/p"
+  },
+  {
+   "producto": "leche en polvo",
+   "tienda": "Walmart",
+   "nombre": "Leche Entera Coronado En Polvo Instantánea 100% De Vaca - 1.5kg",
+   "precio": 8170,
+   "tamano": 1.5,
+   "url": "https://www.walmart.co.cr/leche-coronado-polvo-entera-1500gr-2/p"
+  },
+  {
+   "producto": "queso Turrialba",
+   "tienda": "Walmart",
+   "nombre": "Queso Dos Pinos fresco tipo Turrialba - 500 g",
+   "precio": 2640,
+   "tamano": 0.5,
+   "url": "https://www.walmart.co.cr/queso-fresco-tipo-turrialba-500-g-8/p"
+  },
+  {
+   "producto": "queso fresco",
+   "tienda": "Walmart",
+   "nombre": "Queso Dos Pinos Zarcero fresco - 500 g",
+   "precio": 2450,
+   "tamano": 0.5,
+   "url": "https://www.walmart.co.cr/queso-dos-pinos-zarcero-fresco-500-g-3/p"
+  },
+  {
+   "producto": "mantequilla",
+   "tienda": "Walmart",
+   "nombre": "Mantequilla Dos Pinos Light 0 % Grasa - 210 g",
+   "precio": 1820,
+   "tamano": 0.21,
+   "url": "https://www.walmart.co.cr/mantequilla-dos-pinos-light-0-grasa-210-g/p"
+  },
+  {
+   "producto": "muslo de pollo",
+   "tienda": "Walmart",
+   "nombre": "Muslo de pollo fresco en bandeja Don Cristóbal - 1 kg",
+   "precio": 1620,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/muslo-pollo-fresco-nacional-bandeja-kg-8405-6-6/p"
+  },
+  {
+   "producto": "carne molida",
+   "tienda": "Walmart",
+   "nombre": "Carne Don Cristobal Molida De Res Especial 85% Magra Y 15% Grasa - 500 g",
+   "precio": 1750,
+   "tamano": 0.5,
+   "url": "https://www.walmart.co.cr/carne-don-cristobal-molida-de-res-especial-85-magra-y-15-grasa-500-g/p"
+  },
+  {
+   "producto": "bistec de res",
+   "tienda": "Walmart",
+   "nombre": "Bistec de Res Campesino El Arreo, Empacado - 1000 g",
+   "precio": 5750,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/bistec-res-campesino-el-arreo-1000-gr-3/p"
+  },
+  {
+   "producto": "costilla de res",
+   "tienda": "Walmart",
+   "nombre": "Costilla de res Gold San Martín - 1 kg",
+   "precio": 4100,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/costilla-porcio-gold-san-martin-1-kg-2/p"
+  },
+  {
+   "producto": "chorizo",
+   "tienda": "Walmart",
+   "nombre": "Chorizo Cocido Delicia Tipo Argentino - 454 g",
+   "precio": 2000,
+   "tamano": 0.454,
+   "url": "https://www.walmart.co.cr/chorizo-cocido-delicia-tipo-argentino-454-g-2/p"
+  },
+  {
+   "producto": "jamón",
+   "tienda": "Walmart",
+   "nombre": "Jamón Great Value cocido 97% libre de grasa - 454 g",
+   "precio": 2600,
+   "tamano": 0.454,
+   "url": "https://www.walmart.co.cr/jamon-great-value-cocido-97-libre-de-grasa-454-g/p"
+  },
+  {
+   "producto": "salsa Lizano",
+   "tienda": "Walmart",
+   "nombre": "Salsa Criolla Lizano Suave Botella - 625 ml",
+   "precio": 1760,
+   "tamano": 0.625,
+   "url": "https://www.walmart.co.cr/salsa-criolla-lizano-suave-botella-625-ml-1/p"
+  },
+  {
+   "producto": "aceite de cocina",
+   "tienda": "Walmart",
+   "nombre": "Aceite Clover origen de cocina - 1500 ml",
+   "precio": 2090,
+   "tamano": 1.5,
+   "url": "https://www.walmart.co.cr/aceite-clover-origen-1500ml-3/p"
+  },
+  {
+   "producto": "azúcar",
+   "tienda": "Walmart",
+   "nombre": "Azúcar Doña María Regular Blanca - 5 kg",
+   "precio": 3300,
+   "tamano": 5,
+   "url": "https://www.walmart.co.cr/azucar-dona-maria-regular-blanca-5000gr-4/p"
+  },
+  {
+   "producto": "sal",
+   "tienda": "Walmart",
+   "nombre": "Sal Great Value Molida - 500 g",
+   "precio": 420,
+   "tamano": 0.5,
+   "url": "https://www.walmart.co.cr/sal-great-value-molida-500-g-3/p"
+  },
+  {
+   "producto": "harina de trigo",
+   "tienda": "Walmart",
+   "nombre": "Harina Gold Medal de trigo - 2500 g",
+   "precio": 2000,
+   "tamano": 2.5,
+   "url": "https://www.walmart.co.cr/harina-gold-medal-trigo-2500gr-4/p"
+  },
+  {
+   "producto": "mayonesa",
+   "tienda": "Walmart",
+   "nombre": "Mayonesa Great Value - 887 ml",
+   "precio": 1223,
+   "tamano": 0.887,
+   "url": "https://www.walmart.co.cr/mayonesa-great-value-887-ml-2/p"
+  },
+  {
+   "producto": "vinagre",
+   "tienda": "Walmart",
+   "nombre": "Vinagre Alfaro Claro - 3750ml",
+   "precio": 1750,
+   "tamano": 3.75,
+   "url": "https://www.walmart.co.cr/vinagre-alfaro-claro-3750ml-4/p"
+  },
+  {
+   "producto": "café molido",
+   "tienda": "Walmart",
+   "nombre": "Café Great Value Tostado y Molido - 1000 g",
+   "precio": 5580,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/cafe-great-value-tostado-y-molido-1000-g/p"
+  },
+  {
+   "producto": "jugo de naranja",
+   "tienda": "Walmart",
+   "nombre": "Jugo de Naranja Dos Pinos Fuente De Vitamina C - 2.2 L",
+   "precio": 2000,
+   "tamano": 2.2,
+   "url": "https://www.walmart.co.cr/jugo-de-naranja-dos-pinos-fuente-de-vitamina-c-2-2-l/p"
+  },
+  {
+   "producto": "gaseosa",
+   "tienda": "Walmart",
+   "nombre": "Gaseosa 7UP Lima Limón Pet - 2.5L",
+   "precio": 990,
+   "tamano": 2.5,
+   "url": "https://www.walmart.co.cr/refresco-gas-7up-lima-limon-pet-2500ml-3/p"
+  },
+  {
+   "producto": "detergente de ropa",
+   "tienda": "Walmart",
+   "nombre": "Detergente para ropa multicolor Kleantab en tableta biodegradable 4 en 1 fragancia fresca rinde 100 lavadas 700gr",
+   "precio": 11490,
+   "tamano": 0.7,
+   "url": "https://www.walmart.co.cr/detergente-para-ropa-multicolor-kleantab-en-tableta-biodegrada-4127880/p"
+  },
+  {
+   "producto": "jabón líquido de trastes",
+   "tienda": "Walmart",
+   "nombre": "Jabón Líquido Para Trastes Salvo Limón Remueve Grasa - 1.2 L",
+   "precio": 3540,
+   "tamano": 1.2,
+   "url": "https://www.walmart.co.cr/lavaplatos-liquido-salvo-limon-1200ml-2/p"
+  },
+  {
+   "producto": "cloro",
+   "tienda": "Walmart",
+   "nombre": "Cloro Blankita Original 2 Pack - 3000ml",
+   "precio": 1140,
+   "tamano": 3,
+   "url": "https://www.walmart.co.cr/2-pack-cloro-blankita-original-3000ml/p"
+  },
+  {
+   "producto": "bolsas de basura",
+   "tienda": "Walmart",
+   "nombre": "Bolsa Basura Vikingo Negra 9 unidades",
+   "precio": 540,
+   "tamano": 9,
+   "url": "https://www.walmart.co.cr/bolsa-basura-vikingo-negra-caj-9-unidad/p"
+  },
+  {
+   "producto": "desinfectante de pisos",
+   "tienda": "Walmart",
+   "nombre": "Desinfectante para pisos Lysol Lavanda - 3785 ml",
+   "precio": 4280,
+   "tamano": 3.785,
+   "url": "https://www.walmart.co.cr/lysol-desinfectante-para-pisos-lavanda-3785ml/p"
+  },
+  {
+   "producto": "papel higiénico",
+   "tienda": "Walmart",
+   "nombre": "Papel Higiénico Supermax 330 Hojas Dobles 24 Rollos",
+   "precio": 5050,
+   "tamano": 24,
+   "url": "https://www.walmart.co.cr/papel-higienico-supermax-330-hojas-dobles-24-rollos/p"
+  },
+  {
+   "producto": "shampoo",
+   "tienda": "Walmart",
+   "nombre": "Shampoo Calypso Anticaspa 830ml",
+   "precio": 1980,
+   "tamano": 0.83,
+   "url": "https://www.walmart.co.cr/shampoo-calypso-anticaspa-830ml-2/p"
+  },
+  {
+   "producto": "tortillas de maíz",
+   "tienda": "Walmart",
+   "nombre": "Tortillas Erica de maíz gruesitas 20 uds - 570 g",
+   "precio": 1190,
+   "tamano": 0.57,
+   "url": "https://www.walmart.co.cr/tortillas-erica-de-maiz-gruesitas-20-uds-570-g/p"
+  },
+  {
+   "producto": "pan dulce",
+   "tienda": "Walmart",
+   "nombre": "Pan Dulce Integral Linaza Sugar Free - 6 Unidades",
+   "precio": 1750,
+   "tamano": 6,
+   "url": "https://www.walmart.co.cr/pan-dulce-integral-linaza-sugar-free-unidades/p"
+  },
+  {
+   "producto": "arroz",
+   "tienda": "Masxmenos",
+   "nombre": "Arroz Indiana 91% grano entero - 8000 g",
+   "precio": 4200,
+   "tamano": 8,
+   "url": "https://www.masxmenos.cr/arroz-indiana-91-grano-entero-8000-g/p"
+  },
+  {
+   "producto": "frijoles negros",
+   "tienda": "Masxmenos",
+   "nombre": "Frijoles Ducal negros enteros - 1820 g",
+   "precio": 1600,
+   "tamano": 1.82,
+   "url": "https://www.masxmenos.cr/frijoles-ducal-negros-enteros-1820-g-7/p"
+  },
+  {
+   "producto": "lentejas",
+   "tienda": "Masxmenos",
+   "nombre": "Lentejas Indiana empacadas - 400 g",
+   "precio": 485,
+   "tamano": 0.4,
+   "url": "https://www.masxmenos.cr/lentejas-indiana-400g-5847-6-6/p"
+  },
+  {
+   "producto": "avena en hojuelas",
+   "tienda": "Masxmenos",
+   "nombre": "Avena Great Value En Hojuelas - 1.2 kg",
+   "precio": 1450,
+   "tamano": 1.2,
+   "url": "https://www.masxmenos.cr/avena-great-value-en-hojuelas-1-2-kg-7/p"
+  },
+  {
+   "producto": "leche",
+   "tienda": "Masxmenos",
+   "nombre": "Leche Semidescremada Suli 1.5% Grasa - 1 L",
+   "precio": 800,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/leche-suli-semidescremada-1-5-grasa-1-l/p"
+  },
+  {
+   "producto": "leche en polvo",
+   "tienda": "Masxmenos",
+   "nombre": "Leche Entera Coronado En Polvo Instantánea 100% De Vaca - 1.5kg",
+   "precio": 8000,
+   "tamano": 1.5,
+   "url": "https://www.masxmenos.cr/leche-coronado-polvo-entera-1500gr-2/p"
+  },
+  {
+   "producto": "queso Turrialba",
+   "tienda": "Masxmenos",
+   "nombre": "Queso Dos Pinos fresco tipo Turrialba - 500 g",
+   "precio": 2640,
+   "tamano": 0.5,
+   "url": "https://www.masxmenos.cr/queso-fresco-tipo-turrialba-500-g-8/p"
+  },
+  {
+   "producto": "queso fresco",
+   "tienda": "Masxmenos",
+   "nombre": "Queso Dos Pinos Zarcero fresco - 500 g",
+   "precio": 2450,
+   "tamano": 0.5,
+   "url": "https://www.masxmenos.cr/queso-dos-pinos-zarcero-fresco-500-g-3/p"
+  },
+  {
+   "producto": "mantequilla",
+   "tienda": "Masxmenos",
+   "nombre": "Mantequilla Sin Sal Lactolac - 230 g",
+   "precio": 2150,
+   "tamano": 0.23,
+   "url": "https://www.masxmenos.cr/mantequilla-sin-sal-lactolac-230-g-0/p"
+  },
+  {
+   "producto": "muslo de pollo",
+   "tienda": "Masxmenos",
+   "nombre": "Muslo de pollo fresco en bandeja Don Cristóbal - 1 kg",
+   "precio": 1620,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/muslo-pollo-fresco-nacional-bandeja-kg-8405-6-6/p"
+  },
+  {
+   "producto": "carne molida",
+   "tienda": "Masxmenos",
+   "nombre": "Carne Don Cristobal Molida De Res Especial 85% Magra Y 15% Grasa - 500 g",
+   "precio": 1790,
+   "tamano": 0.5,
+   "url": "https://www.masxmenos.cr/carne-don-cristobal-molida-de-res-especial-85-magra-y-15-grasa-500-g/p"
+  },
+  {
+   "producto": "bistec de res",
+   "tienda": "Masxmenos",
+   "nombre": "Bistec de res mediterráneo El Arrego – 1000 g",
+   "precio": 5750,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/bistec-res-mediterrane-el-arrego-1000-gr-1/p"
+  },
+  {
+   "producto": "costilla de res",
+   "tienda": "Masxmenos",
+   "nombre": "Costilla de res Gold San Martín - 1 kg",
+   "precio": 4310,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/costilla-porcio-gold-san-martin-1-kg-2/p"
+  },
+  {
+   "producto": "chorizo",
+   "tienda": "Masxmenos",
+   "nombre": "Chorizo Cocido Delicia Tipo Argentino - 454 g",
+   "precio": 2000,
+   "tamano": 0.454,
+   "url": "https://www.masxmenos.cr/chorizo-cocido-delicia-tipo-argentino-454-g-2/p"
+  },
+  {
+   "producto": "jamón",
+   "tienda": "Masxmenos",
+   "nombre": "Jamón Land O' Frost en miel premium sin hormonas - 454 g",
+   "precio": 2590,
+   "tamano": 0.454,
+   "url": "https://www.masxmenos.cr/jamon-land-o-frost-en-miel-premium-454gr-4/p"
+  },
+  {
+   "producto": "salsa Lizano",
+   "tienda": "Masxmenos",
+   "nombre": "Salsa Criolla Lizano Suave Botella - 625 ml",
+   "precio": 1780,
+   "tamano": 0.625,
+   "url": "https://www.masxmenos.cr/salsa-criolla-lizano-suave-botella-625-ml-1/p"
+  },
+  {
+   "producto": "aceite de cocina",
+   "tienda": "Masxmenos",
+   "nombre": "Aceite Clover origen de cocina - 1500 ml",
+   "precio": 2110,
+   "tamano": 1.5,
+   "url": "https://www.masxmenos.cr/aceite-clover-origen-1500ml-3/p"
+  },
+  {
+   "producto": "azúcar",
+   "tienda": "Masxmenos",
+   "nombre": "Azúcar Doña María Regular Blanca - 5 kg",
+   "precio": 3300,
+   "tamano": 5,
+   "url": "https://www.masxmenos.cr/azucar-dona-maria-regular-blanca-5000gr-4/p"
+  },
+  {
+   "producto": "sal",
+   "tienda": "Masxmenos",
+   "nombre": "Sal de alta pureza refisal bolsa - 500 g",
+   "precio": 400,
+   "tamano": 0.5,
+   "url": "https://www.masxmenos.cr/sal-de-alta-pureza-marca-refisal-500gr/p"
+  },
+  {
+   "producto": "harina de trigo",
+   "tienda": "Masxmenos",
+   "nombre": "Harina Sabemas de trigo - 2500 g",
+   "precio": 1920,
+   "tamano": 2.5,
+   "url": "https://www.masxmenos.cr/harina-sabemas-trigo-2500gr-4/p"
+  },
+  {
+   "producto": "mayonesa",
+   "tienda": "Masxmenos",
+   "nombre": "Mayonesa Great Value - 887 ml",
+   "precio": 1365,
+   "tamano": 0.887,
+   "url": "https://www.masxmenos.cr/mayonesa-great-value-887-ml-2/p"
+  },
+  {
+   "producto": "vinagre",
+   "tienda": "Masxmenos",
+   "nombre": "Vinagre Alfaro Claro - 3750ml",
+   "precio": 1750,
+   "tamano": 3.75,
+   "url": "https://www.masxmenos.cr/vinagre-alfaro-claro-3750ml-4/p"
+  },
+  {
+   "producto": "café molido",
+   "tienda": "Masxmenos",
+   "nombre": "Café 7Am Puro Molido - 1000 g",
+   "precio": 5880,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/cafe-puro-am-molido-1000gr/p"
+  },
+  {
+   "producto": "jugo de naranja",
+   "tienda": "Masxmenos",
+   "nombre": "Jugo del Valle Fresh Naranja - 3 L",
+   "precio": 1300,
+   "tamano": 3,
+   "url": "https://www.masxmenos.cr/jugo-del-valle-fresh-naranja-pet-3l-4/p"
+  },
+  {
+   "producto": "gaseosa",
+   "tienda": "Masxmenos",
+   "nombre": "Gaseosa 7UP Lima Limón Pet - 2.5L",
+   "precio": 990,
+   "tamano": 2.5,
+   "url": "https://www.masxmenos.cr/refresco-gas-7up-lima-limon-pet-2500ml-3/p"
+  },
+  {
+   "producto": "jabón líquido de trastes",
+   "tienda": "Masxmenos",
+   "nombre": "Jabón Líquido Para Trastes Salvo Limón Remueve Grasa - 1.2 L",
+   "precio": 2338,
+   "tamano": 1.2,
+   "url": "https://www.masxmenos.cr/lavaplatos-liquido-salvo-limon-1200ml-2/p"
+  },
+  {
+   "producto": "cloro",
+   "tienda": "Masxmenos",
+   "nombre": "Cloro Blankita Original 2 Pack - 3000ml",
+   "precio": 1140,
+   "tamano": 3,
+   "url": "https://www.masxmenos.cr/2-pack-cloro-blankita-original-3000ml/p"
+  },
+  {
+   "producto": "bolsas de basura",
+   "tienda": "Masxmenos",
+   "nombre": "Bolsa Basura Termoencogibles -Rollo Extra Grande (30X38) Blanca -30 unidades",
+   "precio": 2600,
+   "tamano": 30,
+   "url": "https://www.masxmenos.cr/bolsa-termoencogibles-para-basura-blanca-rollo-xg-30-unidades/p"
+  },
+  {
+   "producto": "desinfectante de pisos",
+   "tienda": "Masxmenos",
+   "nombre": "Desinfectante para pisos Lysol Lavanda - 3785 ml",
+   "precio": 4280,
+   "tamano": 3.785,
+   "url": "https://www.masxmenos.cr/lysol-desinfectante-para-pisos-lavanda-3785ml/p"
+  },
+  {
+   "producto": "papel higiénico",
+   "tienda": "Masxmenos",
+   "nombre": "Papel Higiénico Rosal Black Edition, Doble Hoja - 32 Rollos",
+   "precio": 6480,
+   "tamano": 32,
+   "url": "https://www.masxmenos.cr/papel-higienico-rosal-black-2p-350h-32r/p"
+  },
+  {
+   "producto": "shampoo",
+   "tienda": "Masxmenos",
+   "nombre": "Shampoo Savilé Argán Y Sábila -350 ml",
+   "precio": 1000,
+   "tamano": 0.35,
+   "url": "https://www.masxmenos.cr/shampoo-savile-argan-y-sabila-350-ml-2/p"
+  },
+  {
+   "producto": "tortillas de maíz",
+   "tienda": "Masxmenos",
+   "nombre": "Tortillas Erica de maíz gruesitas 20 uds - 570 g",
+   "precio": 1190,
+   "tamano": 0.57,
+   "url": "https://www.masxmenos.cr/tortillas-erica-de-maiz-gruesitas-20-uds-570-g/p"
+  },
+  {
+   "producto": "pan dulce",
+   "tienda": "Masxmenos",
+   "nombre": "Pan Dulce Integral Linaza Sugar Free - 6 Unidades",
+   "precio": 1700,
+   "tamano": 6,
+   "url": "https://www.masxmenos.cr/pan-dulce-integral-linaza-sugar-free-unidades/p"
+  },
+  {
+   "producto": "arroz",
+   "tienda": "Maxi Palí",
+   "nombre": "Arroz Sabemas 91% Grano Entero - 8 Kg",
+   "precio": 4090,
+   "tamano": 8,
+   "url": "https://www.maxipali.co.cr/arroz-sabemas-91-grano-entero-8-kg-0/p"
+  },
+  {
+   "producto": "frijoles negros",
+   "tienda": "Maxi Palí",
+   "nombre": "Frijoles Ducal negros enteros - 1820 g",
+   "precio": 1560,
+   "tamano": 1.82,
+   "url": "https://www.maxipali.co.cr/frijoles-ducal-negros-enteros-1820-g-7/p"
+  },
+  {
+   "producto": "lentejas",
+   "tienda": "Maxi Palí",
+   "nombre": "Lentejas Indiana empacadas - 400 g",
+   "precio": 477,
+   "tamano": 0.4,
+   "url": "https://www.maxipali.co.cr/lentejas-indiana-400g-5847-6-6/p"
+  },
+  {
+   "producto": "avena en hojuelas",
+   "tienda": "Maxi Palí",
+   "nombre": "Avena Suli En Hojuela - 900 g",
+   "precio": 750,
+   "tamano": 0.9,
+   "url": "https://www.maxipali.co.cr/avena-suli-en-hojuela-900-g-6/p"
+  },
+  {
+   "producto": "leche",
+   "tienda": "Maxi Palí",
+   "nombre": "Leche Semidescremada Dos Pinos Pasteurizada Y Homogenizada - 670ml",
+   "precio": 470,
+   "tamano": 0.67,
+   "url": "https://www.maxipali.co.cr/leche-dos-pinos-homogeniz-pre-pack-670ml-2/p"
+  },
+  {
+   "producto": "leche en polvo",
+   "tienda": "Maxi Palí",
+   "nombre": "Leche Entera Sabemas Polvo - 350 g",
+   "precio": 2000,
+   "tamano": 0.35,
+   "url": "https://www.maxipali.co.cr/leche-sabemas-entera-polvo-350-g-6/p"
+  },
+  {
+   "producto": "queso Turrialba",
+   "tienda": "Maxi Palí",
+   "nombre": "Queso Dos Pinos fresco tipo Turrialba - 500 g",
+   "precio": 2620,
+   "tamano": 0.5,
+   "url": "https://www.maxipali.co.cr/queso-fresco-tipo-turrialba-500-g-8/p"
+  },
+  {
+   "producto": "queso fresco",
+   "tienda": "Maxi Palí",
+   "nombre": "Queso Dos Pinos Zarcero fresco - 500 g",
+   "precio": 2400,
+   "tamano": 0.5,
+   "url": "https://www.maxipali.co.cr/queso-dos-pinos-zarcero-fresco-500-g-3/p"
+  },
+  {
+   "producto": "mantequilla",
+   "tienda": "Maxi Palí",
+   "nombre": "Mantequilla Dos Pinos Light 0 % Grasa - 210 g",
+   "precio": 1730,
+   "tamano": 0.21,
+   "url": "https://www.maxipali.co.cr/mantequilla-dos-pinos-light-0-grasa-210-g/p"
+  },
+  {
+   "producto": "muslo de pollo",
+   "tienda": "Maxi Palí",
+   "nombre": "Muslo de pollo fresco en bandeja Don Cristóbal - 1 kg",
+   "precio": 1390,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/muslo-pollo-fresco-nacional-bandeja-kg-8405-6-6/p"
+  },
+  {
+   "producto": "bistec de res",
+   "tienda": "Maxi Palí",
+   "nombre": "Bistec popular de res Don Cristóbal - 1 kg",
+   "precio": 5180,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/bistec-popular-res-suavi-tenderizad-1-kg-2655-6-3/p"
+  },
+  {
+   "producto": "chorizo",
+   "tienda": "Maxi Palí",
+   "nombre": "Chorizo La Granja criollo de cerdo - 250 g",
+   "precio": 900,
+   "tamano": 0.25,
+   "url": "https://www.maxipali.co.cr/chorizo-criollo-de-cerdo-250g-9895-6-4/p"
+  },
+  {
+   "producto": "jamón",
+   "tienda": "Maxi Palí",
+   "nombre": "Jamón Suli prensado - 460 g",
+   "precio": 2350,
+   "tamano": 0.46,
+   "url": "https://www.maxipali.co.cr/jamon-suli-prensado-460-g/p"
+  },
+  {
+   "producto": "salsa Lizano",
+   "tienda": "Maxi Palí",
+   "nombre": "Salsa Lizano criolla - 700 ml",
+   "precio": 2190,
+   "tamano": 0.7,
+   "url": "https://www.maxipali.co.cr/salsa-lizano-criolla-botella-700ml-4/p"
+  },
+  {
+   "producto": "aceite de cocina",
+   "tienda": "Maxi Palí",
+   "nombre": "Aceite Clover origen de cocina - 1500 ml",
+   "precio": 1690,
+   "tamano": 1.5,
+   "url": "https://www.maxipali.co.cr/aceite-clover-origen-1500ml-3/p"
+  },
+  {
+   "producto": "azúcar",
+   "tienda": "Maxi Palí",
+   "nombre": "Azúcar Blanca Suli - 2 kg",
+   "precio": 1400,
+   "tamano": 2,
+   "url": "https://www.maxipali.co.cr/azucar-blanca-suli-2kg-4/p"
+  },
+  {
+   "producto": "sal",
+   "tienda": "Maxi Palí",
+   "nombre": "Sal Molida Suli Bolsa - 500 g",
+   "precio": 130,
+   "tamano": 0.5,
+   "url": "https://www.maxipali.co.cr/sal-molida-suli-bolsa-500-g-2/p"
+  },
+  {
+   "producto": "harina de trigo",
+   "tienda": "Maxi Palí",
+   "nombre": "Harina Sabemas de trigo - 2500 g",
+   "precio": 1890,
+   "tamano": 2.5,
+   "url": "https://www.maxipali.co.cr/harina-sabemas-trigo-2500gr-4/p"
+  },
+  {
+   "producto": "mayonesa",
+   "tienda": "Maxi Palí",
+   "nombre": "Mayonesa Kraft Real Mayo Tarro PET - 887 ml",
+   "precio": 2620,
+   "tamano": 0.887,
+   "url": "https://www.maxipali.co.cr/kraft-mayonnaise-12-850-g-6/p"
+  },
+  {
+   "producto": "vinagre",
+   "tienda": "Maxi Palí",
+   "nombre": "Vinagre Great Value Blanco - 946 ml",
+   "precio": 730,
+   "tamano": 0.946,
+   "url": "https://www.maxipali.co.cr/vinagregreat-value-blanco-946ml-4/p"
+  },
+  {
+   "producto": "café molido",
+   "tienda": "Maxi Palí",
+   "nombre": "Café molido Café Avestruz tradicional 3 pack - 600 g",
+   "precio": 2500,
+   "tamano": 0.6,
+   "url": "https://www.maxipali.co.cr/cafe-avestruz-3pack-200g-2754-6-0/p"
+  },
+  {
+   "producto": "jugo de naranja",
+   "tienda": "Maxi Palí",
+   "nombre": "Jugo del Valle Fresh Naranja - 3 L",
+   "precio": 1200,
+   "tamano": 3,
+   "url": "https://www.maxipali.co.cr/jugo-del-valle-fresh-naranja-pet-3l-4/p"
+  },
+  {
+   "producto": "gaseosa",
+   "tienda": "Maxi Palí",
+   "nombre": "Gaseosa Pepsi Cola Zero Pet - 2.5L",
+   "precio": 960,
+   "tamano": 2.5,
+   "url": "https://www.maxipali.co.cr/gaseosa-pepsi-black-2500ml-4/p"
+  },
+  {
+   "producto": "jabón líquido de trastes",
+   "tienda": "Maxi Palí",
+   "nombre": "Jabón Líquido para Trastes Salvo Limón Remueve Grasa - 215 ml",
+   "precio": 480,
+   "tamano": 0.215,
+   "url": "https://www.maxipali.co.cr/lavaplatos-salvo-liquido-limon-215ml/p"
+  },
+  {
+   "producto": "cloro",
+   "tienda": "Maxi Palí",
+   "nombre": "Cloro Suli Galón - 3785 ml",
+   "precio": 720,
+   "tamano": 3.785,
+   "url": "https://www.maxipali.co.cr/cloro-suli-galon-3785-ml-8/p"
+  },
+  {
+   "producto": "bolsas de basura",
+   "tienda": "Maxi Palí",
+   "nombre": "Bolsa Para Basura Suli Negra Rollo Pequeño - 50 Unidades",
+   "precio": 1000,
+   "tamano": 50,
+   "url": "https://www.maxipali.co.cr/bolsa-para-basura-suli-negra-rollo-pequeno-50-unidades/p"
+  },
+  {
+   "producto": "desinfectante de pisos",
+   "tienda": "Maxi Palí",
+   "nombre": "Desinfectante Para Pisos Lysol Citricos Doypack -800ml",
+   "precio": 1060,
+   "tamano": 0.8,
+   "url": "https://www.maxipali.co.cr/lysol-desinfectante-para-pisos-citricos-doypack-800ml-4/p"
+  },
+  {
+   "producto": "papel higiénico",
+   "tienda": "Maxi Palí",
+   "nombre": "Papel Higiénico Supermax 330 Hojas Dobles 24 Rollos",
+   "precio": 5000,
+   "tamano": 24,
+   "url": "https://www.maxipali.co.cr/papel-higienico-supermax-330-hojas-dobles-24-rollos/p"
+  },
+  {
+   "producto": "shampoo",
+   "tienda": "Maxi Palí",
+   "nombre": "Shampoo Suli Romero -1050 ml",
+   "precio": 1370,
+   "tamano": 1.05,
+   "url": "https://www.maxipali.co.cr/shampoo-suli-romero-1050ml/p"
+  },
+  {
+   "producto": "tortillas de maíz",
+   "tienda": "Maxi Palí",
+   "nombre": "Tortillas Erica de maíz gruesitas 20 uds - 570 g",
+   "precio": 1180,
+   "tamano": 0.57,
+   "url": "https://www.maxipali.co.cr/tortillas-erica-de-maiz-gruesitas-20-uds-570-g/p"
+  },
+  {
+   "producto": "pan dulce",
+   "tienda": "Maxi Palí",
+   "nombre": "Pan Dulce Pupusa - 1 Unidad",
+   "precio": 750,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/pan-dulce-pupusa-unidad-4/p"
+  }
+ ]
+}

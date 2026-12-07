@@ -1,0 +1,24 @@
+name: Precios en línea
+on:
+  schedule:
+    - cron: "0 11 * * *" # 5:00 a. m. en Costa Rica
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  precios:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test
+      - run: node scripts/precios-online.mjs
+      - name: Guardar si cambió
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add precios-online.json
+          git diff --cached --quiet || (git commit -m "Precios en línea $(date -u +%F)" && git push)

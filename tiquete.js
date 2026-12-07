@@ -13,14 +13,14 @@ export function precioDe(txt) {
 }
 
 export function tamanoDe(linea) {
-  const m = sinTildes(linea).toUpperCase().match(/(\d+(?:[.,]\d+)?)\s*(KGS?|K|GRS?|G|ML|LTS?|L|UND?|U)\b/);
+  const m = sinTildes(linea).toUpperCase().match(/(\d+(?:[.,]\d+)?)\s*(KGS?|K|GRS?|G|ML|LTS?|L|UNIDADES|UNIDAD|UNDS?|UN|U|ROLLOS)\b/);
   if (!m) return null;
   const n = Number(m[1].replace(',', '.')), u = m[2];
   if (u[0] === 'K') return { tamano: n, unidad: 'kg' };
   if (u[0] === 'G') return { tamano: n / 1000, unidad: 'kg' };
   if (u === 'ML') return { tamano: n / 1000, unidad: 'L' };
   if (u[0] === 'L') return { tamano: n, unidad: 'L' };
-  return { tamano: n, unidad: 'u' };
+  return { tamano: n, unidad: 'u' }; // unidades, rollos
 }
 
 // shortcut: toma el último número de la línea como precio; en líneas "2 X ..." puede ser el total, el usuario lo corrige al revisar.
