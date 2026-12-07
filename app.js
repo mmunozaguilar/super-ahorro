@@ -1,6 +1,7 @@
 import { optimizar, preciosVigentes } from './optimizador.js';
 import { leerTiquete, adivinarProducto, normalizar } from './tiquete.js';
 import { sugerir } from './sugerencias.js';
+import { listaAEnlace, enlaceALista } from './enlace.js';
 
 const KEY = 'compras.v1';
 const PASAJE = 500; // pasaje de bus aproximado: evita mandarla a 2 súper por ahorrar unos colones
@@ -38,6 +39,7 @@ async function iniciar() {
   }
   s.historial ??= [];
   navigator.storage?.persist?.();
+  recibirLista();
   render();
   // Precios en línea (los baja a diario GitHub Actions); sin internet se usa la copia en caché o nada.
   fetch('precios-online.json').then(r => r.ok ? r.json() : null).then(j => {
@@ -52,6 +54,16 @@ async function iniciar() {
     guardar();
   }).catch(() => {});
 }
+
+// Abrió un enlace de lista que le mandaron por WhatsApp: la carga en su app.
+function recibirLista() {
+  const items = enlaceALista(location.hash);
+  history.replaceState(null, '', location.pathname); // que recargar no la vuelva a cargar
+  if (!items || (s.lista.length && !confirm(`Le mandaron una lista de ${items.length} cosas. ¿Cambiar su lista por esa?`))) return;
+  s.lista = items.map(i => ({ productoId: asegurarProducto(i.nombre, i.unidad).id, cantidad: i.cantidad, prioridad: i.prioridad }));
+  localStorage.setItem(KEY, JSON.stringify(s));
+}
+const enlaceLista = () => location.origin + location.pathname + listaAEnlace(s.lista.map(i => ({ ...i, nombre: prod(i.productoId).nombre, unidad: prod(i.productoId).unidad })));
 
 let web = null;
 const tiendaPorNombre = n => s.tiendas.find(t => t.nombre.toLowerCase() === n.toLowerCase());
@@ -203,7 +215,7 @@ async function enviarPDF(boton) {
   boton.disabled = true;
   try {
     if (!pdfListo) { boton.textContent = 'Preparando el PDF…'; pdfListo = await crearPDF(); }
-    if (navigator.canShare?.({ files: [pdfListo] })) await navigator.share({ files: [pdfListo], title: 'Lista de compras' });
+    if (navigator.canShare?.({ files: [pdfListo] })) await navigator.share({ files: [pdfListo], title: 'Lista de compras', text: 'Lista de compras. Para verla en Súper Ahorro: ' + enlaceLista() });
     else { const url = URL.createObjectURL(pdfListo); window.open(url, '_blank'); setTimeout(() => URL.revokeObjectURL(url), 60000); }
     pdfListo = null;
     boton.textContent = TEXTO_PDF;
