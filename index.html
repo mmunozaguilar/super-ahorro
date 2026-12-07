@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Súper Ahorro</title>
-<meta name="theme-color" content="#d63a4b">
+<meta name="theme-color" content="#6b4a2f">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Súper Ahorro">
 <style>
-  :root { --bg:#fee7e5; --card:#fff; --ink:#3b1f27; --sub:#985a6a; --pri:#d63a4b; --sobre-pri:#fff; --ok:#985a6a; --acento:#f6c23e; --destaque:#fdf0cf; --mal:#a52a3a; --borde:#f3cfd0; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#22171b; --card:#2e2025; --ink:#fee7e5; --sub:#d9a5b0; --pri:#d96c7b; --sobre-pri:#22171b; --ok:#f6c23e; --destaque:#4a3916; --mal:#ff9aa5; --borde:#4a3138; } }
+  :root { --bg:#f0ede3; --card:#fffdf7; --ink:#2e2118; --sub:#7d6450; --pri:#6b4a2f; --sobre-pri:#f0ede3; --ok:#6b4a2f; --acento:#efe3b9; --destaque:#efe3b9; --mal:#a52a3a; --borde:#e2dccb; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#1f1812; --card:#2a2119; --ink:#f0ede3; --sub:#c2ad8f; --pri:#efe3b9; --sobre-pri:#2e2118; --ok:#efe3b9; --acento:#b8925a; --destaque:#4a3c22; --mal:#ff9aa5; --borde:#3d3024; } }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.4 system-ui, -apple-system, sans-serif; padding-bottom:calc(72px + env(safe-area-inset-bottom)); }
   header { padding:calc(14px + env(safe-area-inset-top)) 16px 10px; }
@@ -31,10 +31,10 @@
   li small, .sub { color:var(--sub); } .compra li span { margin-left:auto; }
   .x { border:0; background:none; color:var(--sub); font-size:22px; min-height:38px; padding:0 8px; cursor:pointer; }
   .pri { width:24px; height:24px; border-radius:50%; display:grid; place-items:center; font-size:13px; font-weight:700; color:#fff; }
-  .p1 { background:var(--pri); } .p2 { background:var(--acento); color:#3b1f27; } .p3 { background:#985a6a; }
+  .p1 { background:var(--pri); color:var(--sobre-pri); } .p2 { background:var(--acento); color:#2e2118; } .p3 { background:#a08670; }
   .total { display:flex; justify-content:space-between; align-items:baseline; font-size:18px; } .total b { font-size:26px; color:var(--pri); }
   .ok { color:var(--ok); font-weight:600; } .mal { color:var(--mal); }
-  .mejor { background:var(--destaque); border-left:4px solid var(--acento); border-radius:8px; padding-left:6px; }
+  .mejor { background:var(--destaque); border-left:4px solid var(--pri); border-radius:8px; padding-left:6px; }
   #revision li input { min-width:0; } #revision li input[type=checkbox] { width:22px; min-height:22px; accent-color:var(--pri); } #revision li { gap:6px; } #revision li input[type=text] { flex:1 1 90px; width:auto; } #revision li input.n { flex:0 0 66px; } #revision li small { flex-basis:100%; }
   #tabla-precios li b { margin-left:auto; } #tabla-precios li small { order:3; flex-basis:100%; }
   .vacio { color:var(--sub); }
