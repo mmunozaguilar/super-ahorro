@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Súper Ahorro</title>
+<meta name="theme-color" content="#1f6f4a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Súper Ahorro">
+<style>
+  :root { --bg:#f6f4ee; --card:#fff; --ink:#1d2420; --sub:#6b726d; --verde:#1f6f4a; --verde-claro:#e3f1e8; --rojo:#b3261e; --borde:#e2ded4; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141815; --card:#1e2420; --ink:#eef1ee; --sub:#9aa39d; --verde:#5cc08a; --verde-claro:#1f3328; --rojo:#ff8a80; --borde:#2e3631; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.4 system-ui, -apple-system, sans-serif; padding-bottom:calc(72px + env(safe-area-inset-bottom)); }
+  header { padding:calc(14px + env(safe-area-inset-top)) 16px 10px; }
+  header h1 { margin:0; font-size:22px; color:var(--verde); }
+  main { max-width:640px; margin:0 auto; padding:0 16px; }
+  h2 { font-size:17px; margin:18px 0 8px; } h3 { font-size:16px; margin:14px 0 4px; display:flex; justify-content:space-between; }
+  .card { background:var(--card); border:1px solid var(--borde); border-radius:14px; padding:12px 14px; margin:10px 0; }
+  form { display:flex; flex-wrap:wrap; gap:8px; }
+  input, select, button { font:inherit; font-size:16px; border-radius:10px; border:1px solid var(--borde); padding:10px; background:var(--card); color:var(--ink); min-height:44px; }
+  form input[list], #nueva-tienda { flex:1 1 100%; }
+  form input[type=number] { flex:1 1 90px; min-width:0; }
+  button[type=submit], .btn { background:var(--verde); color:#fff; border:0; font-weight:600; flex:1 1 100%; cursor:pointer; }
+  ul { list-style:none; margin:0; padding:0; }
+  li { display:flex; align-items:center; gap:8px; padding:8px 0; border-bottom:1px solid var(--borde); flex-wrap:wrap; }
+  li:last-child { border-bottom:0; }
+  li .nom { flex:1; min-width:120px; } li input { width:80px; min-height:38px; padding:6px; }
+  li small, .sub { color:var(--sub); } .compra li span { margin-left:auto; }
+  .x { border:0; background:none; color:var(--sub); font-size:22px; min-height:38px; padding:0 8px; cursor:pointer; }
+  .pri { width:24px; height:24px; border-radius:50%; display:grid; place-items:center; font-size:13px; font-weight:700; color:#fff; }
+  .p1 { background:var(--verde); } .p2 { background:#c08a1e; } .p3 { background:#8a8f8b; }
+  .total { display:flex; justify-content:space-between; align-items:baseline; font-size:18px; } .total b { font-size:26px; color:var(--verde); }
+  .ok { color:var(--verde); font-weight:600; } .mal { color:var(--rojo); }
+  .mejor { background:var(--verde-claro); border-radius:8px; padding-left:6px; }
+  #tabla-precios li b { margin-left:auto; } #tabla-precios li small { order:3; flex-basis:100%; }
+  .vacio { color:var(--sub); }
+  nav { position:fixed; bottom:0; left:0; right:0; display:flex; background:var(--card); border-top:1px solid var(--borde); padding-bottom:env(safe-area-inset-bottom); }
+  nav button { flex:1; border:0; border-radius:0; background:none; padding:12px 0; color:var(--sub); font-weight:600; }
+  nav button[aria-selected=true] { color:var(--verde); box-shadow:inset 0 3px 0 var(--verde); }
+  label { display:flex; align-items:center; gap:6px; color:var(--sub); }
+  .fila { display:flex; gap:8px; } .fila > * { flex:1; min-width:0; }
+  .fila label input { flex:1; min-width:0; } #periodo { flex:0 0 auto; }
+</style>
+</head>
+<body>
+<header><h1>Súper Ahorro</h1></header>
+<main>
+  <p id="pista-ios" class="card sub" hidden>Para instalar: toque Compartir ⬆️ y luego "Agregar a inicio".</p>
+  <datalist id="productos"></datalist>
+
+  <section id="lista">
+    <div class="card">
+      <div class="fila">
+        <label>Presupuesto ₡ <input id="presupuesto" type="number" inputmode="numeric" min="0" placeholder="sin límite"></label>
+        <select id="periodo" aria-label="Periodo"><option value="quincena">Quincena</option><option value="mes">Mes</option></select>
+      </div>
+    </div>
+    <form id="form-lista" class="card">
+      <input id="prod-lista" list="productos" placeholder="Producto (ej. arroz)" required autocomplete="off">
+      <input id="cant-lista" type="text" inputmode="decimal" placeholder="Cantidad" aria-label="Cantidad">
+      <select id="uni-lista" aria-label="Unidad"><option>kg</option><option>L</option><option>u</option></select>
+      <select id="pri-lista" aria-label="Prioridad"><option value="1">1 Básico</option><option value="2" selected>2 Importante</option><option value="3">3 Prescindible</option></select>
+      <button type="submit">Agregar a la lista</button>
+    </form>
+    <ul id="items" class="card"></ul>
+    <h2>Dónde comprar</h2>
+    <div id="resultado" class="card"></div>
+  </section>
+
+  <section id="precios" hidden>
+    <form id="form-precio" class="card">
+      <select id="tienda-precio" aria-label="Tienda" style="flex:1 1 100%"></select>
+      <input id="prod-precio" list="productos" placeholder="Producto" required autocomplete="off">
+      <input id="precio" type="number" inputmode="numeric" min="1" placeholder="Precio ₡" required aria-label="Precio">
+      <input id="tamano" type="text" inputmode="decimal" placeholder="Tamaño" required aria-label="Tamaño del paquete">
+      <select id="uni-precio" aria-label="Unidad"><option>kg</option><option>L</option><option>u</option></select>
+      <button type="submit">Guardar precio</button>
+      <p class="sub" style="margin:0">Tamaño en la unidad del producto: 1,8 kg; 0,946 L; 12 u.</p>
+    </form>
+    <div id="tabla-precios"></div>
+  </section>
+
+  <section id="ajustes" hidden>
+    <h2>Tiendas</h2>
+    <p class="sub">Costo de viaje (bus, gasolina): sirve para decidir si vale la pena ir a una segunda tienda.</p>
+    <ul id="tiendas" class="card"></ul>
+    <form id="form-tienda" class="card">
+      <input id="nueva-tienda" placeholder="Otra tienda" required>
+      <button type="submit">Agregar tienda</button>
+    </form>
+    <h2>Respaldo</h2>
+    <p class="sub">Los datos viven solo en este teléfono. Exporte un respaldo de vez en cuando.</p>
+    <div class="card fila">
+      <button id="exportar" class="btn">Exportar</button>
+      <label class="btn" style="justify-content:center;padding:10px;border-radius:10px">Importar<input id="importar" type="file" accept="application/json" hidden></label>
+    </div>
+  </section>
+</main>
+<nav>
+  <button data-tab="lista" aria-selected="true">Lista</button>
+  <button data-tab="precios" aria-selected="false">Precios</button>
+  <button data-tab="ajustes" aria-selected="false">Ajustes</button>
+</nav>
+<script type="module" src="app.js"></script>
+</body>
+</html>
