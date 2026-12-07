@@ -12,9 +12,7 @@ export const CADENAS = [
 
 // Palabras de productos procesados o de otra cosa; se descartan salvo que el nombre del catálogo las tenga.
 const EXCLUIR = ['CON', 'VOLTEADOS', 'VOLTEADO', 'SABOR', 'POLVO', 'CONDENSADA', 'EVAPORADA', 'FRITO', 'FRITAS', 'PERRO', 'PERROS', 'GATO', 'GATOS', 'BEBE', 'HARINA', 'GALLETA', 'GALLETAS', 'CEREAL',
-  'MANI', 'AHUMADA', 'AHUMADO', 'CONGELADO', 'CONGELADA', 'ENLATADO', 'LATA', 'ENCURTIDOS', 'PICADA', 'RALLADA', 'LIMPIEZA', 'ALMENDRA', 'HUMEDO', 'HUMEDAS'];
-// shortcut: frutas y verduras frescas se venden por kg sin tamaño en el nombre; se dejan fuera hasta leer su precio por kg.
-const SIN_WEB = ['Frutas y verduras'];
+  'MANI', 'AHUMADA', 'AHUMADO', 'CONGELADO', 'CONGELADA', 'ENLATADO', 'LATA', 'ENCURTIDOS', 'PICADA', 'RALLADA', 'LIMPIEZA', 'ALMENDRA', 'HUMEDO', 'HUMEDAS', 'PACK', 'TABLETA', 'TABLETAS', 'CAPSULAS', 'CODORNIZ'];
 const TOPE = { kg: 25, L: 25, u: 500 }; // tamaños mayores son errores del sitio ("2838 L")
 const pega = (a, b) => { const k = Math.min(4, a.length, b.length); return k >= 3 && a.slice(0, k) === b.slice(0, k); };
 
@@ -28,7 +26,10 @@ export function elegir(cat, resultados) {
     if (!ws.length || !pega(ws[0], pals[0])) continue; // el tipo de producto va primero: "Frijoles Negros Ducal"
     if (!ws.every(w => pals.some(x => pega(w, x)))) continue;
     if (pals.some(x => EXCLUIR.includes(x) && !ws.includes(x))) continue;
-    const t = tamanoDe(r.nombre);
+    // Frescos: solo de la sección de frutas y verduras (evita "papas tostadas", "jugo de tomate").
+    if (cat.categoria === 'Frutas y verduras' && !/frutas y verduras/i.test(r.categorias ?? '')) continue;
+    // Lo que se vende por peso (measurementUnit kg) trae el precio por kg; si no, el tamaño sale del nombre o "unidad" = 1.
+    const t = r.porKg ? { tamano: 1, unidad: 'kg' } : tamanoDe(r.nombre) ?? (pals.includes('UNIDAD') ? { tamano: 1, unidad: 'u' } : null);
     if (!t || t.unidad !== cat.unidad || !(t.tamano > 0) || t.tamano > TOPE[t.unidad]) continue;
     const c = { nombre: r.nombre, precio: r.precio, tamano: t.tamano, url: r.url };
     if (!mejor || c.precio / c.tamano < mejor.precio / mejor.tamano) mejor = c;
@@ -42,18 +43,19 @@ async function buscar(host, texto) {
   if (!r.ok && r.status !== 206) throw new Error(`${r.status} ${url}`);
   return (await r.json()).map(p => {
     const o = p.items?.[0]?.sellers?.[0]?.commertialOffer ?? {};
-    return { nombre: p.productName, precio: o.Price, disponible: o.AvailableQuantity, url: p.link };
+    return { nombre: p.productName, precio: o.Price, disponible: o.AvailableQuantity, url: p.link,
+      porKg: p.items?.[0]?.measurementUnit === 'kg', categorias: (p.categories ?? []).join(' ') };
   });
 }
 
 async function main() {
-  const catalogo = JSON.parse(await readFile(new URL('../catalogo.json', import.meta.url))).filter(c => !SIN_WEB.includes(c.categoria));
+  const catalogo = JSON.parse(await readFile(new URL('../catalogo.json', import.meta.url)));
   const precios = [];
   let fallos = 0;
   for (const cadena of CADENAS) {
     for (const cat of catalogo) {
       try {
-        const m = elegir(cat, await buscar(cadena.host, cat.nombre));
+        const m = elegir(cat, await buscar(cadena.host, cat.buscar ?? cat.nombre));
         if (m) precios.push({ producto: cat.nombre, tienda: cadena.tienda, ...m });
       } catch (e) { fallos++; console.error(e.message); }
       await new Promise(r => setTimeout(r, 400)); // ir despacio con su servidor

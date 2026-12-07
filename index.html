@@ -10,65 +10,104 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Súper Ahorro">
 <style>
-  :root { --bg:#f0ede3; --card:#fffdf7; --ink:#2e2118; --sub:#7d6450; --pri:#6b4a2f; --sobre-pri:#f0ede3; --ok:#6b4a2f; --acento:#efe3b9; --destaque:#efe3b9; --mal:#a52a3a; --borde:#e2dccb; }
+  :root { --bg:#f0ede3; --card:#fffdf7; --ink:#2e2118; --sub:#6e5644; --pri:#6b4a2f; --sobre-pri:#f0ede3; --ok:#6b4a2f; --acento:#efe3b9; --destaque:#efe3b9; --mal:#a52a3a; --borde:#e2dccb; }
   @media (prefers-color-scheme: dark) { :root { --bg:#1f1812; --card:#2a2119; --ink:#f0ede3; --sub:#c2ad8f; --pri:#efe3b9; --sobre-pri:#2e2118; --ok:#efe3b9; --acento:#b8925a; --destaque:#4a3c22; --mal:#ff9aa5; --borde:#3d3024; } }
-  * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.4 system-ui, -apple-system, sans-serif; padding-bottom:calc(72px + env(safe-area-inset-bottom)); }
-  header { padding:calc(14px + env(safe-area-inset-top)) 16px 10px; }
-  header h1 { margin:0; font-size:22px; color:var(--pri); }
+  * { box-sizing:border-box; } [hidden] { display:none !important; }
+  /* Pensado para una persona mayor: letra grande, botones grandes, una cosa por fila. */
+  body { margin:0; background:var(--bg); color:var(--ink); font:19px/1.45 system-ui, -apple-system, sans-serif; padding-bottom:calc(88px + env(safe-area-inset-bottom)); }
+  header { padding:calc(16px + env(safe-area-inset-top)) 16px 4px; }
+  header h1 { margin:0; font-size:28px; color:var(--pri); }
   main { max-width:640px; margin:0 auto; padding:0 16px; }
-  h2 { font-size:17px; margin:18px 0 8px; } h3 { font-size:16px; margin:14px 0 4px; display:flex; justify-content:space-between; }
-  .card { background:var(--card); border:1px solid var(--borde); border-radius:14px; padding:12px 14px; margin:10px 0; }
-  form { display:flex; flex-wrap:wrap; gap:8px; }
-  input, select, button { font:inherit; font-size:16px; border-radius:10px; border:1px solid var(--borde); padding:10px; background:var(--card); color:var(--ink); min-height:44px; }
+  h2 { font-size:22px; margin:24px 0 8px; } h3 { font-size:20px; margin:16px 0 4px; display:flex; justify-content:space-between; gap:8px; }
+  .card { background:var(--card); border:1px solid var(--borde); border-radius:16px; padding:14px 16px; margin:12px 0; }
+  form { display:flex; flex-wrap:wrap; gap:10px; }
+  input, select, button { font:inherit; font-size:19px; border-radius:12px; border:2px solid var(--borde); padding:12px; background:var(--card); color:var(--ink); min-height:56px; }
+  input:focus, select:focus { outline:3px solid var(--pri); outline-offset:1px; }
   form input[list], #nueva-tienda { flex:1 1 100%; }
-  form input[type=number] { flex:1 1 90px; min-width:0; }
-  button[type=submit], .btn { background:var(--pri); color:var(--sobre-pri); border:0; font-weight:600; flex:1 1 100%; cursor:pointer; }
+  form input[inputmode] { flex:1 1 90px; min-width:0; }
+  button[type=submit], .btn { background:var(--pri); color:var(--sobre-pri); border:0; font-weight:700; flex:1 1 100%; cursor:pointer; min-height:60px; }
+  .btn-grande { width:100%; font-size:21px; min-height:68px; border-radius:16px; }
+  .btn-suave { background:var(--acento); color:#2e2118; }
   ul { list-style:none; margin:0; padding:0; }
-  li { display:flex; align-items:center; gap:8px; padding:8px 0; border-bottom:1px solid var(--borde); flex-wrap:wrap; }
+  li { display:flex; align-items:center; gap:10px; padding:12px 0; border-bottom:1px solid var(--borde); flex-wrap:wrap; }
   li:last-child { border-bottom:0; }
-  li .nom { flex:1; min-width:120px; } li input { width:80px; min-height:38px; padding:6px; }
-  li small, .sub { color:var(--sub); } .compra li span { margin-left:auto; }
-  .x { border:0; background:none; color:var(--sub); font-size:22px; min-height:38px; padding:0 8px; cursor:pointer; }
-  .pri { width:24px; height:24px; border-radius:50%; display:grid; place-items:center; font-size:13px; font-weight:700; color:#fff; }
+  li .nom { flex:1 1 140px; font-weight:600; } li input { width:90px; min-height:48px; padding:8px; }
+  li small, .sub { color:var(--sub); } .compra li span { margin-left:auto; font-weight:600; }
+  button { touch-action:manipulation; }
+  .x { display:inline-grid; place-items:center; text-decoration:none; border:0; background:none; color:var(--sub); font-size:26px; min-width:52px; min-height:52px; padding:0; cursor:pointer; }
+  .pri { width:30px; height:30px; flex:0 0 30px; border-radius:50%; display:grid; place-items:center; font-size:16px; font-weight:700; color:#fff; }
   .p1 { background:var(--pri); color:var(--sobre-pri); } .p2 { background:var(--acento); color:#2e2118; } .p3 { background:#a08670; }
-  .total { display:flex; justify-content:space-between; align-items:baseline; font-size:18px; } .total b { font-size:26px; color:var(--pri); }
-  .ok { color:var(--ok); font-weight:600; } .mal { color:var(--mal); }
-  .mejor { background:var(--destaque); border-left:4px solid var(--pri); border-radius:8px; padding-left:6px; }
-  #revision li input { min-width:0; } #revision li input[type=checkbox] { width:22px; min-height:22px; accent-color:var(--pri); } #revision li { gap:6px; } #revision li input[type=text] { flex:1 1 90px; width:auto; } #revision li input.n { flex:0 0 66px; } #revision li small { flex-basis:100%; }
+  .cant { display:flex; align-items:center; gap:6px; margin-left:auto; }
+  .cant button { width:52px; min-height:52px; padding:0; font-size:26px; font-weight:700; background:var(--acento); color:#2e2118; border:0; }
+  .cant b { min-width:76px; text-align:center; }
+  #tiendas .nom { flex-basis:100%; } #tiendas label { flex:1; } #tiendas .x { margin-left:auto; }
+  .tag { background:var(--acento); color:#2e2118; border-radius:8px; padding:2px 8px; font-size:15px; font-weight:600; }
+  .chips { display:flex; flex-wrap:wrap; gap:10px; }
+  .chips button { min-height:56px; border-radius:28px; padding:8px 18px; background:var(--card); border:2px solid var(--pri); color:var(--ink); font-weight:600; }
+  .total { display:flex; justify-content:space-between; align-items:baseline; font-size:21px; } .total b { font-size:32px; color:var(--pri); }
+  .ok { color:var(--ok); font-weight:700; } .mal { color:var(--mal); font-weight:600; }
+  .mejor { background:var(--destaque); border-left:5px solid var(--pri); border-radius:10px; padding-left:8px; }
+  .aviso { background:var(--destaque); border-radius:12px; padding:12px; font-weight:600; }
+  details summary { cursor:pointer; color:var(--sub); padding:14px 0; font-size:18px; }
+  #revision li input { min-width:0; } #revision li input[type=checkbox] { width:44px; min-height:44px; accent-color:var(--pri); } #revision li { gap:8px; } #revision li input[type=text] { flex:1 1 110px; width:auto; } #revision li input.n { flex:0 0 84px; } #revision li small { flex-basis:100%; }
   #tabla-precios li b { margin-left:auto; } #tabla-precios li small { order:3; flex-basis:100%; }
-  .vacio { color:var(--sub); }
-  nav { position:fixed; bottom:0; left:0; right:0; display:flex; background:var(--card); border-top:1px solid var(--borde); padding-bottom:env(safe-area-inset-bottom); }
-  nav button { flex:1; border:0; border-radius:0; background:none; padding:12px 0; color:var(--sub); font-weight:600; }
-  nav button[aria-selected=true] { color:var(--pri); box-shadow:inset 0 3px 0 var(--pri); }
-  label { display:flex; align-items:center; gap:6px; color:var(--sub); }
-  .fila { display:flex; gap:8px; } .fila > * { flex:1; min-width:0; }
-  .fila label input { flex:1; min-width:0; } #periodo { flex:0 0 auto; }
+  nav { position:fixed; bottom:0; left:0; right:0; display:flex; background:var(--card); border-top:2px solid var(--borde); padding-bottom:env(safe-area-inset-bottom); }
+  nav button { flex:1; border:0; border-radius:0; background:none; min-height:72px; color:var(--sub); font-weight:700; font-size:17px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; }
+  nav button span { font-size:26px; pointer-events:none; }
+  nav button[aria-selected=true] { color:var(--pri); box-shadow:inset 0 4px 0 var(--pri); background:var(--destaque); }
+  label { display:flex; align-items:center; gap:8px; color:var(--sub); }
+  .fila { display:flex; gap:10px; flex-wrap:wrap; } .fila > * { flex:1 1 140px; min-width:0; }
+  .fila label input { flex:1; min-width:0; }
 </style>
 </head>
 <body>
 <header><h1>Súper Ahorro</h1></header>
 <main>
-  <p id="pista-ios" class="card sub" hidden>Para instalar: toque Compartir ⬆️ y luego "Agregar a inicio".</p>
+  <p id="pista-ios" class="card sub" hidden>Instálela antes de empezar: toque Compartir ⬆️ y luego "Agregar a inicio". Si la usa desde Safari, el iPhone puede borrar su lista si pasa una semana sin abrirla.</p>
   <datalist id="productos"></datalist>
 
   <section id="lista">
     <div class="card">
-      <div class="fila">
-        <label>Presupuesto ₡ <input id="presupuesto" type="number" inputmode="numeric" min="0" placeholder="sin límite"></label>
+      <label for="presupuesto" style="color:var(--ink);font-weight:600">¿Cuánto tiene para gastar?</label>
+      <div class="fila" style="margin-top:8px">
+        <input id="presupuesto" type="text" inputmode="numeric" placeholder="₡ (opcional)">
         <select id="periodo" aria-label="Periodo"><option value="quincena">Quincena</option><option value="mes">Mes</option></select>
       </div>
     </div>
+
+    <div id="inicio" class="card" hidden></div>
+
+    <h2 id="titulo-items" hidden>Lo que voy a comprar</h2>
+    <p id="deshacer-aviso" class="aviso" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap" hidden></p>
+    <ul id="items" class="card" hidden></ul>
+
+    <div id="sugerencias" hidden>
+      <h2>¿Le falta algo? Toque para agregar</h2>
+      <div class="chips card" id="chips"></div>
+    </div>
+
     <form id="form-lista" class="card">
-      <input id="prod-lista" list="productos" placeholder="Producto (ej. arroz)" required autocomplete="off">
-      <input id="cant-lista" type="text" inputmode="decimal" placeholder="Cantidad" aria-label="Cantidad">
-      <select id="uni-lista" aria-label="Unidad"><option>kg</option><option>L</option><option>u</option></select>
-      <select id="pri-lista" aria-label="Prioridad"><option value="1">1 Básico</option><option value="2" selected>2 Importante</option><option value="3">3 Prescindible</option></select>
-      <button type="submit">Agregar a la lista</button>
+      <label for="prod-lista" style="color:var(--ink);font-weight:600;flex-basis:100%">Agregar otra cosa</label>
+      <input id="prod-lista" list="productos" placeholder="Escriba, por ejemplo: arroz" required autocomplete="off">
+      <details style="flex-basis:100%">
+        <summary>Más opciones (cantidad, importancia)</summary>
+        <div class="fila">
+          <input id="cant-lista" type="text" inputmode="decimal" placeholder="Cantidad" aria-label="Cantidad">
+          <select id="uni-lista" aria-label="Unidad"><option value="kg">kilos</option><option value="L">litros</option><option value="u">unidades</option></select>
+          <select id="pri-lista" aria-label="Importancia"><option value="1">Muy necesario</option><option value="2" selected>Necesario</option><option value="3">Si alcanza</option></select>
+        </div>
+      </details>
+      <button type="submit">➕ Agregar</button>
     </form>
-    <ul id="items" class="card"></ul>
-    <h2>Dónde comprar</h2>
-    <div id="resultado" class="card"></div>
+
+    <div id="bloque-resultado" hidden>
+      <h2>Dónde le sale más barato</h2>
+      <div id="resultado" class="card"></div>
+      <button id="enviar-pdf" class="btn btn-grande btn-suave">📤 Enviar lista en PDF</button>
+      <p class="sub" style="text-align:center;margin-top:6px">Para mandarla por WhatsApp o correo.</p>
+      <button id="ya-compre" class="btn btn-grande">✅ Ya hice la compra</button>
+      <p class="sub" style="text-align:center">Al tocarlo se guarda en su historial y la próxima lista se arma sola.</p>
+    </div>
   </section>
 
   <section id="precios" hidden>
@@ -80,7 +119,7 @@
     </div>
     <form id="form-precio" class="card">
       <input id="prod-precio" list="productos" placeholder="Producto" required autocomplete="off">
-      <input id="precio" type="number" inputmode="numeric" min="1" placeholder="Precio ₡" required aria-label="Precio">
+      <input id="precio" type="text" inputmode="numeric" placeholder="Precio ₡" required aria-label="Precio">
       <input id="tamano" type="text" inputmode="decimal" placeholder="Tamaño" required aria-label="Tamaño del paquete">
       <select id="uni-precio" aria-label="Unidad"><option>kg</option><option>L</option><option>u</option></select>
       <button type="submit">Guardar precio</button>
@@ -91,24 +130,26 @@
 
   <section id="ajustes" hidden>
     <h2>Tiendas</h2>
-    <p class="sub">Costo de viaje (bus, gasolina): sirve para decidir si vale la pena ir a una segunda tienda.</p>
+    <p class="sub">Cuánto le cuesta llegar (bus, taxi o gasolina). Así la app sabe si vale la pena ir a una segunda tienda.</p>
     <ul id="tiendas" class="card"></ul>
     <form id="form-tienda" class="card">
       <input id="nueva-tienda" placeholder="Otra tienda" required>
       <button type="submit">Agregar tienda</button>
     </form>
+    <h2>Mis compras anteriores</h2>
+    <ul id="historial" class="card"></ul>
     <h2>Respaldo</h2>
-    <p class="sub">Los datos viven solo en este teléfono. Exporte un respaldo de vez en cuando.</p>
+    <p class="sub">Los datos viven solo en este teléfono. Guarde una copia de vez en cuando por si cambia de teléfono.</p>
     <div class="card fila">
-      <button id="exportar" class="btn">Exportar</button>
-      <label class="btn" style="justify-content:center;padding:10px;border-radius:10px">Importar<input id="importar" type="file" accept="application/json" hidden></label>
+      <button id="exportar" class="btn">💾 Guardar copia</button>
+      <label class="btn" style="justify-content:center;padding:10px;border-radius:10px">📂 Recuperar copia<input id="importar" type="file" accept="application/json" hidden></label>
     </div>
   </section>
 </main>
 <nav>
-  <button data-tab="lista" aria-selected="true">Lista</button>
-  <button data-tab="precios" aria-selected="false">Precios</button>
-  <button data-tab="ajustes" aria-selected="false">Ajustes</button>
+  <button data-tab="lista" aria-selected="true"><span>🛒</span>Mi compra</button>
+  <button data-tab="precios" aria-selected="false"><span>🏷️</span>Precios</button>
+  <button data-tab="ajustes" aria-selected="false"><span>⚙️</span>Ajustes</button>
 </nav>
 <script type="module" src="app.js"></script>
 </body>

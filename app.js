@@ -1,14 +1,18 @@
 import { optimizar, preciosVigentes } from './optimizador.js';
 import { leerTiquete, adivinarProducto, normalizar } from './tiquete.js';
+import { sugerir } from './sugerencias.js';
 
 const KEY = 'compras.v1';
+const PASAJE = 500; // pasaje de bus aproximado: evita mandarla a 2 súper por ahorrar unos colones
 const TIENDAS = ['Pali', 'CoopePalmares', 'Compre Bien', 'Los Chinos de Carranza', 'Masxmenos'];
 const $ = sel => document.querySelector(sel);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const col = n => '₡' + Math.round(n).toLocaleString('es-CR');
 const uid = () => Math.random().toString(36).slice(2, 9);
 const num = v => Number(String(v).trim().replace(',', '.'));
-const hoy = () => new Date().toISOString().slice(0, 10);
+const hoy = () => new Date().toLocaleDateString('en-CA'); // AAAA-MM-DD en hora de Costa Rica
+const fechaBonita = f => new Date(f + 'T12:00').toLocaleDateString('es-CR', { day: 'numeric', month: 'long' });
+const entero = v => Number(String(v).replace(/\D/g, '')); // "50.000" → 50000
 
 let s;
 function cargar() {
@@ -21,16 +25,18 @@ function guardar() {
 async function iniciar() {
   s = cargar();
   if (!s) {
-    const cat = await fetch('catalogo.json').then(r => r.json());
+    const cat = await fetch('catalogo.json').then(r => r.json()).catch(() => null);
+    if (!cat) { document.querySelector('main').innerHTML = '<p class="card aviso">Abra la app con internet la primera vez para preparar la lista.</p>'; return; }
     s = {
       v: 1,
-      tiendas: TIENDAS.map(nombre => ({ id: uid(), nombre, costoViaje: 0 })),
+      tiendas: TIENDAS.map(nombre => ({ id: uid(), nombre, costoViaje: PASAJE })),
       productos: cat.map(p => ({ id: uid(), ...p })),
       precios: [], lista: [],
       ajustes: { presupuesto: null, periodo: 'quincena' },
     };
     localStorage.setItem(KEY, JSON.stringify(s));
   }
+  s.historial ??= [];
   navigator.storage?.persist?.();
   render();
   // Precios en línea (los baja a diario GitHub Actions); sin internet se usa la copia en caché o nada.
@@ -41,7 +47,7 @@ async function iniciar() {
     for (const nombre of new Set(j.precios.map(p => p.tienda))) {
       if (s.webVistas.includes(nombre)) continue; // si el usuario la borró, no volver a agregarla
       s.webVistas.push(nombre);
-      if (!tiendaPorNombre(nombre)) s.tiendas.push({ id: uid(), nombre, costoViaje: 0 });
+      if (!tiendaPorNombre(nombre)) s.tiendas.push({ id: uid(), nombre, costoViaje: PASAJE });
     }
     guardar();
   }).catch(() => {});
@@ -74,51 +80,158 @@ function render() {
   if (tienda(sel)) $('#tienda-precio').value = sel;
   $('#presupuesto').value = s.ajustes.presupuesto ?? '';
   $('#periodo').value = s.ajustes.periodo;
-  renderLista(); renderPrecios(); renderTiendas();
+  renderLista(); renderPrecios(); renderTiendas(); renderHistorial();
 }
 
-function renderLista() {
-  $('#items').innerHTML = s.lista.length ? s.lista.map((i, k) => {
-    const p = prod(i.productoId);
-    return `<li><span class="pri p${i.prioridad}" title="Prioridad">${i.prioridad}</span>
-      <span class="nom">${esc(p.nombre)}</span>
-      <input type="text" inputmode="decimal" value="${i.cantidad}" data-cant="${k}" aria-label="Cantidad de ${esc(p.nombre)}"> <small>${p.unidad}</small>
-      <button class="x" data-quitar="${k}" aria-label="Quitar ${esc(p.nombre)}">×</button></li>`;
-  }).join('') : '<li class="vacio">Lista vacía. Agregue lo que necesita.</li>';
+const cap = x => x.charAt(0).toUpperCase() + x.slice(1);
+const UNI = { kg: ['kg', 'kg'], L: ['litro', 'litros'], u: ['unidad', 'unidades'] };
+const cantTxt = (c, unidad) => `${String(c).replace('.', ',')} ${(UNI[unidad] ?? [unidad, unidad])[c == 1 ? 0 : 1]}`;
+const paso = unidad => unidad === 'u' ? 1 : 0.5;
+let sugeridas = [], mensaje = '', quitado = null, ultimoToque = 0;
 
-  const precios = todosPrecios();
-  const r = optimizar({ tiendas: s.tiendas, precios, lista: s.lista, presupuesto: s.ajustes.presupuesto });
+function renderLista() {
+  const vacia = !s.lista.length;
+  // Nunca pantalla en blanco: con la lista vacía se ofrece llenarla con lo de siempre (o lo básico la primera vez).
+  const todas = sugerir({ historial: s.historial, productos: s.productos, lista: s.lista, max: 60 });
+  $('#inicio').hidden = !vacia;
+  if (vacia) {
+    const primera = !s.historial.length;
+    $('#inicio').innerHTML = (mensaje ? `<p class="aviso">${mensaje}</p>` : '') +
+      `<h2 style="margin-top:0">${primera ? '¡Bienvenida! Empecemos la lista' : 'Nueva compra'}</h2>
+      <p>${primera ? 'Le preparé una lista con lo básico. Después puede quitar o agregar lo que quiera.'
+        : `Según sus compras anteriores, esto es lo que suele llevar (${todas.length} cosas).`}</p>
+      <button id="llenar" class="btn btn-grande">${primera ? '🧺 Empezar con lo básico' : '🔁 Llenar con lo de siempre'}</button>`;
+  }
+  $('#titulo-items').hidden = $('#items').hidden = vacia;
+  $('#deshacer-aviso').hidden = !quitado;
+  if (quitado) $('#deshacer-aviso').innerHTML = `Quitó ${esc(prod(quitado.item.productoId).nombre)}. <button id="deshacer" class="btn btn-suave" style="flex:0 0 auto;min-height:52px;padding:0 18px;margin-left:auto">↩ Deshacer</button>`;
+  $('#items').innerHTML = s.lista.map((i, k) => {
+    const p = prod(i.productoId);
+    return `<li><span class="nom">${esc(cap(p.nombre))}${i.prioridad === 3 ? ' <small class="tag">si alcanza</small>' : ''}</span>
+      <span class="cant"><button data-menos="${k}" aria-label="Menos ${esc(p.nombre)}">−</button>
+      <b>${cantTxt(i.cantidad, p.unidad)}</b>
+      <button data-mas="${k}" aria-label="Más ${esc(p.nombre)}">+</button></span>
+      <button class="x" data-quitar="${k}" aria-label="Quitar ${esc(p.nombre)}">🗑</button></li>`;
+  }).join('');
+
+  sugeridas = sugerir({ historial: s.historial, productos: s.productos, lista: s.lista, max: 12 });
+  $('#sugerencias').hidden = vacia || !sugeridas.length;
+  $('#chips').innerHTML = sugeridas.map((x, k) => `<button data-sug="${k}">+ ${esc(cap(prod(x.productoId).nombre))} · ${cantTxt(x.cantidad, prod(x.productoId).unidad)}</button>`).join('');
+
+  $('#bloque-resultado').hidden = vacia;
+  if (vacia) return;
+  const { precios, r } = calcular();
   const pres = s.ajustes.presupuesto;
   const gasto = r.total + r.viaje;
   let h = '';
   if (r.tiendas.length) {
-    h += `<div class="total"><span>Total estimado</span><b>${col(gasto)}</b></div>`;
-    if (pres != null) h += `<p class="${gasto <= pres ? 'ok' : 'mal'}">Presupuesto ${col(pres)} · ${gasto <= pres ? 'sobra' : 'excede'} ${col(Math.abs(pres - gasto))}</p>`;
-    if (r.viaje) h += `<p class="sub">Incluye ${col(r.viaje)} de viaje</p>`;
+    h += `<div class="total"><span>Va a gastar más o menos</span><b>${col(gasto)}</b></div>`;
+    if (pres != null) h += `<p class="${gasto <= pres ? 'ok' : 'mal'}">${gasto <= pres ? `Le sobran ${col(pres - gasto)} de sus ${col(pres)}` : `Se pasa por ${col(gasto - pres)}`}</p>`;
+    if (r.viaje) h += `<p class="sub">Incluye ${col(r.viaje)} de pasajes</p>`;
     for (const t of r.tiendas) {
       const items = r.asignacion.filter(a => a.tiendaId === t);
-      h += `<h3>${esc(tienda(t).nombre)} <small>${col(items.reduce((x, a) => x + a.costo, 0))}</small></h3><ul class="compra">` +
-        items.map(a => `<li>${esc(prod(a.productoId).nombre)} <small>${a.cantidad} ${prod(a.productoId).unidad}</small><span>${col(a.costo)}</span></li>`).join('') + '</ul>';
+      h += `<h3>🏪 ${esc(tienda(t).nombre)} <small>${col(items.reduce((x, a) => x + a.costo, 0))}</small></h3><ul class="compra">` +
+        items.map(a => `<li>${esc(cap(prod(a.productoId).nombre))} <small>${cantTxt(a.cantidad, prod(a.productoId).unidad)}</small><span>${col(a.costo)}</span></li>`).join('') + '</ul>';
     }
     // Ahorro frente a comprar todo en la mejor tienda sola.
     const sola = s.tiendas.map(t => optimizar({ tiendas: [t], precios, lista: s.lista }))
       .filter(x => x.faltantes.length === 0 && x.tiendas.length).sort((a, b) => a.total + a.viaje - b.total - b.viaje)[0];
-    if (sola && r.tiendas.length > 1 && sola.total + sola.viaje > gasto) h += `<p class="ok">Ahorra ${col(sola.total + sola.viaje - gasto)} frente a ir solo a ${esc(tienda(sola.tiendas[0]).nombre)}</p>`;
+    if (sola && r.tiendas.length > 1 && sola.total + sola.viaje > gasto) h += `<p class="ok">Se ahorra ${col(sola.total + sola.viaje - gasto)} en vez de ir solo a ${esc(tienda(sola.tiendas[0]).nombre)}</p>`;
   }
   const aviso = (t, xs) => xs.length ? `<p class="mal">${t}: ${xs.map(i => esc(prod(i.productoId).nombre)).join(', ')}</p>` : '';
-  h += aviso('No alcanza el presupuesto, se quitó', r.quitados);
-  h += aviso('Sin precio en las tiendas elegidas', r.faltantes);
-  h += aviso('Sin ningún precio registrado (vaya a Precios)', r.sinPrecio);
-  $('#resultado').innerHTML = h || '<p class="sub">Agregue artículos y precios para ver dónde conviene comprar.</p>';
+  h += aviso('No alcanza la plata, se dejó para después', r.quitados);
+  h += aviso('No hay precio en esas tiendas', r.faltantes);
+  h += aviso('Todavía sin precio (anótelo en Precios o con la foto del tiquete)', r.sinPrecio);
+  $('#resultado').innerHTML = h;
+  $('#ya-compre').dataset.total = Math.round(gasto);
+  pdfListo = null; // la lista cambió
+  import(JSPDF).catch(() => {}); // precarga para que compartir sea inmediato
+}
+
+function calcular() {
+  const precios = todosPrecios();
+  return { precios, r: optimizar({ tiendas: s.tiendas, precios, lista: s.lista, presupuesto: s.ajustes.presupuesto }) };
+}
+
+// PDF de la lista, agrupado por tienda y con casillas para marcar. Se comparte por WhatsApp/correo desde el teléfono.
+const JSPDF = 'https://cdn.jsdelivr.net/npm/jspdf@4.2.1/+esm';
+const pc = n => '¢' + String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); // Helvetica del PDF no tiene ₡ ni espacios finos
+async function crearPDF() {
+  const { jsPDF } = await import(JSPDF);
+  const { r } = calcular();
+  const doc = new jsPDF({ unit: 'mm', format: 'a4' });
+  const pres = s.ajustes.presupuesto, gasto = r.total + r.viaje;
+  let y = 18;
+  const linea = (txt, { size = 13, bold = false, precio = null, casilla = false, sangria = 0 } = {}) => {
+    if (y > (size >= 16 ? 262 : 280)) { doc.addPage(); y = 18; } // un título nunca queda solo al pie
+    doc.setFont('helvetica', bold ? 'bold' : 'normal').setFontSize(size);
+    if (casilla) doc.rect(15 + sangria, y - 4, 4.5, 4.5);
+    doc.text(txt, 15 + sangria + (casilla ? 8 : 0), y);
+    if (precio != null) doc.text(precio, 195, y, { align: 'right' });
+    y += size * 0.5 + 2;
+  };
+  const fecha = new Date().toLocaleDateString('es-CR', { day: 'numeric', month: 'long', year: 'numeric' });
+  linea('Lista de compras', { size: 22, bold: true });
+  linea(`${s.ajustes.periodo === 'mes' ? 'Compra del mes' : 'Compra de la quincena'} · ${fecha}`, { size: 12 });
+  if (r.tiendas.length) linea(`Total estimado: ${pc(gasto)}${pres != null ? `   ·   Presupuesto: ${pc(pres)}` : ''}`, { size: 13, bold: true });
+  y += 3;
+  for (const t of r.tiendas) {
+    const items = r.asignacion.filter(a => a.tiendaId === t);
+    linea(tienda(t).nombre, { size: 16, bold: true, precio: pc(items.reduce((x, a) => x + a.costo, 0)) });
+    for (const a of items) linea(`${cap(prod(a.productoId).nombre)} — ${cantTxt(a.cantidad, prod(a.productoId).unidad)}`, { casilla: true, precio: pc(a.costo), sangria: 2 });
+    y += 3;
+  }
+  const otros = [...r.faltantes, ...r.sinPrecio];
+  if (otros.length) {
+    linea('Comprar donde convenga (sin precio todavía)', { size: 16, bold: true });
+    for (const i of otros) linea(`${cap(prod(i.productoId).nombre)} — ${cantTxt(i.cantidad, prod(i.productoId).unidad)}`, { casilla: true, sangria: 2 });
+    y += 3;
+  }
+  if (r.quitados.length) {
+    linea('Si alcanza la plata', { size: 16, bold: true });
+    for (const i of r.quitados) linea(`${cap(prod(i.productoId).nombre)} — ${cantTxt(i.cantidad, prod(i.productoId).unidad)}`, { casilla: true, sangria: 2 });
+    y += 3;
+  }
+  linea('Precios estimados: en la tienda pueden cambiar. Hecho con Súper Ahorro.', { size: 10 });
+  return new File([doc.output('blob')], `lista-compras-${hoy()}.pdf`, { type: 'application/pdf' });
+}
+
+let pdfListo = null;
+const TEXTO_PDF = '📤 Enviar lista en PDF';
+async function enviarPDF(boton) {
+  if (boton.disabled) return; // evita doble toque
+  boton.disabled = true;
+  try {
+    if (!pdfListo) { boton.textContent = 'Preparando el PDF…'; pdfListo = await crearPDF(); }
+    if (navigator.canShare?.({ files: [pdfListo] })) await navigator.share({ files: [pdfListo], title: 'Lista de compras' });
+    else { const url = URL.createObjectURL(pdfListo); window.open(url, '_blank'); setTimeout(() => URL.revokeObjectURL(url), 60000); }
+    pdfListo = null;
+    boton.textContent = TEXTO_PDF;
+  } catch (err) {
+    if (err.name === 'AbortError') { pdfListo = null; boton.textContent = TEXTO_PDF; return; } // la persona cerró el menú
+    // iPhone a veces pide un segundo toque si el PDF tardó en armarse: queda listo para el próximo.
+    const reintento = pdfListo && err.name === 'NotAllowedError';
+    boton.textContent = reintento ? '📤 Toque otra vez para enviar' : TEXTO_PDF;
+    if (!reintento) alert('No se pudo crear el PDF. Revise el internet e intente de nuevo.');
+  } finally {
+    boton.disabled = false;
+  }
+}
+
+function renderHistorial() {
+  $('#historial').innerHTML = s.historial.length ? [...s.historial].reverse().map((c, k) => `<li><span class="nom">${fechaBonita(c.fecha)}</span>
+    <span>${c.items.length} cosas${c.total ? ' · ' + col(c.total) : ''}</span>
+    <button class="x" data-borrar-compra="${s.historial.length - 1 - k}" aria-label="Borrar compra del ${fechaBonita(c.fecha)}">🗑</button></li>`).join('')
+    : '<li class="sub">Todavía no hay compras guardadas.</li>';
 }
 
 function renderPrecios() {
   const vig = [...preciosVigentes(todosPrecios()).values()];
   const grupos = s.productos.map(p => ({ p, xs: vig.filter(x => x.productoId === p.id).sort((a, b) => a.precio / a.tamano - b.precio / b.tamano) })).filter(g => g.xs.length);
-  const nota = web ? `<p class="sub">Incluye precios en línea de ${esc([...new Set(web.precios.map(p => p.tienda))].join(', '))} al ${web.actualizado}. Pueden diferir de la tienda física.</p>` : '';
+  const nota = web ? `<p class="sub">Incluye precios en línea de ${esc([...new Set(web.precios.map(p => p.tienda))].join(', '))} al ${fechaBonita(web.actualizado)}. Pueden diferir de la tienda física.</p>` : '';
   $('#tabla-precios').innerHTML = nota + (grupos.length ? grupos.map(({ p, xs }) => `<div class="card"><h3>${esc(p.nombre)}</h3><ul>` +
     xs.map((x, k) => `<li class="${k === 0 && xs.length > 1 ? 'mejor' : ''}">${esc(tienda(x.tiendaId)?.nombre ?? '?')}
-      <small>${col(x.precio)} / ${x.tamano} ${p.unidad} · ${x.web ? esc(x.web.nombre) : x.fecha}</small>
+      <small>${col(x.precio)} / ${x.tamano} ${p.unidad} · ${x.web ? esc(x.web.nombre) : fechaBonita(x.fecha)}</small>
       <b>${col(x.precio / x.tamano)}/${p.unidad}</b>
       ${x.web ? `<a class="x" href="${esc(x.web.url)}" target="_blank" rel="noopener" aria-label="Ver en el sitio">↗</a>`
     : `<button class="x" data-borrar-precio="${s.precios.indexOf(x)}" aria-label="Borrar precio">×</button>`}</li>`).join('') + '</ul></div>').join('')
@@ -127,8 +240,8 @@ function renderPrecios() {
 
 function renderTiendas() {
   $('#tiendas').innerHTML = s.tiendas.map(t => `<li><span class="nom">${esc(t.nombre)}</span>
-    <label>Viaje ₡ <input type="number" inputmode="numeric" min="0" value="${t.costoViaje}" data-viaje="${t.id}"></label>
-    <button class="x" data-borrar-tienda="${t.id}" aria-label="Borrar ${esc(t.nombre)}">×</button></li>`).join('');
+    <label>Pasaje ₡ <input type="text" inputmode="numeric" value="${t.costoViaje}" data-viaje="${t.id}"></label>
+    <button class="x" data-borrar-tienda="${t.id}" aria-label="Borrar ${esc(t.nombre)}">🗑</button></li>`).join('');
 }
 
 // Al escribir un producto conocido, sugiere su unidad y prioridad.
@@ -142,18 +255,22 @@ for (const [inp, uni, pri] of [['#prod-lista', '#uni-lista', '#pri-lista'], ['#p
 $('#form-lista').addEventListener('submit', e => {
   e.preventDefault();
   const p = asegurarProducto($('#prod-lista').value, $('#uni-lista').value);
-  const cantidad = num($('#cant-lista').value) || 1;
-  const prioridad = Number($('#pri-lista').value);
+  const ultima = [...s.historial].reverse().flatMap(c => c.items).find(i => i.productoId === p.id);
   const ya = s.lista.find(i => i.productoId === p.id);
+  const c = num($('#cant-lista').value);
+  // Si ya estaba, suma un poco en vez de borrar lo que ella ajustó.
+  const cantidad = c > 0 ? c : ya ? ya.cantidad + paso(p.unidad) : ultima?.cantidad || 1;
+  const prioridad = $('#pri-lista').closest('details').open ? Number($('#pri-lista').value) : ya?.prioridad ?? 2;
   ya ? Object.assign(ya, { cantidad, prioridad }) : s.lista.push({ productoId: p.id, cantidad, prioridad });
+  quitado = null;
   e.target.reset();
   guardar();
-  $('#prod-lista').focus();
+  document.activeElement?.blur(); // cierra el teclado para que vea la lista
 });
 
 $('#form-precio').addEventListener('submit', e => {
   e.preventDefault();
-  const precio = Number($('#precio').value), tamano = num($('#tamano').value);
+  const precio = entero($('#precio').value), tamano = num($('#tamano').value);
   if (!(precio > 0 && tamano > 0)) return;
   const p = asegurarProducto($('#prod-precio').value, $('#uni-precio').value);
   s.precios.push({ productoId: p.id, tiendaId: $('#tienda-precio').value, precio, tamano, fecha: hoy() });
@@ -164,16 +281,15 @@ $('#form-precio').addEventListener('submit', e => {
 
 $('#form-tienda').addEventListener('submit', e => {
   e.preventDefault();
-  s.tiendas.push({ id: uid(), nombre: $('#nueva-tienda').value.trim(), costoViaje: 0 });
+  s.tiendas.push({ id: uid(), nombre: $('#nueva-tienda').value.trim(), costoViaje: PASAJE });
   e.target.reset();
   guardar();
 });
 
 document.addEventListener('change', e => {
   const d = e.target.dataset;
-  if (d.cant != null) s.lista[d.cant].cantidad = Math.max(0, num(e.target.value) || 0);
-  else if (d.viaje) tienda(d.viaje).costoViaje = Math.max(0, Number(e.target.value) || 0);
-  else if (e.target.id === 'presupuesto') s.ajustes.presupuesto = e.target.value === '' ? null : Math.max(0, Number(e.target.value));
+  if (d.viaje) tienda(d.viaje).costoViaje = entero(e.target.value);
+  else if (e.target.id === 'presupuesto') s.ajustes.presupuesto = e.target.value.trim() === '' ? null : entero(e.target.value);
   else if (e.target.id === 'periodo') s.ajustes.periodo = e.target.value;
   else return;
   guardar();
@@ -181,8 +297,29 @@ document.addEventListener('change', e => {
 
 document.addEventListener('click', e => {
   const d = e.target.dataset;
-  if (d.quitar != null) s.lista.splice(d.quitar, 1);
-  else if (d.borrarPrecio != null) s.precios.splice(d.borrarPrecio, 1);
+  if (d.tab == null) mensaje = '';
+  if (e.target.id !== 'deshacer' && d.quitar == null && (d.mas ?? d.menos ?? d.sug) != null) quitado = null;
+  if ((d.quitar ?? d.sug) != null) { if (Date.now() - ultimoToque < 600) return; ultimoToque = Date.now(); } // doble toque
+  if (d.quitar != null) quitado = { k: Number(d.quitar), item: s.lista.splice(d.quitar, 1)[0] };
+  else if (d.mas != null || d.menos != null) {
+    const i = s.lista[d.mas ?? d.menos], st = paso(prod(i.productoId).unidad);
+    i.cantidad = Math.max(st, Math.round((i.cantidad + (d.mas != null ? st : -st)) * 2) / 2);
+  } else if (d.sug != null) s.lista.push(sugeridas[d.sug]);
+  else if (e.target.id === 'llenar') quitado = null, s.lista.push(...sugerir({ historial: s.historial, productos: s.productos, lista: s.lista, max: 60 }));
+  else if (e.target.id === 'enviar-pdf') return enviarPDF(e.target);
+  else if (e.target.id === 'deshacer') { if (!s.lista.some(i => i.productoId === quitado.item.productoId)) s.lista.splice(quitado.k, 0, quitado.item); quitado = null; }
+  else if (e.target.id === 'ya-compre') {
+    if (!confirm('¿Ya hizo la compra? Se guarda en su historial y la lista queda limpia para la próxima vez.')) return;
+    s.historial.push({ fecha: hoy(), total: Number(d.total) || 0, items: s.lista.map(({ productoId, cantidad, prioridad }) => ({ productoId, cantidad, prioridad })) });
+    s.lista = [];
+    quitado = null;
+    mensaje = '✅ ¡Listo! Su compra quedó guardada. La próxima lista se arma con lo que compró.';
+    scrollTo(0, 0);
+  } else if (d.borrarCompra != null) {
+    if (!confirm('¿Borrar esta compra del historial?')) return;
+    s.historial.splice(d.borrarCompra, 1);
+  }
+  else if (d.borrarPrecio != null) { if (!confirm('¿Borrar este precio?')) return; s.precios.splice(d.borrarPrecio, 1); }
   else if (d.borrarTienda) {
     if (!confirm(`¿Borrar ${tienda(d.borrarTienda).nombre} y sus precios?`)) return;
     s.tiendas = s.tiendas.filter(t => t.id !== d.borrarTienda);
@@ -211,6 +348,8 @@ $('#importar').addEventListener('change', async e => {
     if (d?.v !== 1 || !['tiendas', 'productos', 'precios', 'lista'].every(k => Array.isArray(d[k])) || typeof d.ajustes !== 'object') throw new Error('formato');
     if (!confirm('Esto reemplaza todos sus datos actuales. ¿Seguir?')) return;
     s = d;
+    s.historial ??= [];
+    s.ajustes ||= { presupuesto: null, periodo: 'quincena' };
     guardar();
   } catch { alert('Archivo no válido: no es un respaldo de Súper Ahorro.'); }
   e.target.value = '';
@@ -224,7 +363,7 @@ $('#foto').addEventListener('change', async e => {
   if (!f) return;
   const estado = $('#ocr-estado');
   estado.hidden = false;
-  estado.textContent = 'Preparando lector (la primera vez descarga ~5 MB)…';
+  estado.textContent = 'Preparando el lector, puede tardar un poco la primera vez…';
   $('#revision').innerHTML = '';
   let worker;
   try {
@@ -242,7 +381,7 @@ $('#foto').addEventListener('change', async e => {
       : 'No encontré precios. Pruebe otra foto: tiquete plano, con buena luz y de cerca.';
     renderRevision();
   } catch (err) {
-    estado.textContent = 'No se pudo leer el tiquete (¿sin internet la primera vez?). ' + err.message;
+    estado.textContent = 'No se pudo leer el tiquete. Revise que tenga internet e intente otra vez.';
   } finally {
     worker?.terminate();
   }

@@ -36,10 +36,10 @@
   {
    "producto": "leche",
    "tienda": "Walmart",
-   "nombre": "Leche Coronado 100% Nutritiva 3 Pack - 3 L",
-   "precio": 2470,
-   "tamano": 3,
-   "url": "https://www.walmart.co.cr/leche-coronado-nutritiva-3-pack/p"
+   "nombre": "Leche Uht Semidesc Deslacto Suli 1000ml",
+   "precio": 850,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/leche-uht-semidesc-deslacto-suli-1000ml-3454-6-7/p"
   },
   {
    "producto": "leche en polvo",
@@ -74,52 +74,156 @@
    "url": "https://www.walmart.co.cr/mantequilla-dos-pinos-light-0-grasa-210-g/p"
   },
   {
+   "producto": "huevos",
+   "tienda": "Walmart",
+   "nombre": "Huevo Gallina Marron 60  Ea",
+   "precio": 1390,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/huevo-gallina-marron-60-ea-7/p"
+  },
+  {
+   "producto": "pollo entero",
+   "tienda": "Walmart",
+   "nombre": "Pollo entero Don Cristóbal sin menudos empacado - Precio indicado por kilo",
+   "precio": 1870,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/pollo-entero-sin-menudos-empacado-kg-2/p"
+  },
+  {
+   "producto": "pechuga de pollo",
+   "tienda": "Walmart",
+   "nombre": "Pechuga de Pollo Entera Don Cristobal, Precio indicado por Kilo",
+   "precio": 2220,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/pechuga-entera-pollo-kg/p"
+  },
+  {
    "producto": "muslo de pollo",
    "tienda": "Walmart",
-   "nombre": "Muslo de pollo fresco en bandeja Don Cristóbal - 1 kg",
+   "nombre": "Muslo entero de pollo a granel Pipasa",
    "precio": 1620,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/muslo-pollo-fresco-nacional-bandeja-kg-8405-6-6/p"
+   "url": "https://www.walmart.co.cr/muslo-entero-granel-pipasa-kg-2420-6-4/p"
   },
   {
    "producto": "carne molida",
    "tienda": "Walmart",
-   "nombre": "Carne Don Cristobal Molida De Res Especial 85% Magra Y 15% Grasa - 500 g",
-   "precio": 1750,
-   "tamano": 0.5,
-   "url": "https://www.walmart.co.cr/carne-don-cristobal-molida-de-res-especial-85-magra-y-15-grasa-500-g/p"
+   "nombre": "Carne Molida De Cerdo Don Cristobal, Precio indicado por Kilo",
+   "precio": 3370,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/molida-cerdo-hacienda-1kg-2-2/p"
   },
   {
    "producto": "bistec de res",
    "tienda": "Walmart",
-   "nombre": "Bistec de Res Campesino El Arreo, Empacado - 1000 g",
-   "precio": 5750,
+   "nombre": "Bistec de hígado de res Don Cristóbal",
+   "precio": 2550,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/bistec-res-campesino-el-arreo-1000-gr-3/p"
+   "url": "https://www.walmart.co.cr/bistec-higado-de-res-kg-7111-6-8/p"
   },
   {
    "producto": "costilla de res",
    "tienda": "Walmart",
-   "nombre": "Costilla de res Gold San Martín - 1 kg",
-   "precio": 4100,
+   "nombre": "Costilla de res Don Cristóbal - Precio indicado por kilo",
+   "precio": 3400,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/costilla-porcio-gold-san-martin-1-kg-2/p"
+   "url": "https://www.walmart.co.cr/costilla-res-hacienda-1kg-2/p"
+  },
+  {
+   "producto": "pierna de cerdo",
+   "tienda": "Walmart",
+   "nombre": "Pierna De Cerdo Pernil Kilo",
+   "precio": 2750,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/pierna-de-cerdo-pernil-kg/p"
   },
   {
    "producto": "chorizo",
    "tienda": "Walmart",
-   "nombre": "Chorizo Cocido Delicia Tipo Argentino - 454 g",
-   "precio": 2000,
-   "tamano": 0.454,
-   "url": "https://www.walmart.co.cr/chorizo-cocido-delicia-tipo-argentino-454-g-2/p"
+   "nombre": "Chorizo De Pollo Parrillero Don Cristobal, Precio indicado por Kilo",
+   "precio": 3050,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/chorizo-suave-pollo-parrillero-kg-2/p"
   },
   {
    "producto": "jamón",
    "tienda": "Walmart",
-   "nombre": "Jamón Great Value cocido 97% libre de grasa - 454 g",
-   "precio": 2600,
-   "tamano": 0.454,
-   "url": "https://www.walmart.co.cr/jamon-great-value-cocido-97-libre-de-grasa-454-g/p"
+   "nombre": "Jamón Great Value de Pavo - Precio indicado por kilo",
+   "precio": 5000,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/jamon-pavo-don-cristobal-kg-2/p"
+  },
+  {
+   "producto": "tomate",
+   "tienda": "Walmart",
+   "nombre": "Tomate Pera Kilo -6 A 8 Unidades Por Kg. Aproximadamente",
+   "precio": 2113.33,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/tomate-pera-kilo-a-unidades-por-kg-aproximadamente/p"
+  },
+  {
+   "producto": "cebolla",
+   "tienda": "Walmart",
+   "nombre": "Cebolla Morada Kilo -6 A 8 Unidades Por Kg. Aproximadamente",
+   "precio": 860,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/cebolla-morada-kilo-a-unidades-por-kg-aproximadamente-4/p"
+  },
+  {
+   "producto": "papa",
+   "tienda": "Walmart",
+   "nombre": "Papa Roja Kg -6 A 8 Unidades Por Kg Aproximadamente",
+   "precio": 650,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/papa-roja-kg-a-unidades-por-kg-aproximadamente/p"
+  },
+  {
+   "producto": "zanahoria",
+   "tienda": "Walmart",
+   "nombre": "Zanahoria Suelta kilo - 4 Unidades Aproximadamente",
+   "precio": 860,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/zanahoria-kg-a-unidades-por-kg-aproximadamente-5/p"
+  },
+  {
+   "producto": "lechuga",
+   "tienda": "Walmart",
+   "nombre": "Lechuga Americana unidad",
+   "precio": 190,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/lechuga-americana-unidad-2/p"
+  },
+  {
+   "producto": "naranja",
+   "tienda": "Walmart",
+   "nombre": "Naranja Hortifruti  importada - 1.5 kg",
+   "precio": 2690,
+   "tamano": 1.5,
+   "url": "https://www.walmart.co.cr/naranja-importada-1-5kg-a-unidades-aproximadamente-2/p"
+  },
+  {
+   "producto": "papaya",
+   "tienda": "Walmart",
+   "nombre": "Papaya Hortifruti - 1 ud",
+   "precio": 940,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/papaya-kg-a-unidad-por-kg-aproximadamente/p"
+  },
+  {
+   "producto": "repollo",
+   "tienda": "Walmart",
+   "nombre": "Repollo Blanco Precio indicado por Kilo - 1 a 2 unidades por kg Aproximadamente",
+   "precio": 740,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/repollo-blanco-kilo-4/p"
+  },
+  {
+   "producto": "pepino",
+   "tienda": "Walmart",
+   "nombre": "Pepino Kilo -4 A 5 Unidades Aproximadamente",
+   "precio": 690,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/pepino-kg-a-unidades-por-kg-aproximadamente-4/p"
   },
   {
    "producto": "salsa Lizano",
@@ -202,14 +306,6 @@
    "url": "https://www.walmart.co.cr/refresco-gas-7up-lima-limon-pet-2500ml-3/p"
   },
   {
-   "producto": "detergente de ropa",
-   "tienda": "Walmart",
-   "nombre": "Detergente para ropa multicolor Kleantab en tableta biodegradable 4 en 1 fragancia fresca rinde 100 lavadas 700gr",
-   "precio": 11490,
-   "tamano": 0.7,
-   "url": "https://www.walmart.co.cr/detergente-para-ropa-multicolor-kleantab-en-tableta-biodegrada-4127880/p"
-  },
-  {
    "producto": "jabón líquido de trastes",
    "tienda": "Walmart",
    "nombre": "Jabón Líquido Para Trastes Salvo Limón Remueve Grasa - 1.2 L",
@@ -220,10 +316,10 @@
   {
    "producto": "cloro",
    "tienda": "Walmart",
-   "nombre": "Cloro Blankita Original 2 Pack - 3000ml",
-   "precio": 1140,
-   "tamano": 3,
-   "url": "https://www.walmart.co.cr/2-pack-cloro-blankita-original-3000ml/p"
+   "nombre": "Cloro Great Value original - 9.46 L",
+   "precio": 3630,
+   "tamano": 9.46,
+   "url": "https://www.walmart.co.cr/cloro-great-value-original-9460-ml-4/p"
   },
   {
    "producto": "bolsas de basura",
@@ -346,52 +442,156 @@
    "url": "https://www.masxmenos.cr/mantequilla-sin-sal-lactolac-230-g-0/p"
   },
   {
+   "producto": "huevos",
+   "tienda": "Masxmenos",
+   "nombre": "Huevo Gallina Precio Indicado Por Kilo Don Cristobal Marrón Cartón de 15 Uds",
+   "precio": 1390,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/huevo-gallina-marca-don-cristobal-marron-15-unidades-kilo/p"
+  },
+  {
+   "producto": "pollo entero",
+   "tienda": "Masxmenos",
+   "nombre": "Pollo entero Don Cristóbal sin menudos empacado - Precio indicado por kilo",
+   "precio": 1870,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/pollo-entero-sin-menudos-empacado-kg-2/p"
+  },
+  {
+   "producto": "pechuga de pollo",
+   "tienda": "Masxmenos",
+   "nombre": "Pechuga de Pollo Entera Don Cristobal, Precio indicado por Kilo",
+   "precio": 2220,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/pechuga-entera-pollo-kg/p"
+  },
+  {
    "producto": "muslo de pollo",
    "tienda": "Masxmenos",
-   "nombre": "Muslo de pollo fresco en bandeja Don Cristóbal - 1 kg",
+   "nombre": "Muslo entero de pollo a granel Pipasa",
    "precio": 1620,
    "tamano": 1,
-   "url": "https://www.masxmenos.cr/muslo-pollo-fresco-nacional-bandeja-kg-8405-6-6/p"
+   "url": "https://www.masxmenos.cr/muslo-entero-granel-pipasa-kg-2420-6-4/p"
   },
   {
    "producto": "carne molida",
    "tienda": "Masxmenos",
-   "nombre": "Carne Don Cristobal Molida De Res Especial 85% Magra Y 15% Grasa - 500 g",
-   "precio": 1790,
-   "tamano": 0.5,
-   "url": "https://www.masxmenos.cr/carne-don-cristobal-molida-de-res-especial-85-magra-y-15-grasa-500-g/p"
+   "nombre": "Carne Molida De Cerdo Don Cristobal, Precio indicado por Kilo",
+   "precio": 3410,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/molida-cerdo-hacienda-1kg-2-2/p"
   },
   {
    "producto": "bistec de res",
    "tienda": "Masxmenos",
-   "nombre": "Bistec de res mediterráneo El Arrego – 1000 g",
-   "precio": 5750,
+   "nombre": "Bistec de hígado de res Don Cristóbal",
+   "precio": 2550,
    "tamano": 1,
-   "url": "https://www.masxmenos.cr/bistec-res-mediterrane-el-arrego-1000-gr-1/p"
+   "url": "https://www.masxmenos.cr/bistec-higado-de-res-kg-7111-6-8/p"
   },
   {
    "producto": "costilla de res",
    "tienda": "Masxmenos",
-   "nombre": "Costilla de res Gold San Martín - 1 kg",
-   "precio": 4310,
+   "nombre": "Costilla de res Don Cristóbal - Precio indicado por kilo",
+   "precio": 3420,
    "tamano": 1,
-   "url": "https://www.masxmenos.cr/costilla-porcio-gold-san-martin-1-kg-2/p"
+   "url": "https://www.masxmenos.cr/costilla-res-hacienda-1kg-2/p"
+  },
+  {
+   "producto": "pierna de cerdo",
+   "tienda": "Masxmenos",
+   "nombre": "Pierna De Cerdo Pernil Kilo",
+   "precio": 2750,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/pierna-de-cerdo-pernil-kg/p"
   },
   {
    "producto": "chorizo",
    "tienda": "Masxmenos",
-   "nombre": "Chorizo Cocido Delicia Tipo Argentino - 454 g",
-   "precio": 2000,
-   "tamano": 0.454,
-   "url": "https://www.masxmenos.cr/chorizo-cocido-delicia-tipo-argentino-454-g-2/p"
+   "nombre": "Chorizo De Pollo Parrillero Don Cristobal, Precio indicado por Kilo",
+   "precio": 3050,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/chorizo-suave-pollo-parrillero-kg-2/p"
   },
   {
    "producto": "jamón",
    "tienda": "Masxmenos",
-   "nombre": "Jamón Land O' Frost en miel premium sin hormonas - 454 g",
-   "precio": 2590,
-   "tamano": 0.454,
-   "url": "https://www.masxmenos.cr/jamon-land-o-frost-en-miel-premium-454gr-4/p"
+   "nombre": "Jamón Great Value de Pavo - Precio indicado por kilo",
+   "precio": 5000,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/jamon-pavo-don-cristobal-kg-2/p"
+  },
+  {
+   "producto": "tomate",
+   "tienda": "Masxmenos",
+   "nombre": "Tomate Seleccion Especial Kilo -4 A 6 Unidades Aproximadamente",
+   "precio": 2592,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/tomate-seleccion-especial-kg-a-unidades-por-kg-aproximadamente/p"
+  },
+  {
+   "producto": "cebolla",
+   "tienda": "Masxmenos",
+   "nombre": "Cebolla Morada Kilo -6 A 8 Unidades Por Kg. Aproximadamente",
+   "precio": 872,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/cebolla-morada-kilo-a-unidades-por-kg-aproximadamente-4/p"
+  },
+  {
+   "producto": "papa",
+   "tienda": "Masxmenos",
+   "nombre": "Papa Roja Kg -6 A 8 Unidades Por Kg Aproximadamente",
+   "precio": 650,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/papa-roja-kg-a-unidades-por-kg-aproximadamente/p"
+  },
+  {
+   "producto": "zanahoria",
+   "tienda": "Masxmenos",
+   "nombre": "Zanahoria Suelta kilo - 4 Unidades Aproximadamente",
+   "precio": 872,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/zanahoria-kg-a-unidades-por-kg-aproximadamente-5/p"
+  },
+  {
+   "producto": "lechuga",
+   "tienda": "Masxmenos",
+   "nombre": "Lechuga Americana unidad",
+   "precio": 190,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/lechuga-americana-unidad-2/p"
+  },
+  {
+   "producto": "naranja",
+   "tienda": "Masxmenos",
+   "nombre": "Naranja Hortifruti  importada - 1.5 kg",
+   "precio": 2690,
+   "tamano": 1.5,
+   "url": "https://www.masxmenos.cr/naranja-importada-1-5kg-a-unidades-aproximadamente-2/p"
+  },
+  {
+   "producto": "papaya",
+   "tienda": "Masxmenos",
+   "nombre": "Papaya Hortifruti - 1 ud",
+   "precio": 940,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/papaya-kg-a-unidad-por-kg-aproximadamente/p"
+  },
+  {
+   "producto": "repollo",
+   "tienda": "Masxmenos",
+   "nombre": "Repollo Blanco Precio indicado por Kilo - 1 a 2 unidades por kg Aproximadamente",
+   "precio": 740,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/repollo-blanco-kilo-4/p"
+  },
+  {
+   "producto": "pepino",
+   "tienda": "Masxmenos",
+   "nombre": "Pepino Kilo -4 A 5 Unidades Aproximadamente",
+   "precio": 700,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/pepino-kg-a-unidades-por-kg-aproximadamente-4/p"
   },
   {
    "producto": "salsa Lizano",
@@ -484,10 +684,10 @@
   {
    "producto": "cloro",
    "tienda": "Masxmenos",
-   "nombre": "Cloro Blankita Original 2 Pack - 3000ml",
-   "precio": 1140,
-   "tamano": 3,
-   "url": "https://www.masxmenos.cr/2-pack-cloro-blankita-original-3000ml/p"
+   "nombre": "Cloro Great Value original - 9.46 L",
+   "precio": 3730,
+   "tamano": 9.46,
+   "url": "https://www.masxmenos.cr/cloro-great-value-original-9460-ml-4/p"
   },
   {
    "producto": "bolsas de basura",
@@ -610,36 +810,156 @@
    "url": "https://www.maxipali.co.cr/mantequilla-dos-pinos-light-0-grasa-210-g/p"
   },
   {
+   "producto": "huevos",
+   "tienda": "Maxi Palí",
+   "nombre": "Huevo Gallina Precio Indicado Por Kilo Don Cristobal Marrón en Bolsa",
+   "precio": 1350,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/huevo-gallina-grande-don-cristobal-reempaque-bolsa-2-2/p"
+  },
+  {
+   "producto": "pollo entero",
+   "tienda": "Maxi Palí",
+   "nombre": "Pollo entero Don Cristóbal sin menudos empacado - Precio indicado por kilo",
+   "precio": 1890,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/pollo-entero-sin-menudos-empacado-kg-2/p"
+  },
+  {
+   "producto": "pechuga de pollo",
+   "tienda": "Maxi Palí",
+   "nombre": "Pechuga de Pollo Entera Don Cristobal, Precio indicado por Kilo",
+   "precio": 2140,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/pechuga-entera-pollo-kg/p"
+  },
+  {
    "producto": "muslo de pollo",
    "tienda": "Maxi Palí",
-   "nombre": "Muslo de pollo fresco en bandeja Don Cristóbal - 1 kg",
+   "nombre": "Muslo entero de pollo a granel Pipasa",
    "precio": 1390,
    "tamano": 1,
-   "url": "https://www.maxipali.co.cr/muslo-pollo-fresco-nacional-bandeja-kg-8405-6-6/p"
+   "url": "https://www.maxipali.co.cr/muslo-entero-granel-pipasa-kg-2420-6-4/p"
+  },
+  {
+   "producto": "carne molida",
+   "tienda": "Maxi Palí",
+   "nombre": "Carne Molida De Cerdo Don Cristobal, Precio indicado por Kilo",
+   "precio": 3330,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/molida-cerdo-hacienda-1kg-2-2/p"
   },
   {
    "producto": "bistec de res",
    "tienda": "Maxi Palí",
-   "nombre": "Bistec popular de res Don Cristóbal - 1 kg",
-   "precio": 5180,
+   "nombre": "Bistec de hígado de res Don Cristóbal",
+   "precio": 2400,
    "tamano": 1,
-   "url": "https://www.maxipali.co.cr/bistec-popular-res-suavi-tenderizad-1-kg-2655-6-3/p"
+   "url": "https://www.maxipali.co.cr/bistec-higado-de-res-kg-7111-6-8/p"
+  },
+  {
+   "producto": "costilla de res",
+   "tienda": "Maxi Palí",
+   "nombre": "Costilla de res Don Cristóbal - Precio indicado por kilo",
+   "precio": 3400,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/costilla-res-hacienda-1kg-2/p"
+  },
+  {
+   "producto": "pierna de cerdo",
+   "tienda": "Maxi Palí",
+   "nombre": "Pierna De Cerdo Deshuesada Empacada Kilo",
+   "precio": 2750,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/pierna-de-cerdo-deshuesada-emp-kg/p"
   },
   {
    "producto": "chorizo",
    "tienda": "Maxi Palí",
-   "nombre": "Chorizo La Granja criollo de cerdo - 250 g",
-   "precio": 900,
-   "tamano": 0.25,
-   "url": "https://www.maxipali.co.cr/chorizo-criollo-de-cerdo-250g-9895-6-4/p"
+   "nombre": "Chorizo De Pollo Parrillero Don Cristobal, Precio indicado por Kilo",
+   "precio": 3050,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/chorizo-suave-pollo-parrillero-kg-2/p"
   },
   {
    "producto": "jamón",
    "tienda": "Maxi Palí",
-   "nombre": "Jamón Suli prensado - 460 g",
-   "precio": 2350,
-   "tamano": 0.46,
-   "url": "https://www.maxipali.co.cr/jamon-suli-prensado-460-g/p"
+   "nombre": "Jamón Great Value de Pavo - Precio indicado por kilo",
+   "precio": 5000,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/jamon-pavo-don-cristobal-kg-2/p"
+  },
+  {
+   "producto": "tomate",
+   "tienda": "Maxi Palí",
+   "nombre": "Tomate  Kg - 5 A 8 Unidades Por Kg. Aproximadamente",
+   "precio": 1772,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/tomate-kg-a-unidades-por-kg-aproximadamente/p"
+  },
+  {
+   "producto": "cebolla",
+   "tienda": "Maxi Palí",
+   "nombre": "Cebolla Morada Kilo -6 A 8 Unidades Por Kg. Aproximadamente",
+   "precio": 880,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/cebolla-morada-kilo-a-unidades-por-kg-aproximadamente-4/p"
+  },
+  {
+   "producto": "papa",
+   "tienda": "Maxi Palí",
+   "nombre": "Papa Blanca Nacional Kilo - 4 Unidades Por Kilo Aproximadamente",
+   "precio": 730,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/papa-blanca-nacional-kilo-cr-17mar25/p"
+  },
+  {
+   "producto": "zanahoria",
+   "tienda": "Maxi Palí",
+   "nombre": "Zanahoria Suelta kilo - 4 Unidades Aproximadamente",
+   "precio": 520,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/zanahoria-kg-a-unidades-por-kg-aproximadamente-5/p"
+  },
+  {
+   "producto": "lechuga",
+   "tienda": "Maxi Palí",
+   "nombre": "Lechuga Americana Cosecha - 1 Unidad",
+   "precio": 180,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/lechuga-americana-cosecha-1-unidad-2/p"
+  },
+  {
+   "producto": "papaya",
+   "tienda": "Maxi Palí",
+   "nombre": "Papaya Hortifruti - 1 ud",
+   "precio": 940,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/papaya-kg-a-unidad-por-kg-aproximadamente/p"
+  },
+  {
+   "producto": "mango",
+   "tienda": "Maxi Palí",
+   "nombre": "Manga Hortifruti Kilo",
+   "precio": 1060,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/manga-hortifruti-kilo/p"
+  },
+  {
+   "producto": "repollo",
+   "tienda": "Maxi Palí",
+   "nombre": "Repollo Blanco Precio indicado por Kilo - 1 a 2 unidades por kg Aproximadamente",
+   "precio": 740,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/repollo-blanco-kilo-4/p"
+  },
+  {
+   "producto": "pepino",
+   "tienda": "Maxi Palí",
+   "nombre": "Pepino Kilo -4 A 5 Unidades Aproximadamente",
+   "precio": 370,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/pepino-kg-a-unidades-por-kg-aproximadamente-4/p"
   },
   {
    "producto": "salsa Lizano",
@@ -700,10 +1020,10 @@
   {
    "producto": "café molido",
    "tienda": "Maxi Palí",
-   "nombre": "Café molido Café Avestruz tradicional 3 pack - 600 g",
-   "precio": 2500,
-   "tamano": 0.6,
-   "url": "https://www.maxipali.co.cr/cafe-avestruz-3pack-200g-2754-6-0/p"
+   "nombre": "Café Dorado Mezclado Molido - 500 g",
+   "precio": 2640,
+   "tamano": 0.5,
+   "url": "https://www.maxipali.co.cr/cafe-dorado-mezclado-molido-500gr/p"
   },
   {
    "producto": "jugo de naranja",

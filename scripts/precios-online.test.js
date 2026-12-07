@@ -25,6 +25,28 @@ test('descarta otra cosa con el mismo nombre y tamaños absurdos', () => {
   assert.equal(elegir({ nombre: 'leche', unidad: 'L' }, [R('Leche Dos Pinos proteína - 2838 L', 4500)]), null);
 });
 
+test('frutas y verduras: por kg, por unidad y solo de su sección', () => {
+  const FV = '/Frutas y Verduras/Verduras/';
+  const V = (nombre, precio, porKg, categorias = FV) => ({ ...R(nombre, precio), porKg, categorias });
+  const tomate = elegir({ nombre: 'tomate', unidad: 'kg', categoria: 'Frutas y verduras' }, [
+    V('Tomate Pera Kilo -6 A 8 Unidades Por Kg', 2113, true),
+    V('Tomate Hortifruti empacado -1 kg', 2950, false),
+    V('Tomate frito en lata - 400 g', 300, false, '/Abarrotes/'),
+  ]);
+  assert.deepEqual([tomate.precio, tomate.tamano], [2113, 1]);
+  const lechuga = elegir({ nombre: 'lechuga', unidad: 'u', categoria: 'Frutas y verduras' }, [V('Lechuga Americana unidad', 190, false), V('3 Pack Lechuga Crespy', 150, false)]);
+  assert.equal(lechuga.precio, 190);
+  assert.equal(elegir({ nombre: 'papa', unidad: 'kg', categoria: 'Frutas y verduras' }, [V('Papa tostada Kitty - 180 g', 1610, false, '/Abarrotes/Snacks/')]), null);
+});
+
+test('huevos por kilo, sin codorniz', () => {
+  const m = elegir({ nombre: 'huevos', unidad: 'kg' }, [
+    { ...R('Huevos Magna de codorniz - 200 g', 2900) },
+    { ...R('Huevo Gallina Precio Indicado Por Kilo Don Cristobal Blanco Cartón de 15', 1390), porKg: true },
+  ]);
+  assert.deepEqual([m.precio, m.tamano], [1390, 1]);
+});
+
 test('ignora agotados y sin precio', () => {
   assert.equal(elegir({ nombre: 'leche', unidad: 'L' }, [R('Leche Dos Pinos 1 L', 990, 0), R('Leche Pinito 946 ml', 0)]), null);
 });
