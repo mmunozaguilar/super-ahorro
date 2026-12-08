@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "precios": [
   {
    "producto": "tomate",
@@ -90,6 +90,14 @@
    "url": "https://www.walmart.co.cr/chayote-cocoro-tierno-empacado-500-g-1-0-8-2-6-0-1-4-3-3/p"
   },
   {
+   "producto": "pollo entero",
+   "tienda": "Walmart",
+   "nombre": "Pollo entero Don Cristóbal sin menudos empacado - Precio indicado por kilo",
+   "precio": 1870,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/pollo-entero-sin-menudos-empacado-kg-2/p"
+  },
+  {
    "producto": "pechuga de pollo",
    "tienda": "Walmart",
    "nombre": "Pechuga Don Cristóbal de pollo partida empacado - Precio indicado por kilo",
@@ -100,10 +108,10 @@
   {
    "producto": "muslo de pollo",
    "tienda": "Walmart",
-   "nombre": "Muslo entero de pollo a granel Pipasa",
+   "nombre": "Muslo de pollo fresco Don Cristóbal",
    "precio": 1620,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/muslo-entero-granel-pipasa-kg-2420-6-4/p"
+   "url": "https://www.walmart.co.cr/muslo-pollo-fresco-nacional-kg-5693-6-7/p"
   },
   {
    "producto": "carne molida",
@@ -128,14 +136,6 @@
    "precio": 3400,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/costilla-res-hacienda-1kg-2/p"
-  },
-  {
-   "producto": "pierna de cerdo",
-   "tienda": "Walmart",
-   "nombre": "Pierna De Cerdo Pernil Kilo",
-   "precio": 2750,
-   "tamano": 1,
-   "url": "https://www.walmart.co.cr/pierna-de-cerdo-pernil-kg/p"
   },
   {
    "producto": "chorizo",
@@ -172,10 +172,10 @@
   {
    "producto": "salchichas",
    "tienda": "Walmart",
-   "nombre": "Salchicha Don Cristóbal hot dog - 480 g",
-   "precio": 1940,
-   "tamano": 0.48,
-   "url": "https://www.walmart.co.cr/salchicha-don-cristobal-hot-dog-480gr-4/p"
+   "nombre": "Salchicha De Pollo Don Cristobal - 500G",
+   "precio": 1580,
+   "tamano": 0.5,
+   "url": "https://www.walmart.co.cr/salchicha-pollo-don-cristobal-500g-4/p"
   },
   {
    "producto": "leche",
@@ -308,10 +308,10 @@
   {
    "producto": "frijoles molidos",
    "tienda": "Walmart",
-   "nombre": "Frijol Ducal molido negro doypack - 400 g",
-   "precio": 900,
-   "tamano": 0.4,
-   "url": "https://www.walmart.co.cr/frijol-ducal-molido-negro-doypack-400-g-5/p"
+   "nombre": "Frijoles molidos Santa Cruz Rojo Sin Picante - 227 g",
+   "precio": 500,
+   "tamano": 0.227,
+   "url": "https://www.walmart.co.cr/frijol-santa-cruz-molido-rojo-sin-picar-227gr-4/p"
   },
   {
    "producto": "garbanzos",
@@ -388,10 +388,10 @@
   {
    "producto": "vinagre",
    "tienda": "Walmart",
-   "nombre": "Vinagre Alfaro Claro - 3750ml",
-   "precio": 1750,
-   "tamano": 3.75,
-   "url": "https://www.walmart.co.cr/vinagre-alfaro-claro-3750ml-4/p"
+   "nombre": "Vinagre Columbia - 3650ml",
+   "precio": 3710,
+   "tamano": 3.65,
+   "url": "https://www.walmart.co.cr/vinagre-columbia-3650ml/p"
   },
   {
    "producto": "galletas María",
@@ -420,10 +420,10 @@
   {
    "producto": "masa de maíz",
    "tienda": "Walmart",
-   "nombre": "Harina Pan Maiz Blanca 1000 g Unidad",
-   "precio": 1190,
+   "nombre": "Harina Maiz Gv Blanco Preco 1000g",
+   "precio": 1080,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/harina-pan-maiz-blanca-1000-g-unidad-4578-6-7/p"
+   "url": "https://www.walmart.co.cr/harina-maiz-gv-blanco-preco-1000g-4351-6-4/p"
   },
   {
    "producto": "cubitos de consomé",
@@ -444,10 +444,10 @@
   {
    "producto": "salsa inglesa",
    "tienda": "Walmart",
-   "nombre": "Salsa Condimentada Suli Tipo Inglesa - 710 ml",
-   "precio": 1800,
-   "tamano": 0.71,
-   "url": "https://www.walmart.co.cr/salsa-condimentada-suli-tipo-inglesa-710-ml-4/p"
+   "nombre": "Salsa Inglesa Suli - 1900 ml",
+   "precio": 2990,
+   "tamano": 1.9,
+   "url": "https://www.walmart.co.cr/salsa-inglesa-suli-1900ml-4-2/p"
   },
   {
    "producto": "chilero",
@@ -714,14 +714,6 @@
    "url": "https://www.masxmenos.cr/costilla-res-hacienda-1kg-2/p"
   },
   {
-   "producto": "pierna de cerdo",
-   "tienda": "Masxmenos",
-   "nombre": "Pierna De Cerdo Pernil Kilo",
-   "precio": 2750,
-   "tamano": 1,
-   "url": "https://www.masxmenos.cr/pierna-de-cerdo-pernil-kg/p"
-  },
-  {
    "producto": "chorizo",
    "tienda": "Masxmenos",
    "nombre": "Chorizo De Pollo Parrillero Don Cristobal, Precio indicado por Kilo",
@@ -836,10 +828,10 @@
   {
    "producto": "tortillas de maíz",
    "tienda": "Masxmenos",
-   "nombre": "Tortillas Erica de maíz gruesitas 20 uds - 570 g",
-   "precio": 1190,
-   "tamano": 0.57,
-   "url": "https://www.masxmenos.cr/tortillas-erica-de-maiz-gruesitas-20-uds-570-g/p"
+   "nombre": "Tortillas Erica De Maíz 10 Uds - 165g",
+   "precio": 500,
+   "tamano": 0.165,
+   "url": "https://www.masxmenos.cr/tortillas-erica-maiz-10-unidades-165gr-4/p"
   },
   {
    "producto": "pan dulce",
@@ -853,7 +845,7 @@
    "producto": "arroz",
    "tienda": "Masxmenos",
    "nombre": "Arroz Indiana 91% grano entero - 8000 g",
-   "precio": 4200,
+   "precio": 4260,
    "tamano": 8,
    "url": "https://www.masxmenos.cr/arroz-indiana-91-grano-entero-8000-g/p"
   },
@@ -972,10 +964,10 @@
   {
    "producto": "vinagre",
    "tienda": "Masxmenos",
-   "nombre": "Vinagre Alfaro Claro - 3750ml",
-   "precio": 1750,
-   "tamano": 3.75,
-   "url": "https://www.masxmenos.cr/vinagre-alfaro-claro-3750ml-4/p"
+   "nombre": "Vinagre Suli Claro - 3700 ml",
+   "precio": 1490,
+   "tamano": 3.7,
+   "url": "https://www.masxmenos.cr/suli-vinagre-claro-3700-ml-1708-6-2/p"
   },
   {
    "producto": "galletas María",
@@ -1012,7 +1004,7 @@
   {
    "producto": "cubitos de consomé",
    "tienda": "Masxmenos",
-   "nombre": "Consomé Knorr pollo - 38 g",
+   "nombre": "Consomé Knorr de Pollo - 38 g",
    "precio": 250,
    "tamano": 1,
    "url": "https://www.masxmenos.cr/consome-knorr-pollo-38gr-3/p"
@@ -1124,10 +1116,10 @@
   {
    "producto": "cloro",
    "tienda": "Masxmenos",
-   "nombre": "Cloro Great Value original - 9.46 L",
-   "precio": 3730,
-   "tamano": 9.46,
-   "url": "https://www.masxmenos.cr/cloro-great-value-original-9460-ml-4/p"
+   "nombre": "Cloro Suli Bolsa - 900 ml",
+   "precio": 370,
+   "tamano": 0.9,
+   "url": "https://www.masxmenos.cr/cloro-suli-bolsa-900-ml-1/p"
   },
   {
    "producto": "bolsas de basura",
@@ -1156,16 +1148,16 @@
   {
    "producto": "shampoo",
    "tienda": "Masxmenos",
-   "nombre": "Shampoo Savilé Argán Y Sábila -350 ml",
-   "precio": 1000,
-   "tamano": 0.35,
-   "url": "https://www.masxmenos.cr/shampoo-savile-argan-y-sabila-350-ml-2/p"
+   "nombre": "Shampoo Windshield Wau Manzna 2En1 550Ml",
+   "precio": 1900,
+   "tamano": 0.55,
+   "url": "https://www.masxmenos.cr/shampoo-windshield-wau-manzna-2en1-550ml-2/p"
   },
   {
    "producto": "tomate",
    "tienda": "Maxi Palí",
    "nombre": "Tomate  Kg - 5 A 8 Unidades Por Kg. Aproximadamente",
-   "precio": 1772,
+   "precio": 1172,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/tomate-kg-a-unidades-por-kg-aproximadamente/p"
   },
@@ -1290,6 +1282,14 @@
    "url": "https://www.maxipali.co.cr/muslo-entero-granel-pipasa-kg-2420-6-4/p"
   },
   {
+   "producto": "carne molida",
+   "tienda": "Maxi Palí",
+   "nombre": "Carne Molida De Cerdo Don Cristobal, Precio indicado por Kilo",
+   "precio": 3330,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/molida-cerdo-hacienda-1kg-2-2/p"
+  },
+  {
    "producto": "bistec de res",
    "tienda": "Maxi Palí",
    "nombre": "Bistec de hígado de res Don Cristóbal",
@@ -1304,14 +1304,6 @@
    "precio": 3400,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/costilla-res-hacienda-1kg-2/p"
-  },
-  {
-   "producto": "pierna de cerdo",
-   "tienda": "Maxi Palí",
-   "nombre": "Pierna De Cerdo Deshuesada Empacada Kilo",
-   "precio": 2750,
-   "tamano": 1,
-   "url": "https://www.maxipali.co.cr/pierna-de-cerdo-deshuesada-emp-kg/p"
   },
   {
    "producto": "chorizo",
@@ -1445,7 +1437,7 @@
    "producto": "arroz",
    "tienda": "Maxi Palí",
    "nombre": "Arroz Sabemas Semi Entero 80% Grano Entero - 5000 g",
-   "precio": 2210,
+   "precio": 2240,
    "tamano": 5,
    "url": "https://www.maxipali.co.cr/arroz-sabemas-semi-entero-80-grano-entero-5000-g/p"
   },
@@ -1541,7 +1533,7 @@
    "producto": "sal",
    "tienda": "Maxi Palí",
    "nombre": "Sal Molida Suli Bolsa - 500 g",
-   "precio": 130,
+   "precio": 200,
    "tamano": 0.5,
    "url": "https://www.maxipali.co.cr/sal-molida-suli-bolsa-500-g-2/p"
   },
@@ -1564,10 +1556,10 @@
   {
    "producto": "vinagre",
    "tienda": "Maxi Palí",
-   "nombre": "Vinagre Great Value Blanco - 946 ml",
-   "precio": 730,
-   "tamano": 0.946,
-   "url": "https://www.maxipali.co.cr/vinagregreat-value-blanco-946ml-4/p"
+   "nombre": "Vinagre Suli Claro - 3700 ml",
+   "precio": 1280,
+   "tamano": 3.7,
+   "url": "https://www.maxipali.co.cr/suli-vinagre-claro-3700-ml-1708-6-2/p"
   },
   {
    "producto": "galletas María",
@@ -1652,18 +1644,18 @@
   {
    "producto": "tapa de dulce",
    "tienda": "Maxi Palí",
-   "nombre": "Tapa de dulce granulado Dulce - T panela - 900 g",
-   "precio": 1400,
+   "nombre": "Tapa dulce Doña María molido - 900 g",
+   "precio": 1560,
    "tamano": 0.9,
-   "url": "https://www.maxipali.co.cr/tapa-de-dulce-granulado-dulce-t-panela-900-g-0/p"
+   "url": "https://www.maxipali.co.cr/dulce-molido-dona-maria-900gr-doy-pack/p"
   },
   {
    "producto": "café molido",
    "tienda": "Maxi Palí",
-   "nombre": "Café Dorado Mezclado Molido - 500 g",
-   "precio": 2640,
-   "tamano": 0.5,
-   "url": "https://www.maxipali.co.cr/cafe-dorado-mezclado-molido-500gr/p"
+   "nombre": "Café Volio Clásico Molido Fino - 1000 g",
+   "precio": 6100,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/cafe-volio-clasico-molido-fino-1000gr-4/p"
   },
   {
    "producto": "jugo de naranja",
