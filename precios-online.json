@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-10",
  "precios": [
   {
    "producto": "tomate",
@@ -116,18 +116,18 @@
   {
    "producto": "carne molida",
    "tienda": "Walmart",
-   "nombre": "Carne Molida De Cerdo Don Cristobal, Precio indicado por Kilo",
-   "precio": 3370,
-   "tamano": 1,
-   "url": "https://www.walmart.co.cr/molida-cerdo-hacienda-1kg-2-2/p"
+   "nombre": "Carne Don Cristobal Molida De Res Especial 85% Magra Y 15% Grasa - 500 g",
+   "precio": 1750,
+   "tamano": 0.5,
+   "url": "https://www.walmart.co.cr/carne-don-cristobal-molida-de-res-especial-85-magra-y-15-grasa-500-g/p"
   },
   {
    "producto": "bistec de res",
    "tienda": "Walmart",
-   "nombre": "Bistec de hígado de res Don Cristóbal",
-   "precio": 2550,
-   "tamano": 1,
-   "url": "https://www.walmart.co.cr/bistec-higado-de-res-kg-7111-6-8/p"
+   "nombre": "Bistec de Res Especial Marketside Criollo Tamaño Familiar - 1500 g",
+   "precio": 8000,
+   "tamano": 1.5,
+   "url": "https://www.walmart.co.cr/bistec-res-espec-criollo-tama-fam-1500g-9917-6-4/p"
   },
   {
    "producto": "costilla de res",
@@ -308,10 +308,10 @@
   {
    "producto": "frijoles molidos",
    "tienda": "Walmart",
-   "nombre": "Frijoles molidos Santa Cruz Rojo Sin Picante - 227 g",
-   "precio": 500,
-   "tamano": 0.227,
-   "url": "https://www.walmart.co.cr/frijol-santa-cruz-molido-rojo-sin-picar-227gr-4/p"
+   "nombre": "Frijoles Ducal Negros Molidos - 794 g",
+   "precio": 1103,
+   "tamano": 0.794,
+   "url": "https://www.walmart.co.cr/frijol-ducal-negro-molido-doypack-794-g-0/p"
   },
   {
    "producto": "garbanzos",
@@ -356,10 +356,10 @@
   {
    "producto": "atún en lata",
    "tienda": "Walmart",
-   "nombre": "Atun Costazul Trozos Agua 140g",
-   "precio": 500,
+   "nombre": "Atun Sabemas Lomo Trocitos Aceit 140 Gr",
+   "precio": 560,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/atun-costazul-trozos-agua-140g-4050-6-7/p"
+   "url": "https://www.walmart.co.cr/atun-sabemas-lomo-trocitos-aceit-140-gr-5/p"
   },
   {
    "producto": "sal",
@@ -388,10 +388,10 @@
   {
    "producto": "vinagre",
    "tienda": "Walmart",
-   "nombre": "Vinagre Columbia - 3650ml",
-   "precio": 3710,
-   "tamano": 3.65,
-   "url": "https://www.walmart.co.cr/vinagre-columbia-3650ml/p"
+   "nombre": "Vinagre Suli Claro - 3700 ml",
+   "precio": 1470,
+   "tamano": 3.7,
+   "url": "https://www.walmart.co.cr/suli-vinagre-claro-3700-ml-1708-6-2/p"
   },
   {
    "producto": "galletas María",
@@ -420,7 +420,7 @@
   {
    "producto": "masa de maíz",
    "tienda": "Walmart",
-   "nombre": "Harina Maiz Gv Blanco Preco 1000g",
+   "nombre": "Harina de Maíz Great Value Blanco Precocido - 1000 g",
    "precio": 1080,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/harina-maiz-gv-blanco-preco-1000g-4351-6-4/p"
@@ -580,10 +580,10 @@
   {
    "producto": "tomate",
    "tienda": "Masxmenos",
-   "nombre": "Tomate Seleccion Especial Kilo -4 A 6 Unidades Aproximadamente",
-   "precio": 2592,
+   "nombre": "Tomate Pera Kilo -6 A 8 Unidades Por Kg. Aproximadamente",
+   "precio": 2133.33,
    "tamano": 1,
-   "url": "https://www.masxmenos.cr/tomate-seleccion-especial-kg-a-unidades-por-kg-aproximadamente/p"
+   "url": "https://www.masxmenos.cr/tomate-pera-kilo-a-unidades-por-kg-aproximadamente/p"
   },
   {
    "producto": "cebolla",
@@ -756,10 +756,10 @@
   {
    "producto": "leche",
    "tienda": "Masxmenos",
-   "nombre": "Leche Semidescremada Suli 1.5% Grasa - 1 L",
-   "precio": 800,
-   "tamano": 1,
-   "url": "https://www.masxmenos.cr/leche-suli-semidescremada-1-5-grasa-1-l/p"
+   "nombre": "Leche Semidescremada Dos Pinos Liquido - 1800 ml",
+   "precio": 1380,
+   "tamano": 1.8,
+   "url": "https://www.masxmenos.cr/leche-liquida-dos-pinos-caja/p"
   },
   {
    "producto": "leche en polvo",
@@ -884,10 +884,10 @@
   {
    "producto": "frijoles molidos",
    "tienda": "Masxmenos",
-   "nombre": "Frijol Ducal molido negro doypack - 400 g",
-   "precio": 900,
-   "tamano": 0.4,
-   "url": "https://www.masxmenos.cr/frijol-ducal-molido-negro-doypack-400-g-5/p"
+   "nombre": "Frijoles Ducal Negros Molidos - 794 g",
+   "precio": 1110,
+   "tamano": 0.794,
+   "url": "https://www.masxmenos.cr/frijol-ducal-negro-molido-doypack-794-g-0/p"
   },
   {
    "producto": "garbanzos",
@@ -1348,10 +1348,10 @@
   {
    "producto": "leche",
    "tienda": "Maxi Palí",
-   "nombre": "Leche Semidescremada Dos Pinos Pasteurizada Y Homogenizada - 670ml",
-   "precio": 470,
-   "tamano": 0.67,
-   "url": "https://www.maxipali.co.cr/leche-dos-pinos-homogeniz-pre-pack-670ml-2/p"
+   "nombre": "Leche Semidescremada Dos Pinos Liquido - 1800 ml",
+   "precio": 1320,
+   "tamano": 1.8,
+   "url": "https://www.maxipali.co.cr/leche-liquida-dos-pinos-caja/p"
   },
   {
    "producto": "leche en polvo",
@@ -1476,10 +1476,10 @@
   {
    "producto": "frijoles molidos",
    "tienda": "Maxi Palí",
-   "nombre": "Frijol Ducal molido negro doypack - 400 g",
-   "precio": 880,
-   "tamano": 0.4,
-   "url": "https://www.maxipali.co.cr/frijol-ducal-molido-negro-doypack-400-g-5/p"
+   "nombre": "Frijoles Ducal Negros Molidos - 794 g",
+   "precio": 1125,
+   "tamano": 0.794,
+   "url": "https://www.maxipali.co.cr/frijol-ducal-negro-molido-doypack-794-g-0/p"
   },
   {
    "producto": "garbanzos",
@@ -1500,10 +1500,10 @@
   {
    "producto": "salsa Lizano",
    "tienda": "Maxi Palí",
-   "nombre": "Salsa Lizano criolla - 700 ml",
-   "precio": 2190,
-   "tamano": 0.7,
-   "url": "https://www.maxipali.co.cr/salsa-lizano-criolla-botella-700ml-4/p"
+   "nombre": "Salsa Criolla Lizano Suave Botella - 625 ml",
+   "precio": 1750,
+   "tamano": 0.625,
+   "url": "https://www.maxipali.co.cr/salsa-criolla-lizano-suave-botella-625-ml-1/p"
   },
   {
    "producto": "aceite de cocina",
@@ -1540,10 +1540,10 @@
   {
    "producto": "harina de trigo",
    "tienda": "Maxi Palí",
-   "nombre": "Harina Sabemas de trigo - 2500 g",
-   "precio": 1890,
-   "tamano": 2.5,
-   "url": "https://www.maxipali.co.cr/harina-sabemas-trigo-2500gr-4/p"
+   "nombre": "Harina Los Productos De Mama trigo enriquecida - 1800 g",
+   "precio": 1400,
+   "tamano": 1.8,
+   "url": "https://www.maxipali.co.cr/harina-productos-mama-trigo-1800gr/p"
   },
   {
    "producto": "mayonesa",
@@ -1644,18 +1644,18 @@
   {
    "producto": "tapa de dulce",
    "tienda": "Maxi Palí",
-   "nombre": "Tapa dulce Doña María molido - 900 g",
-   "precio": 1560,
+   "nombre": "Tapa de dulce granulado Dulce - T panela - 900 g",
+   "precio": 1400,
    "tamano": 0.9,
-   "url": "https://www.maxipali.co.cr/dulce-molido-dona-maria-900gr-doy-pack/p"
+   "url": "https://www.maxipali.co.cr/tapa-de-dulce-granulado-dulce-t-panela-900-g-0/p"
   },
   {
    "producto": "café molido",
    "tienda": "Maxi Palí",
-   "nombre": "Café Volio Clásico Molido Fino - 1000 g",
-   "precio": 6100,
+   "nombre": "Café Great Value Tostado y Molido - 1000 g",
+   "precio": 6080,
    "tamano": 1,
-   "url": "https://www.maxipali.co.cr/cafe-volio-clasico-molido-fino-1000gr-4/p"
+   "url": "https://www.maxipali.co.cr/cafe-great-value-tostado-y-molido-1000-g/p"
   },
   {
    "producto": "jugo de naranja",
@@ -1724,10 +1724,10 @@
   {
    "producto": "shampoo",
    "tienda": "Maxi Palí",
-   "nombre": "Shampoo Suli Romero -1050 ml",
-   "precio": 1370,
+   "nombre": "Shampoo Suli Sábila - 1050 ml",
+   "precio": 1320,
    "tamano": 1.05,
-   "url": "https://www.maxipali.co.cr/shampoo-suli-romero-1050ml/p"
+   "url": "https://www.maxipali.co.cr/shampoo-suli-sabila-1050-ml-5/p"
   }
  ]
 }
