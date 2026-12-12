@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "precios": [
   {
    "producto": "tomate",
@@ -77,7 +77,7 @@
    "producto": "yuca",
    "tienda": "Walmart",
    "nombre": "Yuca Selección Especial kg - 1 a 2 Unidades por Kilo",
-   "precio": 1340,
+   "precio": 1390,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/yuca-seleccion-especial-kg-5497-6-8/p"
   },
@@ -180,10 +180,10 @@
   {
    "producto": "leche",
    "tienda": "Walmart",
-   "nombre": "Leche Semidescremada Suli 1.5% Grasa - 1 L",
-   "precio": 780,
-   "tamano": 1,
-   "url": "https://www.walmart.co.cr/leche-suli-semidescremada-1-5-grasa-1-l/p"
+   "nombre": "Leche Semidescremada Dos Pinos Liquido - 1800 ml",
+   "precio": 1380,
+   "tamano": 1.8,
+   "url": "https://www.walmart.co.cr/leche-liquida-dos-pinos-caja/p"
   },
   {
    "producto": "leche en polvo",
@@ -538,14 +538,6 @@
    "url": "https://www.walmart.co.cr/lavaplatos-liquido-salvo-limon-1200ml-2/p"
   },
   {
-   "producto": "cloro",
-   "tienda": "Walmart",
-   "nombre": "Cloro Great Value original - 9.46 L",
-   "precio": 3630,
-   "tamano": 9.46,
-   "url": "https://www.walmart.co.cr/cloro-great-value-original-9460-ml-4/p"
-  },
-  {
    "producto": "bolsas de basura",
    "tienda": "Walmart",
    "nombre": "Bolsa Basura Vikingo Negra 9 unidades",
@@ -580,10 +572,10 @@
   {
    "producto": "tomate",
    "tienda": "Masxmenos",
-   "nombre": "Tomate Pera Kilo -6 A 8 Unidades Por Kg. Aproximadamente",
-   "precio": 2133.33,
+   "nombre": "Tomate Seleccion Especial Kilo -4 A 6 Unidades Aproximadamente",
+   "precio": 2672,
    "tamano": 1,
-   "url": "https://www.masxmenos.cr/tomate-pera-kilo-a-unidades-por-kg-aproximadamente/p"
+   "url": "https://www.masxmenos.cr/tomate-seleccion-especial-kg-a-unidades-por-kg-aproximadamente/p"
   },
   {
    "producto": "cebolla",
@@ -786,20 +778,12 @@
    "url": "https://www.masxmenos.cr/queso-dos-pinos-zarcero-fresco-500-g-3/p"
   },
   {
-   "producto": "mantequilla",
-   "tienda": "Masxmenos",
-   "nombre": "Mantequilla Dos Pinos Light Untable - 210 g",
-   "precio": 1840,
-   "tamano": 0.21,
-   "url": "https://www.masxmenos.cr/mantequilla-dos-pinos-light-0-grasa-210-g/p"
-  },
-  {
    "producto": "huevos",
    "tienda": "Masxmenos",
-   "nombre": "Huevo Gallina Precio Indicado Por Kilo Don Cristobal Marrón en Bolsa",
+   "nombre": "Huevo Gallina Precio Indicado Por Kilo Don Cristobal Marrón Cartón de 15 Uds",
    "precio": 1390,
    "tamano": 1,
-   "url": "https://www.masxmenos.cr/huevo-gallina-grande-don-cristobal-reempaque-bolsa-2-2/p"
+   "url": "https://www.masxmenos.cr/huevo-gallina-marca-don-cristobal-marron-15-unidades-kilo/p"
   },
   {
    "producto": "leche condensada",
@@ -920,6 +904,14 @@
    "precio": 2110,
    "tamano": 1.5,
    "url": "https://www.masxmenos.cr/aceite-clover-origen-1500ml-3/p"
+  },
+  {
+   "producto": "azúcar",
+   "tienda": "Masxmenos",
+   "nombre": "Azúcar Doña María Regular Blanca - 5 kg",
+   "precio": 3300,
+   "tamano": 5,
+   "url": "https://www.masxmenos.cr/azucar-dona-maria-regular-blanca-5000gr-4/p"
   },
   {
    "producto": "atún en lata",
@@ -1300,10 +1292,10 @@
   {
    "producto": "jamón",
    "tienda": "Maxi Palí",
-   "nombre": "Jamón Land O Frost Pollo Cocido - 454 g",
-   "precio": 100,
-   "tamano": 0.454,
-   "url": "https://www.maxipali.co.cr/jamon-land-o-frost-pollo-cocido-454-g/p"
+   "nombre": "Jamón Great Value de Pavo - Precio indicado por kilo",
+   "precio": 5000,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/jamon-pavo-don-cristobal-kg-2/p"
   },
   {
    "producto": "salchichón",
@@ -1364,10 +1356,10 @@
   {
    "producto": "mantequilla",
    "tienda": "Maxi Palí",
-   "nombre": "Mantequilla Dutch Farms Sin Sal - 454 g",
-   "precio": 3300,
-   "tamano": 0.454,
-   "url": "https://www.maxipali.co.cr/dutchfarmsmantequillasinsal-454-g-4/p"
+   "nombre": "Mantequilla Dos Pinos Light Untable - 210 g",
+   "precio": 1730,
+   "tamano": 0.21,
+   "url": "https://www.maxipali.co.cr/mantequilla-dos-pinos-light-0-grasa-210-g/p"
   },
   {
    "producto": "huevos",
@@ -1420,10 +1412,10 @@
   {
    "producto": "arroz",
    "tienda": "Maxi Palí",
-   "nombre": "Arroz Sabemas Semi Entero 80% Grano Entero - 5000 g",
-   "precio": 2240,
-   "tamano": 5,
-   "url": "https://www.maxipali.co.cr/arroz-sabemas-semi-entero-80-grano-entero-5000-g/p"
+   "nombre": "Arroz Sabemas 91% Grano Entero - 3000 g",
+   "precio": 1520,
+   "tamano": 3,
+   "url": "https://www.maxipali.co.cr/arroz-sabemas-91-grano-entero-3000-g/p"
   },
   {
    "producto": "frijoles negros",
@@ -1524,10 +1516,10 @@
   {
    "producto": "harina de trigo",
    "tienda": "Maxi Palí",
-   "nombre": "Harina Los Productos De Mama trigo enriquecida - 1800 g",
-   "precio": 1400,
-   "tamano": 1.8,
-   "url": "https://www.maxipali.co.cr/harina-productos-mama-trigo-1800gr/p"
+   "nombre": "Harina Sabemas de trigo - 2500 g",
+   "precio": 1890,
+   "tamano": 2.5,
+   "url": "https://www.maxipali.co.cr/harina-sabemas-trigo-2500gr-4/p"
   },
   {
    "producto": "mayonesa",
@@ -1588,10 +1580,10 @@
   {
    "producto": "salsa inglesa",
    "tienda": "Maxi Palí",
-   "nombre": "Salsa Condimentada Suli Tipo Inglesa - 710 ml",
-   "precio": 1120,
-   "tamano": 0.71,
-   "url": "https://www.maxipali.co.cr/salsa-condimentada-suli-tipo-inglesa-710-ml-4/p"
+   "nombre": "Salsa Inglesa Suli - 1900 ml",
+   "precio": 2900,
+   "tamano": 1.9,
+   "url": "https://www.maxipali.co.cr/salsa-inglesa-suli-1900ml-4-2/p"
   },
   {
    "producto": "gelatina",
@@ -1604,10 +1596,10 @@
   {
    "producto": "cereal",
    "tienda": "Maxi Palí",
-   "nombre": "Cereal Suli Hojuelas Azúcaradas - 1200 g",
-   "precio": 2350,
-   "tamano": 1.2,
-   "url": "https://www.maxipali.co.cr/cereal-suli-hojuelas-azucaradas-1200-g/p"
+   "nombre": "Cereal Suli Arroz Chocolate - 500 g",
+   "precio": 1000,
+   "tamano": 0.5,
+   "url": "https://www.maxipali.co.cr/cereal-suli-arroz-chocolate-500gr-4/p"
   },
   {
    "producto": "mermelada",
@@ -1620,10 +1612,10 @@
   {
    "producto": "manteca",
    "tienda": "Maxi Palí",
-   "nombre": "Manteca Clover - 1000 g",
-   "precio": 1170,
+   "nombre": "Manteca Suli vegetal - 1000 g",
+   "precio": 1000,
    "tamano": 1,
-   "url": "https://www.maxipali.co.cr/manteca-clover-1000g-7977-6-5/p"
+   "url": "https://www.maxipali.co.cr/suli-manteca-vegetal-1000g-316-6-5/p"
   },
   {
    "producto": "tapa de dulce",
@@ -1636,26 +1628,26 @@
   {
    "producto": "café molido",
    "tienda": "Maxi Palí",
-   "nombre": "Café Great Value Tostado y Molido - 1000 g",
-   "precio": 6080,
-   "tamano": 1,
-   "url": "https://www.maxipali.co.cr/cafe-great-value-tostado-y-molido-1000-g/p"
+   "nombre": "Café Los Gemelos molido - 200 g",
+   "precio": 960,
+   "tamano": 0.2,
+   "url": "https://www.maxipali.co.cr/cafe-los-gemelos-mezcla-molido-200-gr-4/p"
   },
   {
    "producto": "jugo de naranja",
    "tienda": "Maxi Palí",
    "nombre": "Jugo del Valle Fresh Naranja - 3 L",
-   "precio": 1200,
+   "precio": 1100,
    "tamano": 3,
    "url": "https://www.maxipali.co.cr/jugo-del-valle-fresh-naranja-pet-3l-4/p"
   },
   {
    "producto": "gaseosa",
    "tienda": "Maxi Palí",
-   "nombre": "Gaseosa 7UP Lima Limón Pet - 2.5L",
-   "precio": 990,
+   "nombre": "Gaseosa Pepsi Cola Zero Pet - 2.5L",
+   "precio": 960,
    "tamano": 2.5,
-   "url": "https://www.maxipali.co.cr/refresco-gas-7up-lima-limon-pet-2500ml-3/p"
+   "url": "https://www.maxipali.co.cr/gaseosa-pepsi-black-2500ml-4/p"
   },
   {
    "producto": "frescos de paquete",
@@ -1664,6 +1656,14 @@
    "precio": 180,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/bebida-zuko-durazno-13gr-6/p"
+  },
+  {
+   "producto": "jabón líquido de trastes",
+   "tienda": "Maxi Palí",
+   "nombre": "Jabón Líquido para Trastes Salvo Limón Remueve Grasa - 215 ml",
+   "precio": 480,
+   "tamano": 0.215,
+   "url": "https://www.maxipali.co.cr/lavaplatos-salvo-liquido-limon-215ml/p"
   },
   {
    "producto": "cloro",
@@ -1692,10 +1692,10 @@
   {
    "producto": "papel higiénico",
    "tienda": "Maxi Palí",
-   "nombre": "Papel Higiénico Supermax Doble Hoja - 12 Rollos",
-   "precio": 2500,
-   "tamano": 12,
-   "url": "https://www.maxipali.co.cr/sm-papel-higienico-5/p"
+   "nombre": "Papel Higiénico Supermax 330 Hojas Dobles 24 Rollos",
+   "precio": 5000,
+   "tamano": 24,
+   "url": "https://www.maxipali.co.cr/papel-higienico-supermax-330-hojas-dobles-24-rollos/p"
   },
   {
    "producto": "shampoo",
