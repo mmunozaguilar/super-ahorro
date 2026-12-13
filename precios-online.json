@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "precios": [
   {
    "producto": "tomate",
@@ -138,14 +138,6 @@
    "url": "https://www.walmart.co.cr/costilla-res-hacienda-1kg-2/p"
   },
   {
-   "producto": "chorizo",
-   "tienda": "Walmart",
-   "nombre": "Chorizo De Pollo Parrillero Don Cristobal, Precio indicado por Kilo",
-   "precio": 3050,
-   "tamano": 1,
-   "url": "https://www.walmart.co.cr/chorizo-suave-pollo-parrillero-kg-2/p"
-  },
-  {
    "producto": "jamón",
    "tienda": "Walmart",
    "nombre": "Jamón Great Value de Pavo - Precio indicado por kilo",
@@ -180,10 +172,10 @@
   {
    "producto": "leche",
    "tienda": "Walmart",
-   "nombre": "Leche Semidescremada Dos Pinos Liquido - 1800 ml",
-   "precio": 1380,
-   "tamano": 1.8,
-   "url": "https://www.walmart.co.cr/leche-liquida-dos-pinos-caja/p"
+   "nombre": "Leche Semidescremada Suli 1.5% Grasa - 1 L",
+   "precio": 780,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/leche-suli-semidescremada-1-5-grasa-1-l/p"
   },
   {
    "producto": "leche en polvo",
@@ -428,10 +420,10 @@
   {
    "producto": "cubitos de consomé",
    "tienda": "Walmart",
-   "nombre": "Consomé Knorr Gallina - 38 g",
-   "precio": 310,
+   "nombre": "Consomé Knorr de Pollo - 38 g",
+   "precio": 250,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/consome-knorr-gallina-38g-7/p"
+   "url": "https://www.walmart.co.cr/consome-knorr-pollo-38gr-3/p"
   },
   {
    "producto": "achiote",
@@ -444,10 +436,10 @@
   {
    "producto": "salsa inglesa",
    "tienda": "Walmart",
-   "nombre": "Salsa Inglesa Suli - 1900 ml",
-   "precio": 2990,
-   "tamano": 1.9,
-   "url": "https://www.walmart.co.cr/salsa-inglesa-suli-1900ml-4-2/p"
+   "nombre": "Salsa Condimentada Suli Tipo Inglesa - 710 ml",
+   "precio": 1800,
+   "tamano": 0.71,
+   "url": "https://www.walmart.co.cr/salsa-condimentada-suli-tipo-inglesa-710-ml-4/p"
   },
   {
    "producto": "chilero",
@@ -492,10 +484,10 @@
   {
    "producto": "tapa de dulce",
    "tienda": "Walmart",
-   "nombre": "Tapa de dulce granulado Dulce - T panela - 900 g",
-   "precio": 1550,
-   "tamano": 0.9,
-   "url": "https://www.walmart.co.cr/tapa-de-dulce-granulado-dulce-t-panela-900-g-0/p"
+   "nombre": "Tapa Hortifruti de Dulce - 600 g",
+   "precio": 500,
+   "tamano": 0.6,
+   "url": "https://www.walmart.co.cr/hortifruti-tapa-de-dulce-600gr-4/p"
   },
   {
    "producto": "café molido",
@@ -536,6 +528,14 @@
    "precio": 3540,
    "tamano": 1.2,
    "url": "https://www.walmart.co.cr/lavaplatos-liquido-salvo-limon-1200ml-2/p"
+  },
+  {
+   "producto": "cloro",
+   "tienda": "Walmart",
+   "nombre": "Cloro Great Value original - 9.46 L",
+   "precio": 3630,
+   "tamano": 9.46,
+   "url": "https://www.walmart.co.cr/cloro-great-value-original-9460-ml-4/p"
   },
   {
    "producto": "bolsas de basura",
@@ -778,6 +778,14 @@
    "url": "https://www.masxmenos.cr/queso-dos-pinos-zarcero-fresco-500-g-3/p"
   },
   {
+   "producto": "mantequilla",
+   "tienda": "Masxmenos",
+   "nombre": "Mantequilla Dos Pinos Light Untable - 210 g",
+   "precio": 1840,
+   "tamano": 0.21,
+   "url": "https://www.masxmenos.cr/mantequilla-dos-pinos-light-0-grasa-210-g/p"
+  },
+  {
    "producto": "huevos",
    "tienda": "Masxmenos",
    "nombre": "Huevo Gallina Precio Indicado Por Kilo Don Cristobal Marrón Cartón de 15 Uds",
@@ -829,7 +837,7 @@
    "producto": "arroz",
    "tienda": "Masxmenos",
    "nombre": "Arroz Indiana 91% grano entero - 8000 g",
-   "precio": 4260,
+   "precio": 4370,
    "tamano": 8,
    "url": "https://www.masxmenos.cr/arroz-indiana-91-grano-entero-8000-g/p"
   },
@@ -1133,7 +1141,7 @@
    "producto": "tomate",
    "tienda": "Maxi Palí",
    "nombre": "Tomate  Kg - 5 A 8 Unidades Por Kg. Aproximadamente",
-   "precio": 1172,
+   "precio": 1132,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/tomate-kg-a-unidades-por-kg-aproximadamente/p"
   },
@@ -1160,14 +1168,6 @@
    "precio": 520,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/zanahoria-kg-a-unidades-por-kg-aproximadamente-5/p"
-  },
-  {
-   "producto": "lechuga",
-   "tienda": "Maxi Palí",
-   "nombre": "Lechuga Americana Cosecha - 1 Unidad",
-   "precio": 240,
-   "tamano": 1,
-   "url": "https://www.maxipali.co.cr/lechuga-americana-cosecha-1-unidad-2/p"
   },
   {
    "producto": "papaya",
@@ -1412,10 +1412,10 @@
   {
    "producto": "arroz",
    "tienda": "Maxi Palí",
-   "nombre": "Arroz Sabemas 91% Grano Entero - 3000 g",
-   "precio": 1520,
-   "tamano": 3,
-   "url": "https://www.maxipali.co.cr/arroz-sabemas-91-grano-entero-3000-g/p"
+   "nombre": "Arroz Sabemas Semi Entero 80% Grano Entero - 5000 g",
+   "precio": 2240,
+   "tamano": 5,
+   "url": "https://www.maxipali.co.cr/arroz-sabemas-semi-entero-80-grano-entero-5000-g/p"
   },
   {
    "producto": "frijoles negros",
@@ -1620,10 +1620,10 @@
   {
    "producto": "tapa de dulce",
    "tienda": "Maxi Palí",
-   "nombre": "Tapa de dulce granulado Dulce - T panela - 900 g",
-   "precio": 1400,
+   "nombre": "Tapa dulce Doña María molido - 900 g",
+   "precio": 1560,
    "tamano": 0.9,
-   "url": "https://www.maxipali.co.cr/tapa-de-dulce-granulado-dulce-t-panela-900-g-0/p"
+   "url": "https://www.maxipali.co.cr/dulce-molido-dona-maria-900gr-doy-pack/p"
   },
   {
    "producto": "café molido",
@@ -1644,10 +1644,10 @@
   {
    "producto": "gaseosa",
    "tienda": "Maxi Palí",
-   "nombre": "Gaseosa Pepsi Cola Zero Pet - 2.5L",
-   "precio": 960,
+   "nombre": "Gaseosa 7UP Lima Limón Pet - 2.5L",
+   "precio": 990,
    "tamano": 2.5,
-   "url": "https://www.maxipali.co.cr/gaseosa-pepsi-black-2500ml-4/p"
+   "url": "https://www.maxipali.co.cr/refresco-gas-7up-lima-limon-pet-2500ml-3/p"
   },
   {
    "producto": "frescos de paquete",
