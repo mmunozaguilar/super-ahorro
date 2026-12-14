@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "precios": [
   {
    "producto": "tomate",
@@ -136,6 +136,14 @@
    "precio": 3100,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/costilla-res-hacienda-1kg-2/p"
+  },
+  {
+   "producto": "chorizo",
+   "tienda": "Walmart",
+   "nombre": "Chorizo De Pollo Parrillero Don Cristobal, Precio indicado por Kilo",
+   "precio": 3050,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/chorizo-suave-pollo-parrillero-kg-2/p"
   },
   {
    "producto": "jamón",
@@ -436,10 +444,10 @@
   {
    "producto": "salsa inglesa",
    "tienda": "Walmart",
-   "nombre": "Salsa Condimentada Suli Tipo Inglesa - 710 ml",
-   "precio": 1800,
-   "tamano": 0.71,
-   "url": "https://www.walmart.co.cr/salsa-condimentada-suli-tipo-inglesa-710-ml-4/p"
+   "nombre": "Salsa Inglesa Suli - 1900 ml",
+   "precio": 2990,
+   "tamano": 1.9,
+   "url": "https://www.walmart.co.cr/salsa-inglesa-suli-1900ml-4-2/p"
   },
   {
    "producto": "chilero",
@@ -476,10 +484,10 @@
   {
    "producto": "manteca",
    "tienda": "Walmart",
-   "nombre": "Manteca Suli vegetal - 1000 g",
-   "precio": 1170,
+   "nombre": "Manteca Clover - 1000 g",
+   "precio": 1200,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/suli-manteca-vegetal-1000g-316-6-5/p"
+   "url": "https://www.walmart.co.cr/manteca-clover-1000g-7977-6-5/p"
   },
   {
    "producto": "tapa de dulce",
@@ -658,14 +666,6 @@
    "url": "https://www.masxmenos.cr/chayote-cocoro-tierno-empacado-500-g-1-0-8-2-6-0-1-4-3-3/p"
   },
   {
-   "producto": "pollo entero",
-   "tienda": "Masxmenos",
-   "nombre": "Pollo entero Don Cristóbal sin menudos empacado - Precio indicado por kilo",
-   "precio": 1870,
-   "tamano": 1,
-   "url": "https://www.masxmenos.cr/pollo-entero-sin-menudos-empacado-kg-2/p"
-  },
-  {
    "producto": "pechuga de pollo",
    "tienda": "Masxmenos",
    "nombre": "Pechuga de Pollo Entera Don Cristobal, Precio indicado por Kilo",
@@ -778,20 +778,12 @@
    "url": "https://www.masxmenos.cr/queso-dos-pinos-zarcero-fresco-500-g-3/p"
   },
   {
-   "producto": "mantequilla",
-   "tienda": "Masxmenos",
-   "nombre": "Mantequilla Dos Pinos Light Untable - 210 g",
-   "precio": 1840,
-   "tamano": 0.21,
-   "url": "https://www.masxmenos.cr/mantequilla-dos-pinos-light-0-grasa-210-g/p"
-  },
-  {
    "producto": "huevos",
    "tienda": "Masxmenos",
-   "nombre": "Huevo Gallina Precio Indicado Por Kilo Don Cristobal Marrón Cartón de 15 Uds",
+   "nombre": "Huevo Gallina Precio Indicado Por Kilo Don Cristobal Marrón en Bolsa",
    "precio": 1390,
    "tamano": 1,
-   "url": "https://www.masxmenos.cr/huevo-gallina-marca-don-cristobal-marron-15-unidades-kilo/p"
+   "url": "https://www.masxmenos.cr/huevo-gallina-grande-don-cristobal-reempaque-bolsa-2-2/p"
   },
   {
    "producto": "leche condensada",
@@ -1044,10 +1036,10 @@
   {
    "producto": "manteca",
    "tienda": "Masxmenos",
-   "nombre": "Manteca Suli vegetal - 1000 g",
-   "precio": 1170,
+   "nombre": "Manteca Clover - 1000 g",
+   "precio": 1240,
    "tamano": 1,
-   "url": "https://www.masxmenos.cr/suli-manteca-vegetal-1000g-316-6-5/p"
+   "url": "https://www.masxmenos.cr/manteca-clover-1000g-7977-6-5/p"
   },
   {
    "producto": "tapa de dulce",
@@ -1124,10 +1116,10 @@
   {
    "producto": "papel higiénico",
    "tienda": "Masxmenos",
-   "nombre": "Papel Higiénico Rosal Black Edition, Doble Hoja - 32 Rollos",
-   "precio": 6480,
-   "tamano": 32,
-   "url": "https://www.masxmenos.cr/papel-higienico-rosal-black-2p-350h-32r/p"
+   "nombre": "Papel Higiénico Supermax Doble Hoja - 12 Rollos",
+   "precio": 2700,
+   "tamano": 12,
+   "url": "https://www.masxmenos.cr/sm-papel-higienico-5/p"
   },
   {
    "producto": "shampoo",
@@ -1168,6 +1160,14 @@
    "precio": 520,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/zanahoria-kg-a-unidades-por-kg-aproximadamente-5/p"
+  },
+  {
+   "producto": "lechuga",
+   "tienda": "Maxi Palí",
+   "nombre": "Lechuga Americana Cosecha - 1 Unidad",
+   "precio": 240,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/lechuga-americana-cosecha-1-unidad-2/p"
   },
   {
    "producto": "papaya",
@@ -1288,14 +1288,6 @@
    "precio": 3050,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/chorizo-suave-pollo-parrillero-kg-2/p"
-  },
-  {
-   "producto": "jamón",
-   "tienda": "Maxi Palí",
-   "nombre": "Jamón Great Value de Pavo - Precio indicado por kilo",
-   "precio": 5000,
-   "tamano": 1,
-   "url": "https://www.maxipali.co.cr/jamon-pavo-don-cristobal-kg-2/p"
   },
   {
    "producto": "salchichón",
@@ -1506,14 +1498,6 @@
    "url": "https://www.maxipali.co.cr/atun-sabemas-lomo-trocitos-aceit-140-gr-5/p"
   },
   {
-   "producto": "sal",
-   "tienda": "Maxi Palí",
-   "nombre": "Sal Molida Suli Bolsa - 500 g",
-   "precio": 200,
-   "tamano": 0.5,
-   "url": "https://www.maxipali.co.cr/sal-molida-suli-bolsa-500-g-2/p"
-  },
-  {
    "producto": "harina de trigo",
    "tienda": "Maxi Palí",
    "nombre": "Harina Sabemas de trigo - 2500 g",
@@ -1612,10 +1596,10 @@
   {
    "producto": "manteca",
    "tienda": "Maxi Palí",
-   "nombre": "Manteca Suli vegetal - 1000 g",
-   "precio": 1000,
+   "nombre": "Manteca Clover - 1000 g",
+   "precio": 1170,
    "tamano": 1,
-   "url": "https://www.maxipali.co.cr/suli-manteca-vegetal-1000g-316-6-5/p"
+   "url": "https://www.maxipali.co.cr/manteca-clover-1000g-7977-6-5/p"
   },
   {
    "producto": "tapa de dulce",
