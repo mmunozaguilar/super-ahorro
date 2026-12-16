@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-16",
  "precios": [
   {
    "producto": "tomate",
@@ -40,6 +40,14 @@
    "precio": 190,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/lechuga-americana-unidad-2/p"
+  },
+  {
+   "producto": "naranja",
+   "tienda": "Walmart",
+   "nombre": "Naranja Hortifruti  importada - 1.5 kg",
+   "precio": 2690,
+   "tamano": 1.5,
+   "url": "https://www.walmart.co.cr/naranja-importada-1-5kg-a-unidades-aproximadamente-2/p"
   },
   {
    "producto": "papaya",
@@ -108,10 +116,10 @@
   {
    "producto": "carne molida",
    "tienda": "Walmart",
-   "nombre": "Carne Molida De Cerdo Don Cristobal, Precio indicado por Kilo",
-   "precio": 4620,
-   "tamano": 1,
-   "url": "https://www.walmart.co.cr/molida-cerdo-hacienda-1kg-2-2/p"
+   "nombre": "Carne Don Cristobal Molida De Res Especial 85% Magra Y 15% Grasa - 500 g",
+   "precio": 1390,
+   "tamano": 0.5,
+   "url": "https://www.walmart.co.cr/carne-don-cristobal-molida-de-res-especial-85-magra-y-15-grasa-500-g/p"
   },
   {
    "producto": "bistec de res",
@@ -124,18 +132,10 @@
   {
    "producto": "costilla de res",
    "tienda": "Walmart",
-   "nombre": "Costilla de res Gold San Martín - 1 kg",
-   "precio": 4100,
+   "nombre": "Costilla de res Don Cristóbal - Precio indicado por kilo",
+   "precio": 3100,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/costilla-porcio-gold-san-martin-1-kg-2/p"
-  },
-  {
-   "producto": "pierna de cerdo",
-   "tienda": "Walmart",
-   "nombre": "Pierna De Cerdo Pernil Kilo",
-   "precio": 2750,
-   "tamano": 1,
-   "url": "https://www.walmart.co.cr/pierna-de-cerdo-pernil-kg/p"
+   "url": "https://www.walmart.co.cr/costilla-res-hacienda-1kg-2/p"
   },
   {
    "producto": "chorizo",
@@ -148,10 +148,10 @@
   {
    "producto": "jamón",
    "tienda": "Walmart",
-   "nombre": "Jamón Land O' Frost en miel premium sin hormonas - 454 g",
-   "precio": 2590,
-   "tamano": 0.454,
-   "url": "https://www.walmart.co.cr/jamon-land-o-frost-en-miel-premium-454gr-4/p"
+   "nombre": "Jamón Great Value de Pavo - Precio indicado por kilo",
+   "precio": 5000,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/jamon-pavo-don-cristobal-kg-2/p"
   },
   {
    "producto": "salchichón",
@@ -180,10 +180,10 @@
   {
    "producto": "leche",
    "tienda": "Walmart",
-   "nombre": "Leche Semidescremada Suli 1.5% Grasa - 1 L",
-   "precio": 780,
-   "tamano": 1,
-   "url": "https://www.walmart.co.cr/leche-suli-semidescremada-1-5-grasa-1-l/p"
+   "nombre": "Leche Semidescremada Dos Pinos Liquido - 1800 ml",
+   "precio": 1380,
+   "tamano": 1.8,
+   "url": "https://www.walmart.co.cr/leche-liquida-dos-pinos-caja/p"
   },
   {
    "producto": "leche en polvo",
@@ -564,10 +564,10 @@
   {
    "producto": "papel higiénico",
    "tienda": "Walmart",
-   "nombre": "Papel Higiénico Supermax 330 Hojas Dobles 24 Rollos",
-   "precio": 5050,
-   "tamano": 24,
-   "url": "https://www.walmart.co.cr/papel-higienico-supermax-330-hojas-dobles-24-rollos/p"
+   "nombre": "Papel Higiénico Supermax Doble Hoja - 12 Rollos",
+   "precio": 2650,
+   "tamano": 12,
+   "url": "https://www.walmart.co.cr/sm-papel-higienico-5/p"
   },
   {
    "producto": "shampoo",
@@ -580,10 +580,10 @@
   {
    "producto": "tomate",
    "tienda": "Masxmenos",
-   "nombre": "Tomate Seleccion Especial Kilo -4 A 6 Unidades Aproximadamente",
-   "precio": 2672,
+   "nombre": "Tomate Pera Kilo -6 A 8 Unidades Por Kg. Aproximadamente",
+   "precio": 2133.33,
    "tamano": 1,
-   "url": "https://www.masxmenos.cr/tomate-seleccion-especial-kg-a-unidades-por-kg-aproximadamente/p"
+   "url": "https://www.masxmenos.cr/tomate-pera-kilo-a-unidades-por-kg-aproximadamente/p"
   },
   {
    "producto": "cebolla",
@@ -666,6 +666,14 @@
    "url": "https://www.masxmenos.cr/chayote-cocoro-tierno-empacado-500-g-1-0-8-2-6-0-1-4-3-3/p"
   },
   {
+   "producto": "pollo entero",
+   "tienda": "Masxmenos",
+   "nombre": "Pollo entero Don Cristóbal sin menudos empacado - Precio indicado por kilo",
+   "precio": 1870,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/pollo-entero-sin-menudos-empacado-kg-2/p"
+  },
+  {
    "producto": "pechuga de pollo",
    "tienda": "Masxmenos",
    "nombre": "Pechuga de Pollo Entera Don Cristobal, Precio indicado por Kilo",
@@ -704,14 +712,6 @@
    "precio": 3100,
    "tamano": 1,
    "url": "https://www.masxmenos.cr/costilla-res-hacienda-1kg-2/p"
-  },
-  {
-   "producto": "pierna de cerdo",
-   "tienda": "Masxmenos",
-   "nombre": "Pierna De Cerdo Pernil Kilo",
-   "precio": 2750,
-   "tamano": 1,
-   "url": "https://www.masxmenos.cr/pierna-de-cerdo-pernil-kg/p"
   },
   {
    "producto": "chorizo",
@@ -756,10 +756,10 @@
   {
    "producto": "leche",
    "tienda": "Masxmenos",
-   "nombre": "Leche Semidescremada Fresca Coronado 2% Grasa - 946ml",
-   "precio": 690,
-   "tamano": 0.946,
-   "url": "https://www.masxmenos.cr/leche-coronado-homogenea-semidescremada-2-grasa-946ml-2/p"
+   "nombre": "Leche Semidescremada Dos Pinos Liquido - 1800 ml",
+   "precio": 1380,
+   "tamano": 1.8,
+   "url": "https://www.masxmenos.cr/leche-liquida-dos-pinos-caja/p"
   },
   {
    "producto": "leche en polvo",
@@ -796,7 +796,7 @@
   {
    "producto": "huevos",
    "tienda": "Masxmenos",
-   "nombre": "Huevo Gallina Precio Indicado Por Kilo Don Cristobal Marrón Cartón de 15 Uds",
+   "nombre": "Huevo Gallina Marketside Marrón Cartón de 15 Uds - Precio Indicado Por Kilo",
    "precio": 1390,
    "tamano": 1,
    "url": "https://www.masxmenos.cr/huevo-gallina-marca-don-cristobal-marron-15-unidades-kilo/p"
@@ -932,10 +932,10 @@
   {
    "producto": "atún en lata",
    "tienda": "Masxmenos",
-   "nombre": "Atún Costa Azul en Trocitos en Aceite - 140 g",
-   "precio": 980,
+   "nombre": "Atún Tesoro del Mar trocitos en aceite de soya - 140 g",
+   "precio": 970,
    "tamano": 1,
-   "url": "https://www.masxmenos.cr/atun-costazul-trocitos-aceite-140g-4169-6-6/p"
+   "url": "https://www.masxmenos.cr/atun-tdm-trocitos-4/p"
   },
   {
    "producto": "sal",
@@ -1026,6 +1026,14 @@
    "url": "https://www.masxmenos.cr/chilero-caribeno-tio-pelon-g-free-148-ml/p"
   },
   {
+   "producto": "gelatina",
+   "tienda": "Masxmenos",
+   "nombre": "Gelatina Diet X aloe vera - 11 g",
+   "precio": 270,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/gelatina-diet-x-aloe-vera-11gr/p"
+  },
+  {
    "producto": "cereal",
    "tienda": "Masxmenos",
    "nombre": "Cereal Suli Hojuela Chocolate - 500 g",
@@ -1076,10 +1084,10 @@
   {
    "producto": "gaseosa",
    "tienda": "Masxmenos",
-   "nombre": "Gaseosa Pepsi Cola Zero Pet - 2.5L",
-   "precio": 1000,
+   "nombre": "Gaseosa 7UP Lima Limón Pet - 2.5L",
+   "precio": 990,
    "tamano": 2.5,
-   "url": "https://www.masxmenos.cr/gaseosa-pepsi-black-2500ml-4/p"
+   "url": "https://www.masxmenos.cr/refresco-gas-7up-lima-limon-pet-2500ml-3/p"
   },
   {
    "producto": "frescos de paquete",
@@ -1141,7 +1149,7 @@
    "producto": "tomate",
    "tienda": "Maxi Palí",
    "nombre": "Tomate  Kg - 5 A 8 Unidades Por Kg. Aproximadamente",
-   "precio": 1132,
+   "precio": 1172,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/tomate-kg-a-unidades-por-kg-aproximadamente/p"
   },
@@ -1242,6 +1250,14 @@
    "url": "https://www.maxipali.co.cr/pollo-entero-sin-menudos-empacado-kg-2/p"
   },
   {
+   "producto": "pechuga de pollo",
+   "tienda": "Maxi Palí",
+   "nombre": "Pechuga de Pollo Entera Don Cristobal, Precio indicado por Kilo",
+   "precio": 2140,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/pechuga-entera-pollo-kg/p"
+  },
+  {
    "producto": "muslo de pollo",
    "tienda": "Maxi Palí",
    "nombre": "Muslo entero de pollo a granel Pipasa",
@@ -1272,14 +1288,6 @@
    "precio": 3900,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/costilla-de-res-680g-8056-6-3/p"
-  },
-  {
-   "producto": "pierna de cerdo",
-   "tienda": "Maxi Palí",
-   "nombre": "Pierna de cerdo deshuesada - 1 kg",
-   "precio": 2750,
-   "tamano": 1,
-   "url": "https://www.maxipali.co.cr/pierna-de-cerdo-deshuesada-emp-kg/p"
   },
   {
    "producto": "chorizo",
