@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-18",
  "precios": [
   {
    "producto": "tomate",
@@ -13,23 +13,23 @@
    "producto": "cebolla",
    "tienda": "Walmart",
    "nombre": "Cebolla Morada Kilo -6 A 8 Unidades Por Kg. Aproximadamente",
-   "precio": 860,
+   "precio": 892,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/cebolla-morada-kilo-a-unidades-por-kg-aproximadamente-4/p"
   },
   {
    "producto": "papa",
    "tienda": "Walmart",
-   "nombre": "Papa Roja Kg -6 A 8 Unidades Por Kg Aproximadamente",
-   "precio": 580,
+   "nombre": "Papa Blanca Nacional Kilo - 4 Unidades Por Kilo Aproximadamente",
+   "precio": 660,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/papa-roja-kg-a-unidades-por-kg-aproximadamente/p"
+   "url": "https://www.walmart.co.cr/papa-blanca-nacional-kilo-cr-17mar25/p"
   },
   {
    "producto": "zanahoria",
    "tienda": "Walmart",
    "nombre": "Zanahoria Suelta kilo - 4 Unidades Aproximadamente",
-   "precio": 792,
+   "precio": 880,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/zanahoria-kg-a-unidades-por-kg-aproximadamente-5/p"
   },
@@ -53,7 +53,7 @@
    "producto": "papaya",
    "tienda": "Walmart",
    "nombre": "Papaya Hortifruti - 1 ud",
-   "precio": 990,
+   "precio": 850,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/papaya-kg-a-unidad-por-kg-aproximadamente/p"
   },
@@ -61,7 +61,7 @@
    "producto": "repollo",
    "tienda": "Walmart",
    "nombre": "Repollo Blanco Precio indicado por Kilo - 1 a 2 unidades por kg Aproximadamente",
-   "precio": 770,
+   "precio": 700,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/repollo-blanco-kilo-4/p"
   },
@@ -108,18 +108,18 @@
   {
    "producto": "muslo de pollo",
    "tienda": "Walmart",
-   "nombre": "Muslo de pollo fresco Don Cristóbal",
+   "nombre": "Muslo entero de pollo a granel Pipasa",
    "precio": 1620,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/muslo-pollo-fresco-nacional-kg-5693-6-7/p"
+   "url": "https://www.walmart.co.cr/muslo-entero-granel-pipasa-kg-2420-6-4/p"
   },
   {
    "producto": "carne molida",
    "tienda": "Walmart",
-   "nombre": "Carne Don Cristobal Molida De Res Especial 85% Magra Y 15% Grasa - 500 g",
-   "precio": 1390,
-   "tamano": 0.5,
-   "url": "https://www.walmart.co.cr/carne-don-cristobal-molida-de-res-especial-85-magra-y-15-grasa-500-g/p"
+   "nombre": "Carne Molida De Cerdo Don Cristobal, Precio indicado por Kilo",
+   "precio": 3100,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/molida-cerdo-hacienda-1kg-2-2/p"
   },
   {
    "producto": "bistec de res",
@@ -140,18 +140,18 @@
   {
    "producto": "chorizo",
    "tienda": "Walmart",
-   "nombre": "Chorizo De Pollo Parrillero Don Cristobal, Precio indicado por Kilo",
-   "precio": 3050,
+   "nombre": "Chorizo Criollo Don Cristobal, Precio indicado por Kilo",
+   "precio": 3520,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/chorizo-suave-pollo-parrillero-kg-2/p"
+   "url": "https://www.walmart.co.cr/chorizo-don-cristo-criollo-kg-2/p"
   },
   {
    "producto": "jamón",
    "tienda": "Walmart",
-   "nombre": "Jamón Great Value de Pavo - Precio indicado por kilo",
-   "precio": 5000,
-   "tamano": 1,
-   "url": "https://www.walmart.co.cr/jamon-pavo-don-cristobal-kg-2/p"
+   "nombre": "Jamón de cerdo espiral Smithfield - 4100 g",
+   "precio": 5250,
+   "tamano": 4.1,
+   "url": "https://www.walmart.co.cr/jamon-de-cerdo-smithfield-espiral-empacado-precio-indicado-por-kilo-4536-g/p"
   },
   {
    "producto": "salchichón",
@@ -180,10 +180,10 @@
   {
    "producto": "leche",
    "tienda": "Walmart",
-   "nombre": "Leche Semidescremada Dos Pinos Liquido - 1800 ml",
-   "precio": 1380,
-   "tamano": 1.8,
-   "url": "https://www.walmart.co.cr/leche-liquida-dos-pinos-caja/p"
+   "nombre": "Leche Semidescremada Suli 1.5% Grasa - 1 L",
+   "precio": 780,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/leche-suli-semidescremada-1-5-grasa-1-l/p"
   },
   {
    "producto": "leche en polvo",
@@ -245,17 +245,17 @@
    "producto": "margarina",
    "tienda": "Walmart",
    "nombre": "Margarina Clover multiuso en barra - 400 g",
-   "precio": 650,
+   "precio": 720,
    "tamano": 0.4,
    "url": "https://www.walmart.co.cr/margarina-clover-multiusos-en-barra-5-uds-400-g-7/p"
   },
   {
    "producto": "tortillas de maíz",
    "tienda": "Walmart",
-   "nombre": "Tortillas de maíz Bimbo Sanissimo ligeríssimas - 267 g",
-   "precio": 500,
-   "tamano": 0.267,
-   "url": "https://www.walmart.co.cr/tortilla-de-maiz-ligerissima-267-gr-7/p"
+   "nombre": "Tortillas Erica de maíz gruesitas 20 uds - 570 g",
+   "precio": 1190,
+   "tamano": 0.57,
+   "url": "https://www.walmart.co.cr/tortillas-erica-de-maiz-gruesitas-20-uds-570-g/p"
   },
   {
    "producto": "pan dulce",
@@ -285,7 +285,7 @@
    "producto": "lentejas",
    "tienda": "Walmart",
    "nombre": "Lentejas Indiana empacadas - 400 g",
-   "precio": 485,
+   "precio": 630,
    "tamano": 0.4,
    "url": "https://www.walmart.co.cr/lentejas-indiana-400g-5847-6-6/p"
   },
@@ -325,17 +325,9 @@
    "producto": "arroz integral",
    "tienda": "Walmart",
    "nombre": "Arroz integral Indiana 99% grano entero - 1000 g",
-   "precio": 819,
+   "precio": 1050,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/arroz-integral-indiana-99-grano-entero-1000-g/p"
-  },
-  {
-   "producto": "salsa Lizano",
-   "tienda": "Walmart",
-   "nombre": "Salsa Criolla Lizano Suave Botella - 625 ml",
-   "precio": 1760,
-   "tamano": 0.625,
-   "url": "https://www.walmart.co.cr/salsa-criolla-lizano-suave-botella-625-ml-1/p"
   },
   {
    "producto": "aceite de cocina",
@@ -368,14 +360,6 @@
    "precio": 420,
    "tamano": 0.5,
    "url": "https://www.walmart.co.cr/sal-great-value-molida-500-g-3/p"
-  },
-  {
-   "producto": "harina de trigo",
-   "tienda": "Walmart",
-   "nombre": "Harina Gold Medal de trigo - 2500 g",
-   "precio": 2000,
-   "tamano": 2.5,
-   "url": "https://www.walmart.co.cr/harina-gold-medal-trigo-2500gr-4/p"
   },
   {
    "producto": "mayonesa",
@@ -445,7 +429,7 @@
    "producto": "salsa inglesa",
    "tienda": "Walmart",
    "nombre": "Salsa Inglesa Suli - 1900 ml",
-   "precio": 2990,
+   "precio": 3680,
    "tamano": 1.9,
    "url": "https://www.walmart.co.cr/salsa-inglesa-suli-1900ml-4-2/p"
   },
@@ -461,7 +445,7 @@
    "producto": "gelatina",
    "tienda": "Walmart",
    "nombre": "Gelatina Diet X aloe vera - 11 g",
-   "precio": 270,
+   "precio": 300,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/gelatina-diet-x-aloe-vera-11gr/p"
   },
@@ -589,7 +573,7 @@
    "producto": "cebolla",
    "tienda": "Masxmenos",
    "nombre": "Cebolla Morada Kilo -6 A 8 Unidades Por Kg. Aproximadamente",
-   "precio": 872,
+   "precio": 892,
    "tamano": 1,
    "url": "https://www.masxmenos.cr/cebolla-morada-kilo-a-unidades-por-kg-aproximadamente-4/p"
   },
@@ -597,7 +581,7 @@
    "producto": "papa",
    "tienda": "Masxmenos",
    "nombre": "Papa Roja Kg -6 A 8 Unidades Por Kg Aproximadamente",
-   "precio": 650,
+   "precio": 990,
    "tamano": 1,
    "url": "https://www.masxmenos.cr/papa-roja-kg-a-unidades-por-kg-aproximadamente/p"
   },
@@ -605,7 +589,7 @@
    "producto": "zanahoria",
    "tienda": "Masxmenos",
    "nombre": "Zanahoria Suelta kilo - 4 Unidades Aproximadamente",
-   "precio": 792,
+   "precio": 860,
    "tamano": 1,
    "url": "https://www.masxmenos.cr/zanahoria-kg-a-unidades-por-kg-aproximadamente-5/p"
   },
@@ -629,7 +613,7 @@
    "producto": "papaya",
    "tienda": "Masxmenos",
    "nombre": "Papaya Hortifruti - 1 ud",
-   "precio": 990,
+   "precio": 850,
    "tamano": 1,
    "url": "https://www.masxmenos.cr/papaya-kg-a-unidad-por-kg-aproximadamente/p"
   },
@@ -637,7 +621,7 @@
    "producto": "repollo",
    "tienda": "Masxmenos",
    "nombre": "Repollo Blanco Precio indicado por Kilo - 1 a 2 unidades por kg Aproximadamente",
-   "precio": 780,
+   "precio": 700,
    "tamano": 1,
    "url": "https://www.masxmenos.cr/repollo-blanco-kilo-4/p"
   },
@@ -661,7 +645,7 @@
    "producto": "chayote",
    "tienda": "Masxmenos",
    "nombre": "Chayote Cocoro Tierno Empacado - 500 g",
-   "precio": 530,
+   "precio": 780,
    "tamano": 0.5,
    "url": "https://www.masxmenos.cr/chayote-cocoro-tierno-empacado-500-g-1-0-8-2-6-0-1-4-3-3/p"
   },
@@ -692,10 +676,10 @@
   {
    "producto": "carne molida",
    "tienda": "Masxmenos",
-   "nombre": "Carne Don Cristobal Molida De Res Especial 85% Magra Y 15% Grasa - 500 g",
-   "precio": 1410,
-   "tamano": 0.5,
-   "url": "https://www.masxmenos.cr/carne-don-cristobal-molida-de-res-especial-85-magra-y-15-grasa-500-g/p"
+   "nombre": "Carne Molida De Cerdo Don Cristobal, Precio indicado por Kilo",
+   "precio": 3100,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/molida-cerdo-hacienda-1kg-2-2/p"
   },
   {
    "producto": "bistec de res",
@@ -724,10 +708,10 @@
   {
    "producto": "jamón",
    "tienda": "Masxmenos",
-   "nombre": "Jamón Great Value de Pavo - Precio indicado por kilo",
-   "precio": 5000,
-   "tamano": 1,
-   "url": "https://www.masxmenos.cr/jamon-pavo-don-cristobal-kg-2/p"
+   "nombre": "Jamón de cerdo espiral Smithfield - 4100 g",
+   "precio": 5250,
+   "tamano": 4.1,
+   "url": "https://www.masxmenos.cr/jamon-de-cerdo-smithfield-espiral-empacado-precio-indicado-por-kilo-4536-g/p"
   },
   {
    "producto": "salchichón",
@@ -756,10 +740,10 @@
   {
    "producto": "leche",
    "tienda": "Masxmenos",
-   "nombre": "Leche Semidescremada Dos Pinos Liquido - 1800 ml",
-   "precio": 1380,
-   "tamano": 1.8,
-   "url": "https://www.masxmenos.cr/leche-liquida-dos-pinos-caja/p"
+   "nombre": "Leche Semidescremada Fresca Coronado 2% Grasa - 946ml",
+   "precio": 690,
+   "tamano": 0.946,
+   "url": "https://www.masxmenos.cr/leche-coronado-homogenea-semidescremada-2-grasa-946ml-2/p"
   },
   {
    "producto": "leche en polvo",
@@ -796,10 +780,10 @@
   {
    "producto": "huevos",
    "tienda": "Masxmenos",
-   "nombre": "Huevo Gallina Marketside Marrón Cartón de 15 Uds - Precio Indicado Por Kilo",
+   "nombre": "Huevo Gallina Precio Indicado Por Kilo Don Cristobal Marrón en Bolsa",
    "precio": 1390,
    "tamano": 1,
-   "url": "https://www.masxmenos.cr/huevo-gallina-marca-don-cristobal-marron-15-unidades-kilo/p"
+   "url": "https://www.masxmenos.cr/huevo-gallina-grande-don-cristobal-reempaque-bolsa-2-2/p"
   },
   {
    "producto": "leche condensada",
@@ -821,17 +805,17 @@
    "producto": "margarina",
    "tienda": "Masxmenos",
    "nombre": "Margarina Clover multiuso en barra - 400 g",
-   "precio": 660,
+   "precio": 730,
    "tamano": 0.4,
    "url": "https://www.masxmenos.cr/margarina-clover-multiusos-en-barra-5-uds-400-g-7/p"
   },
   {
    "producto": "tortillas de maíz",
    "tienda": "Masxmenos",
-   "nombre": "Tortillas de maíz Bimbo Sanissimo ligeríssimas - 267 g",
-   "precio": 500,
-   "tamano": 0.267,
-   "url": "https://www.masxmenos.cr/tortilla-de-maiz-ligerissima-267-gr-7/p"
+   "nombre": "Tortillas Erica de maíz gruesitas 20 uds - 570 g",
+   "precio": 1190,
+   "tamano": 0.57,
+   "url": "https://www.masxmenos.cr/tortillas-erica-de-maiz-gruesitas-20-uds-570-g/p"
   },
   {
    "producto": "pan dulce",
@@ -861,7 +845,7 @@
    "producto": "lentejas",
    "tienda": "Masxmenos",
    "nombre": "Lentejas Indiana empacadas - 400 g",
-   "precio": 485,
+   "precio": 630,
    "tamano": 0.4,
    "url": "https://www.masxmenos.cr/lentejas-indiana-400g-5847-6-6/p"
   },
@@ -885,23 +869,23 @@
    "producto": "frijoles molidos",
    "tienda": "Masxmenos",
    "nombre": "Frijoles Ducal Negros Molidos - 794 g",
-   "precio": 1110,
+   "precio": 1125,
    "tamano": 0.794,
    "url": "https://www.masxmenos.cr/frijol-ducal-negro-molido-doypack-794-g-0/p"
   },
   {
    "producto": "garbanzos",
    "tienda": "Masxmenos",
-   "nombre": "Garbanzos Toños enlatados - 800 g",
-   "precio": 1320,
+   "nombre": "Garbanzos Calvo - 800 g",
+   "precio": 1430,
    "tamano": 0.8,
-   "url": "https://www.masxmenos.cr/garbanzos-tonos-800gr/p"
+   "url": "https://www.masxmenos.cr/garbanzos-calvo-800gr-8/p"
   },
   {
    "producto": "arroz integral",
    "tienda": "Masxmenos",
    "nombre": "Arroz integral Indiana 99% grano entero - 1000 g",
-   "precio": 835,
+   "precio": 1070,
    "tamano": 1,
    "url": "https://www.masxmenos.cr/arroz-integral-indiana-99-grano-entero-1000-g/p"
   },
@@ -932,10 +916,10 @@
   {
    "producto": "atún en lata",
    "tienda": "Masxmenos",
-   "nombre": "Atún Tesoro del Mar trocitos en aceite de soya - 140 g",
-   "precio": 970,
+   "nombre": "Atún Costa Azul en Trocitos en Aceite - 140 g",
+   "precio": 980,
    "tamano": 1,
-   "url": "https://www.masxmenos.cr/atun-tdm-trocitos-4/p"
+   "url": "https://www.masxmenos.cr/atun-costazul-trocitos-aceite-140g-4169-6-6/p"
   },
   {
    "producto": "sal",
@@ -1013,7 +997,7 @@
    "producto": "salsa inglesa",
    "tienda": "Masxmenos",
    "nombre": "Salsa Inglesa Suli - 1900 ml",
-   "precio": 3070,
+   "precio": 3560,
    "tamano": 1.9,
    "url": "https://www.masxmenos.cr/salsa-inglesa-suli-1900ml-4-2/p"
   },
@@ -1029,7 +1013,7 @@
    "producto": "gelatina",
    "tienda": "Masxmenos",
    "nombre": "Gelatina Diet X aloe vera - 11 g",
-   "precio": 270,
+   "precio": 300,
    "tamano": 1,
    "url": "https://www.masxmenos.cr/gelatina-diet-x-aloe-vera-11gr/p"
   },
@@ -1140,10 +1124,10 @@
   {
    "producto": "shampoo",
    "tienda": "Masxmenos",
-   "nombre": "Shampoo Palmolive Optims girasol - 1 L",
-   "precio": 4970,
-   "tamano": 1,
-   "url": "https://www.masxmenos.cr/shampoo-palmolive-optims-girasol-1000ml-2782-6-1/p"
+   "nombre": "Shampoo Savilé multivitaminas - 510 ml",
+   "precio": 2910,
+   "tamano": 0.51,
+   "url": "https://www.masxmenos.cr/shampoo-savile-multivitaminas-510ml/p"
   },
   {
    "producto": "tomate",
@@ -1157,7 +1141,7 @@
    "producto": "cebolla",
    "tienda": "Maxi Palí",
    "nombre": "Cebolla Morada Kilo -6 A 8 Unidades Por Kg. Aproximadamente",
-   "precio": 880,
+   "precio": 892,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/cebolla-morada-kilo-a-unidades-por-kg-aproximadamente-4/p"
   },
@@ -1173,7 +1157,7 @@
    "producto": "zanahoria",
    "tienda": "Maxi Palí",
    "nombre": "Zanahoria Suelta kilo - 4 Unidades Aproximadamente",
-   "precio": 520,
+   "precio": 852,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/zanahoria-kg-a-unidades-por-kg-aproximadamente-5/p"
   },
@@ -1181,7 +1165,7 @@
    "producto": "lechuga",
    "tienda": "Maxi Palí",
    "nombre": "Lechuga Americana Cosecha - 1 Unidad",
-   "precio": 240,
+   "precio": 220,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/lechuga-americana-cosecha-1-unidad-2/p"
   },
@@ -1189,7 +1173,7 @@
    "producto": "papaya",
    "tienda": "Maxi Palí",
    "nombre": "Papaya Hortifruti - 1 ud",
-   "precio": 990,
+   "precio": 850,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/papaya-kg-a-unidad-por-kg-aproximadamente/p"
   },
@@ -1205,7 +1189,7 @@
    "producto": "repollo",
    "tienda": "Maxi Palí",
    "nombre": "Repollo Blanco Precio indicado por Kilo - 1 a 2 unidades por kg Aproximadamente",
-   "precio": 740,
+   "precio": 710,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/repollo-blanco-kilo-4/p"
   },
@@ -1213,7 +1197,7 @@
    "producto": "pepino",
    "tienda": "Maxi Palí",
    "nombre": "Pepino Kilo -4 A 5 Unidades Aproximadamente",
-   "precio": 340,
+   "precio": 380,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/pepino-kg-a-unidades-por-kg-aproximadamente-4/p"
   },
@@ -1224,6 +1208,14 @@
    "precio": 170,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/culantro-en-rollo-unidad-2/p"
+  },
+  {
+   "producto": "ajo",
+   "tienda": "Maxi Palí",
+   "nombre": "Ajos Hortifruti Pelados y empacados - 100 g",
+   "precio": 390,
+   "tamano": 0.1,
+   "url": "https://www.maxipali.co.cr/ajos-pelados-100gr/p"
   },
   {
    "producto": "yuca",
@@ -1237,7 +1229,7 @@
    "producto": "chayote",
    "tienda": "Maxi Palí",
    "nombre": "Chayote Cocoro Tierno Empacado - 500 g",
-   "precio": 520,
+   "precio": 760,
    "tamano": 0.5,
    "url": "https://www.maxipali.co.cr/chayote-cocoro-tierno-empacado-500-g-1-0-8-2-6-0-1-4-3-3/p"
   },
@@ -1253,7 +1245,7 @@
    "producto": "pechuga de pollo",
    "tienda": "Maxi Palí",
    "nombre": "Pechuga de Pollo Entera Don Cristobal, Precio indicado por Kilo",
-   "precio": 2140,
+   "precio": 2210,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/pechuga-entera-pollo-kg/p"
   },
@@ -1269,7 +1261,7 @@
    "producto": "carne molida",
    "tienda": "Maxi Palí",
    "nombre": "Carne Molida De Cerdo Don Cristobal, Precio indicado por Kilo",
-   "precio": 4570,
+   "precio": 2990,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/molida-cerdo-hacienda-1kg-2-2/p"
   },
@@ -1284,10 +1276,10 @@
   {
    "producto": "costilla de res",
    "tienda": "Maxi Palí",
-   "nombre": "Costilla de res Marketside - 680 g",
-   "precio": 3900,
+   "nombre": "Costilla de res Don Cristóbal - Precio indicado por kilo",
+   "precio": 3100,
    "tamano": 1,
-   "url": "https://www.maxipali.co.cr/costilla-de-res-680g-8056-6-3/p"
+   "url": "https://www.maxipali.co.cr/costilla-res-hacienda-1kg-2/p"
   },
   {
    "producto": "chorizo",
@@ -1357,7 +1349,7 @@
    "producto": "queso fresco",
    "tienda": "Maxi Palí",
    "nombre": "Queso Dos Pinos Zarcero fresco - 500 g",
-   "precio": 2400,
+   "precio": 2250,
    "tamano": 0.5,
    "url": "https://www.maxipali.co.cr/queso-dos-pinos-zarcero-fresco-500-g-3/p"
   },
@@ -1365,17 +1357,17 @@
    "producto": "mantequilla",
    "tienda": "Maxi Palí",
    "nombre": "Mantequilla Dos Pinos Light Untable - 210 g",
-   "precio": 1730,
+   "precio": 1690,
    "tamano": 0.21,
    "url": "https://www.maxipali.co.cr/mantequilla-dos-pinos-light-0-grasa-210-g/p"
   },
   {
    "producto": "huevos",
    "tienda": "Maxi Palí",
-   "nombre": "Huevo Gallina Precio Indicado Por Kilo Don Cristobal Marrón en Bolsa",
+   "nombre": "Huevo Gallina Marketside Marrón Cartón de 15 Uds - Precio Indicado Por Kilo",
    "precio": 1350,
    "tamano": 1,
-   "url": "https://www.maxipali.co.cr/huevo-gallina-grande-don-cristobal-reempaque-bolsa-2-2/p"
+   "url": "https://www.maxipali.co.cr/huevo-gallina-marca-don-cristobal-marron-15-unidades-kilo/p"
   },
   {
    "producto": "leche condensada",
@@ -1404,10 +1396,10 @@
   {
    "producto": "tortillas de maíz",
    "tienda": "Maxi Palí",
-   "nombre": "Tortillas de maíz Bimbo Sanissimo ligeríssimas - 267 g",
-   "precio": 500,
-   "tamano": 0.267,
-   "url": "https://www.maxipali.co.cr/tortilla-de-maiz-ligerissima-267-gr-7/p"
+   "nombre": "Tortillas Erica de maíz gruesitas 20 uds - 570 g",
+   "precio": 1180,
+   "tamano": 0.57,
+   "url": "https://www.maxipali.co.cr/tortillas-erica-de-maiz-gruesitas-20-uds-570-g/p"
   },
   {
    "producto": "pan dulce",
@@ -1420,10 +1412,10 @@
   {
    "producto": "arroz",
    "tienda": "Maxi Palí",
-   "nombre": "Arroz Tío Pelón 91% grano entero - 1,8 kg",
-   "precio": 700,
-   "tamano": 1.8,
-   "url": "https://www.maxipali.co.cr/arroz-tio-pelon-91-grano-entero-1-8-kg-3/p"
+   "nombre": "Arroz Sabemas Semi Entero 80% Grano Entero - 5000 g",
+   "precio": 2240,
+   "tamano": 5,
+   "url": "https://www.maxipali.co.cr/arroz-sabemas-semi-entero-80-grano-entero-5000-g/p"
   },
   {
    "producto": "frijoles negros",
@@ -1437,7 +1429,7 @@
    "producto": "lentejas",
    "tienda": "Maxi Palí",
    "nombre": "Lentejas Indiana empacadas - 400 g",
-   "precio": 477,
+   "precio": 620,
    "tamano": 0.4,
    "url": "https://www.maxipali.co.cr/lentejas-indiana-400g-5847-6-6/p"
   },
@@ -1501,17 +1493,17 @@
    "producto": "azúcar",
    "tienda": "Maxi Palí",
    "nombre": "Azúcar Blanca Suli - 2 kg",
-   "precio": 1400,
+   "precio": 1390,
    "tamano": 2,
    "url": "https://www.maxipali.co.cr/azucar-blanca-suli-2kg-4/p"
   },
   {
    "producto": "atún en lata",
    "tienda": "Maxi Palí",
-   "nombre": "Atún Desmenuzado Suli En Aceite - 140 g",
-   "precio": 390,
+   "nombre": "Atún Pacífico Azul trocitos en aceite de soya - 140 g",
+   "precio": 710,
    "tamano": 1,
-   "url": "https://www.maxipali.co.cr/atun-desmenuzado-suli-en-aceite-140-g-1/p"
+   "url": "https://www.maxipali.co.cr/atun-pacifico-azul-trocitos-aceite-140gr/p"
   },
   {
    "producto": "sal",
@@ -1540,10 +1532,10 @@
   {
    "producto": "vinagre",
    "tienda": "Maxi Palí",
-   "nombre": "Vinagre Suli Claro - 3700 ml",
-   "precio": 1280,
-   "tamano": 3.7,
-   "url": "https://www.maxipali.co.cr/suli-vinagre-claro-3700-ml-1708-6-2/p"
+   "nombre": "Vinagre Columbia - 3650ml",
+   "precio": 3600,
+   "tamano": 3.65,
+   "url": "https://www.maxipali.co.cr/vinagre-columbia-3650ml/p"
   },
   {
    "producto": "galletas María",
@@ -1580,18 +1572,18 @@
   {
    "producto": "achiote",
    "tienda": "Maxi Palí",
-   "nombre": "Achiote Los Patitos en taza - 210 g",
-   "precio": 1170,
-   "tamano": 0.21,
-   "url": "https://www.maxipali.co.cr/achiote-los-patitos-taza-210gr-4/p"
+   "nombre": "Achiote Achiotin en pasta - 215 g",
+   "precio": 810,
+   "tamano": 0.215,
+   "url": "https://www.maxipali.co.cr/achiote-achiotico-pasta-215gr/p"
   },
   {
    "producto": "salsa inglesa",
    "tienda": "Maxi Palí",
-   "nombre": "Salsa Inglesa Suli - 1900 ml",
-   "precio": 2900,
-   "tamano": 1.9,
-   "url": "https://www.maxipali.co.cr/salsa-inglesa-suli-1900ml-4-2/p"
+   "nombre": "Salsa Condimentada Suli Tipo Inglesa - 710 ml",
+   "precio": 1120,
+   "tamano": 0.71,
+   "url": "https://www.maxipali.co.cr/salsa-condimentada-suli-tipo-inglesa-710-ml-4/p"
   },
   {
    "producto": "gelatina",
@@ -1604,10 +1596,10 @@
   {
    "producto": "cereal",
    "tienda": "Maxi Palí",
-   "nombre": "Cereal Jacks Churros Crunch 275 g",
-   "precio": 500,
-   "tamano": 0.275,
-   "url": "https://www.maxipali.co.cr/cereal-jacks-churros-crunch-275-g-1978-6-7/p"
+   "nombre": "Cereal Suli Arroz Chocolate - 500 g",
+   "precio": 1000,
+   "tamano": 0.5,
+   "url": "https://www.maxipali.co.cr/cereal-suli-arroz-chocolate-500gr-4/p"
   },
   {
    "producto": "mermelada",
@@ -1620,10 +1612,10 @@
   {
    "producto": "manteca",
    "tienda": "Maxi Palí",
-   "nombre": "Manteca Clover - 1000 g",
-   "precio": 1170,
+   "nombre": "Manteca Suli vegetal - 1000 g",
+   "precio": 1000,
    "tamano": 1,
-   "url": "https://www.maxipali.co.cr/manteca-clover-1000g-7977-6-5/p"
+   "url": "https://www.maxipali.co.cr/suli-manteca-vegetal-1000g-316-6-5/p"
   },
   {
    "producto": "tapa de dulce",
@@ -1664,14 +1656,6 @@
    "precio": 180,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/bebida-zuko-durazno-13gr-6/p"
-  },
-  {
-   "producto": "jabón líquido de trastes",
-   "tienda": "Maxi Palí",
-   "nombre": "Jabón Líquido para Trastes Salvo Limón Remueve Grasa - 215 ml",
-   "precio": 480,
-   "tamano": 0.215,
-   "url": "https://www.maxipali.co.cr/lavaplatos-salvo-liquido-limon-215ml/p"
   },
   {
    "producto": "cloro",
