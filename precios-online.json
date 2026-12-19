@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "precios": [
   {
    "producto": "tomate",
@@ -140,10 +140,10 @@
   {
    "producto": "chorizo",
    "tienda": "Walmart",
-   "nombre": "Chorizo Criollo Don Cristobal, Precio indicado por Kilo",
-   "precio": 3520,
+   "nombre": "Chorizo De Pollo Parrillero Don Cristobal, Precio indicado por Kilo",
+   "precio": 3050,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/chorizo-don-cristo-criollo-kg-2/p"
+   "url": "https://www.walmart.co.cr/chorizo-suave-pollo-parrillero-kg-2/p"
   },
   {
    "producto": "jamón",
@@ -168,14 +168,6 @@
    "precio": 695,
    "tamano": 0.227,
    "url": "https://www.walmart.co.cr/mortadela-delicia-bologna-227-g-4/p"
-  },
-  {
-   "producto": "salchichas",
-   "tienda": "Walmart",
-   "nombre": "Salchicha De Pollo Don Cristobal - 500G",
-   "precio": 1580,
-   "tamano": 0.5,
-   "url": "https://www.walmart.co.cr/salchicha-pollo-don-cristobal-500g-4/p"
   },
   {
    "producto": "leche",
@@ -228,10 +220,10 @@
   {
    "producto": "leche condensada",
    "tienda": "Walmart",
-   "nombre": "Leche Condensada La Lechera Semi descremada - 395 g",
-   "precio": 1090,
+   "nombre": "Leche condensada La Lechera Textura Ligera - 397 g",
+   "precio": 940,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/leche-condensad-la-lechera-semides-395gr-0/p"
+   "url": "https://www.walmart.co.cr/leche-condensada-la-lechera-ligera-397gr-6/p"
   },
   {
    "producto": "leche evaporada",
@@ -330,6 +322,14 @@
    "url": "https://www.walmart.co.cr/arroz-integral-indiana-99-grano-entero-1000-g/p"
   },
   {
+   "producto": "salsa Lizano",
+   "tienda": "Walmart",
+   "nombre": "Salsa Criolla Lizano Suave Botella - 625 ml",
+   "precio": 1760,
+   "tamano": 0.625,
+   "url": "https://www.walmart.co.cr/salsa-criolla-lizano-suave-botella-625-ml-1/p"
+  },
+  {
    "producto": "aceite de cocina",
    "tienda": "Walmart",
    "nombre": "Aceite Clover origen de cocina - 1500 ml",
@@ -360,6 +360,14 @@
    "precio": 420,
    "tamano": 0.5,
    "url": "https://www.walmart.co.cr/sal-great-value-molida-500-g-3/p"
+  },
+  {
+   "producto": "harina de trigo",
+   "tienda": "Walmart",
+   "nombre": "Harina Gold Medal de trigo - 2500 g",
+   "precio": 2000,
+   "tamano": 2.5,
+   "url": "https://www.walmart.co.cr/harina-gold-medal-trigo-2500gr-4/p"
   },
   {
    "producto": "mayonesa",
@@ -876,10 +884,10 @@
   {
    "producto": "garbanzos",
    "tienda": "Masxmenos",
-   "nombre": "Garbanzos Calvo - 800 g",
-   "precio": 1430,
+   "nombre": "Garbanzos Toños enlatados - 800 g",
+   "precio": 1320,
    "tamano": 0.8,
-   "url": "https://www.masxmenos.cr/garbanzos-calvo-800gr-8/p"
+   "url": "https://www.masxmenos.cr/garbanzos-tonos-800gr/p"
   },
   {
    "producto": "arroz integral",
@@ -1124,16 +1132,16 @@
   {
    "producto": "shampoo",
    "tienda": "Masxmenos",
-   "nombre": "Shampoo Savilé multivitaminas - 510 ml",
-   "precio": 2910,
-   "tamano": 0.51,
-   "url": "https://www.masxmenos.cr/shampoo-savile-multivitaminas-510ml/p"
+   "nombre": "Shampoo Windshield Wau Manzna 2En1 550Ml",
+   "precio": 1900,
+   "tamano": 0.55,
+   "url": "https://www.masxmenos.cr/shampoo-windshield-wau-manzna-2en1-550ml-2/p"
   },
   {
    "producto": "tomate",
    "tienda": "Maxi Palí",
    "nombre": "Tomate  Kg - 5 A 8 Unidades Por Kg. Aproximadamente",
-   "precio": 1172,
+   "precio": 1392,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/tomate-kg-a-unidades-por-kg-aproximadamente/p"
   },
@@ -1149,7 +1157,7 @@
    "producto": "papa",
    "tienda": "Maxi Palí",
    "nombre": "Papa Blanca Nacional Kilo - 4 Unidades Por Kilo Aproximadamente",
-   "precio": 730,
+   "precio": 820,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/papa-blanca-nacional-kilo-cr-17mar25/p"
   },
@@ -1157,7 +1165,7 @@
    "producto": "zanahoria",
    "tienda": "Maxi Palí",
    "nombre": "Zanahoria Suelta kilo - 4 Unidades Aproximadamente",
-   "precio": 852,
+   "precio": 880,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/zanahoria-kg-a-unidades-por-kg-aproximadamente-5/p"
   },
@@ -1476,10 +1484,10 @@
   {
    "producto": "salsa Lizano",
    "tienda": "Maxi Palí",
-   "nombre": "Salsa Criolla Lizano Suave Botella - 625 ml",
-   "precio": 1750,
-   "tamano": 0.625,
-   "url": "https://www.maxipali.co.cr/salsa-criolla-lizano-suave-botella-625-ml-1/p"
+   "nombre": "Salsa Lizano criolla - 700 ml",
+   "precio": 2400,
+   "tamano": 0.7,
+   "url": "https://www.maxipali.co.cr/salsa-lizano-criolla-botella-700ml-4/p"
   },
   {
    "producto": "aceite de cocina",
@@ -1500,34 +1508,34 @@
   {
    "producto": "atún en lata",
    "tienda": "Maxi Palí",
-   "nombre": "Atún Pacífico Azul trocitos en aceite de soya - 140 g",
-   "precio": 710,
+   "nombre": "Atún Suli trocitos en aceite - 140 g",
+   "precio": 490,
    "tamano": 1,
-   "url": "https://www.maxipali.co.cr/atun-pacifico-azul-trocitos-aceite-140gr/p"
+   "url": "https://www.maxipali.co.cr/atun-suli-trocitos-en-aceite-140-g-7/p"
   },
   {
    "producto": "sal",
    "tienda": "Maxi Palí",
-   "nombre": "Sal Molida Suli Bolsa - 500 g",
-   "precio": 200,
+   "nombre": "Sal Great Value Molida - 500 g",
+   "precio": 400,
    "tamano": 0.5,
-   "url": "https://www.maxipali.co.cr/sal-molida-suli-bolsa-500-g-2/p"
+   "url": "https://www.maxipali.co.cr/sal-great-value-molida-500-g-3/p"
   },
   {
    "producto": "harina de trigo",
    "tienda": "Maxi Palí",
-   "nombre": "Harina Sabemas de trigo - 2500 g",
-   "precio": 1890,
-   "tamano": 2.5,
-   "url": "https://www.maxipali.co.cr/harina-sabemas-trigo-2500gr-4/p"
+   "nombre": "Harina Los Productos De Mama trigo enriquecida - 1800 g",
+   "precio": 1400,
+   "tamano": 1.8,
+   "url": "https://www.maxipali.co.cr/harina-productos-mama-trigo-1800gr/p"
   },
   {
    "producto": "mayonesa",
    "tienda": "Maxi Palí",
-   "nombre": "Mayonesa Kraft Real Mayo Tarro PET - 887 ml",
-   "precio": 2620,
-   "tamano": 0.887,
-   "url": "https://www.maxipali.co.cr/kraft-mayonnaise-12-850-g-6/p"
+   "nombre": "Mayonesa Great Value - 443 ml",
+   "precio": 1340,
+   "tamano": 0.443,
+   "url": "https://www.maxipali.co.cr/mayonesa-great-value-443-ml-4/p"
   },
   {
    "producto": "vinagre",
@@ -1540,10 +1548,10 @@
   {
    "producto": "galletas María",
    "tienda": "Maxi Palí",
-   "nombre": "Galleta Sabemas maría - 168 g",
-   "precio": 720,
+   "nombre": "Galleta Pozuelo maria leche - 170.4 g",
+   "precio": 1090,
    "tamano": 1,
-   "url": "https://www.maxipali.co.cr/galleta-sabemas-maria-168gr/p"
+   "url": "https://www.maxipali.co.cr/galleta-pozuelo-maria-leche-170-4gr-4/p"
   },
   {
    "producto": "galletas soda",
@@ -1586,14 +1594,6 @@
    "url": "https://www.maxipali.co.cr/salsa-condimentada-suli-tipo-inglesa-710-ml-4/p"
   },
   {
-   "producto": "gelatina",
-   "tienda": "Maxi Palí",
-   "nombre": "Gelatina Diet X aloe vera - 11 g",
-   "precio": 220,
-   "tamano": 1,
-   "url": "https://www.maxipali.co.cr/gelatina-diet-x-aloe-vera-11gr/p"
-  },
-  {
    "producto": "cereal",
    "tienda": "Maxi Palí",
    "nombre": "Cereal Suli Arroz Chocolate - 500 g",
@@ -1612,10 +1612,10 @@
   {
    "producto": "manteca",
    "tienda": "Maxi Palí",
-   "nombre": "Manteca Suli vegetal - 1000 g",
-   "precio": 1000,
+   "nombre": "Manteca Clover - 1000 g",
+   "precio": 1170,
    "tamano": 1,
-   "url": "https://www.maxipali.co.cr/suli-manteca-vegetal-1000g-316-6-5/p"
+   "url": "https://www.maxipali.co.cr/manteca-clover-1000g-7977-6-5/p"
   },
   {
    "producto": "tapa de dulce",
@@ -1692,10 +1692,10 @@
   {
    "producto": "shampoo",
    "tienda": "Maxi Palí",
-   "nombre": "Shampoo Suli Romero -1050 ml",
-   "precio": 1370,
-   "tamano": 1.05,
-   "url": "https://www.maxipali.co.cr/shampoo-suli-romero-1050ml/p"
+   "nombre": "Shampoo Botanic Romero -1000ml",
+   "precio": 1650,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/shampoo-botanic-romero-1000ml/p"
   }
  ]
 }
