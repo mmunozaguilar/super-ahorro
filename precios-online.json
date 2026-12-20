@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "precios": [
   {
    "producto": "tomate",
@@ -168,6 +168,14 @@
    "precio": 695,
    "tamano": 0.227,
    "url": "https://www.walmart.co.cr/mortadela-delicia-bologna-227-g-4/p"
+  },
+  {
+   "producto": "salchichas",
+   "tienda": "Walmart",
+   "nombre": "Salchicha De Pollo Don Cristobal - 500G",
+   "precio": 1580,
+   "tamano": 0.5,
+   "url": "https://www.walmart.co.cr/salchicha-pollo-don-cristobal-500g-4/p"
   },
   {
    "producto": "leche",
@@ -348,10 +356,10 @@
   {
    "producto": "atún en lata",
    "tienda": "Walmart",
-   "nombre": "Atún Costa Azul en Trocitos en Aceite - 140 g",
-   "precio": 960,
+   "nombre": "Atún Sardimar trozos maíz dulce Kids - 105 g",
+   "precio": 860,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/atun-costazul-trocitos-aceite-140g-4169-6-6/p"
+   "url": "https://www.walmart.co.cr/atun-sardimar-trozos-sardikids-maiz-dul-lite-105gr/p"
   },
   {
    "producto": "sal",
@@ -748,10 +756,10 @@
   {
    "producto": "leche",
    "tienda": "Masxmenos",
-   "nombre": "Leche Semidescremada Fresca Coronado 2% Grasa - 946ml",
-   "precio": 690,
-   "tamano": 0.946,
-   "url": "https://www.masxmenos.cr/leche-coronado-homogenea-semidescremada-2-grasa-946ml-2/p"
+   "nombre": "Leche Semidescremada Suli 1.5% Grasa - 1 L",
+   "precio": 800,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/leche-suli-semidescremada-1-5-grasa-1-l/p"
   },
   {
    "producto": "leche en polvo",
@@ -924,10 +932,10 @@
   {
    "producto": "atún en lata",
    "tienda": "Masxmenos",
-   "nombre": "Atún Costa Azul en Trocitos en Aceite - 140 g",
-   "precio": 980,
+   "nombre": "Atún Sardimar trozos maíz dulce Kids - 105 g",
+   "precio": 860,
    "tamano": 1,
-   "url": "https://www.masxmenos.cr/atun-costazul-trocitos-aceite-140g-4169-6-6/p"
+   "url": "https://www.masxmenos.cr/atun-sardimar-trozos-sardikids-maiz-dul-lite-105gr/p"
   },
   {
    "producto": "sal",
@@ -1484,10 +1492,10 @@
   {
    "producto": "salsa Lizano",
    "tienda": "Maxi Palí",
-   "nombre": "Salsa Lizano criolla - 700 ml",
-   "precio": 2400,
-   "tamano": 0.7,
-   "url": "https://www.maxipali.co.cr/salsa-lizano-criolla-botella-700ml-4/p"
+   "nombre": "Salsa Criolla Lizano Suave Botella - 625 ml",
+   "precio": 1750,
+   "tamano": 0.625,
+   "url": "https://www.maxipali.co.cr/salsa-criolla-lizano-suave-botella-625-ml-1/p"
   },
   {
    "producto": "aceite de cocina",
@@ -1498,28 +1506,20 @@
    "url": "https://www.maxipali.co.cr/aceite-clover-origen-1500ml-3/p"
   },
   {
-   "producto": "azúcar",
-   "tienda": "Maxi Palí",
-   "nombre": "Azúcar Blanca Suli - 2 kg",
-   "precio": 1390,
-   "tamano": 2,
-   "url": "https://www.maxipali.co.cr/azucar-blanca-suli-2kg-4/p"
-  },
-  {
    "producto": "atún en lata",
    "tienda": "Maxi Palí",
-   "nombre": "Atún Suli trocitos en aceite - 140 g",
-   "precio": 490,
+   "nombre": "Atún Pacífico Azul trocitos en aceite de soya - 140 g",
+   "precio": 710,
    "tamano": 1,
-   "url": "https://www.maxipali.co.cr/atun-suli-trocitos-en-aceite-140-g-7/p"
+   "url": "https://www.maxipali.co.cr/atun-pacifico-azul-trocitos-aceite-140gr/p"
   },
   {
    "producto": "sal",
    "tienda": "Maxi Palí",
-   "nombre": "Sal Great Value Molida - 500 g",
-   "precio": 400,
+   "nombre": "Sal Molida Suli Bolsa - 500 g",
+   "precio": 200,
    "tamano": 0.5,
-   "url": "https://www.maxipali.co.cr/sal-great-value-molida-500-g-3/p"
+   "url": "https://www.maxipali.co.cr/sal-molida-suli-bolsa-500-g-2/p"
   },
   {
    "producto": "harina de trigo",
@@ -1540,18 +1540,18 @@
   {
    "producto": "vinagre",
    "tienda": "Maxi Palí",
-   "nombre": "Vinagre Columbia - 3650ml",
-   "precio": 3600,
-   "tamano": 3.65,
-   "url": "https://www.maxipali.co.cr/vinagre-columbia-3650ml/p"
+   "nombre": "Vinagre Suli Claro - 3700 ml",
+   "precio": 1410,
+   "tamano": 3.7,
+   "url": "https://www.maxipali.co.cr/suli-vinagre-claro-3700-ml-1708-6-2/p"
   },
   {
    "producto": "galletas María",
    "tienda": "Maxi Palí",
-   "nombre": "Galleta Pozuelo maria leche - 170.4 g",
-   "precio": 1090,
+   "nombre": "Galleta Sabemas maría - 168 g",
+   "precio": 720,
    "tamano": 1,
-   "url": "https://www.maxipali.co.cr/galleta-pozuelo-maria-leche-170-4gr-4/p"
+   "url": "https://www.maxipali.co.cr/galleta-sabemas-maria-168gr/p"
   },
   {
    "producto": "galletas soda",
@@ -1580,10 +1580,10 @@
   {
    "producto": "achiote",
    "tienda": "Maxi Palí",
-   "nombre": "Achiote Achiotin en pasta - 215 g",
-   "precio": 810,
+   "nombre": "Achiote Sabemas En Pasta - 215 g",
+   "precio": 760,
    "tamano": 0.215,
-   "url": "https://www.maxipali.co.cr/achiote-achiotico-pasta-215gr/p"
+   "url": "https://www.maxipali.co.cr/achiote-sabemas-en-pasta-215-g-0/p"
   },
   {
    "producto": "salsa inglesa",
@@ -1592,6 +1592,14 @@
    "precio": 1120,
    "tamano": 0.71,
    "url": "https://www.maxipali.co.cr/salsa-condimentada-suli-tipo-inglesa-710-ml-4/p"
+  },
+  {
+   "producto": "gelatina",
+   "tienda": "Maxi Palí",
+   "nombre": "Gelatina Diet X aloe vera - 11 g",
+   "precio": 220,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/gelatina-diet-x-aloe-vera-11gr/p"
   },
   {
    "producto": "cereal",
@@ -1612,10 +1620,10 @@
   {
    "producto": "manteca",
    "tienda": "Maxi Palí",
-   "nombre": "Manteca Clover - 1000 g",
-   "precio": 1170,
+   "nombre": "Manteca Suli vegetal - 1000 g",
+   "precio": 1000,
    "tamano": 1,
-   "url": "https://www.maxipali.co.cr/manteca-clover-1000g-7977-6-5/p"
+   "url": "https://www.maxipali.co.cr/suli-manteca-vegetal-1000g-316-6-5/p"
   },
   {
    "producto": "tapa de dulce",
@@ -1658,6 +1666,14 @@
    "url": "https://www.maxipali.co.cr/bebida-zuko-durazno-13gr-6/p"
   },
   {
+   "producto": "jabón líquido de trastes",
+   "tienda": "Maxi Palí",
+   "nombre": "Jabón Líquido para Trastes Salvo Limón Remueve Grasa - 215 ml",
+   "precio": 480,
+   "tamano": 0.215,
+   "url": "https://www.maxipali.co.cr/lavaplatos-salvo-liquido-limon-215ml/p"
+  },
+  {
    "producto": "cloro",
    "tienda": "Maxi Palí",
    "nombre": "Cloro Suli Galón - 3785 ml",
@@ -1692,10 +1708,10 @@
   {
    "producto": "shampoo",
    "tienda": "Maxi Palí",
-   "nombre": "Shampoo Botanic Romero -1000ml",
-   "precio": 1650,
-   "tamano": 1,
-   "url": "https://www.maxipali.co.cr/shampoo-botanic-romero-1000ml/p"
+   "nombre": "Shampoo Suli Romero -1050 ml",
+   "precio": 1370,
+   "tamano": 1.05,
+   "url": "https://www.maxipali.co.cr/shampoo-suli-romero-1050ml/p"
   }
  ]
 }
