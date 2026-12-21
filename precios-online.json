@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "precios": [
   {
    "producto": "tomate",
@@ -77,7 +77,7 @@
    "producto": "yuca",
    "tienda": "Walmart",
    "nombre": "Yuca Selección Especial kg - 1 a 2 Unidades por Kilo",
-   "precio": 1390,
+   "precio": 1340,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/yuca-seleccion-especial-kg-5497-6-8/p"
   },
@@ -109,7 +109,7 @@
    "producto": "muslo de pollo",
    "tienda": "Walmart",
    "nombre": "Muslo entero de pollo a granel Pipasa",
-   "precio": 1620,
+   "precio": 1510,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/muslo-entero-granel-pipasa-kg-2420-6-4/p"
   },
@@ -136,6 +136,14 @@
    "precio": 3100,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/costilla-res-hacienda-1kg-2/p"
+  },
+  {
+   "producto": "pierna de cerdo",
+   "tienda": "Walmart",
+   "nombre": "Pierna de cerdo deshuesada - 1 kg",
+   "precio": 2700,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/pierna-de-cerdo-deshuesada-emp-kg/p"
   },
   {
    "producto": "chorizo",
@@ -180,10 +188,10 @@
   {
    "producto": "leche",
    "tienda": "Walmart",
-   "nombre": "Leche Semidescremada Suli 1.5% Grasa - 1 L",
-   "precio": 780,
-   "tamano": 1,
-   "url": "https://www.walmart.co.cr/leche-suli-semidescremada-1-5-grasa-1-l/p"
+   "nombre": "Leche Semidescremada Dos Pinos Liquido - 1800 ml",
+   "precio": 1380,
+   "tamano": 1.8,
+   "url": "https://www.walmart.co.cr/leche-liquida-dos-pinos-caja/p"
   },
   {
    "producto": "leche en polvo",
@@ -229,7 +237,7 @@
    "producto": "leche condensada",
    "tienda": "Walmart",
    "nombre": "Leche condensada La Lechera Textura Ligera - 397 g",
-   "precio": 940,
+   "precio": 930,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/leche-condensada-la-lechera-ligera-397gr-6/p"
   },
@@ -268,10 +276,10 @@
   {
    "producto": "arroz",
    "tienda": "Walmart",
-   "nombre": "Arroz Sabemas 95% grano entero - 1800 g",
-   "precio": 750,
+   "nombre": "Arroz Tío Pelón 91% grano entero - 1,8 kg",
+   "precio": 1000,
    "tamano": 1.8,
-   "url": "https://www.walmart.co.cr/arroz-sabemas-95-grano-entero-1800-g/p"
+   "url": "https://www.walmart.co.cr/arroz-tio-pelon-91-grano-entero-1-8-kg-3/p"
   },
   {
    "producto": "frijoles negros",
@@ -292,10 +300,10 @@
   {
    "producto": "avena en hojuelas",
    "tienda": "Walmart",
-   "nombre": "Avena Great Value En Hojuelas - 1.2 kg",
-   "precio": 1800,
-   "tamano": 1.2,
-   "url": "https://www.walmart.co.cr/avena-great-value-en-hojuelas-1-2-kg-7/p"
+   "nombre": "Avena Great Value En Hojuelas - 900 g",
+   "precio": 1200,
+   "tamano": 0.9,
+   "url": "https://www.walmart.co.cr/avena-great-value-en-hojuelas-900-g-6/p"
   },
   {
    "producto": "frijoles rojos",
@@ -356,10 +364,10 @@
   {
    "producto": "atún en lata",
    "tienda": "Walmart",
-   "nombre": "Atún Sardimar trozos maíz dulce Kids - 105 g",
-   "precio": 860,
+   "nombre": "Atún Costa Azul en Trocitos en Aceite - 140 g",
+   "precio": 960,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/atun-sardimar-trozos-sardikids-maiz-dul-lite-105gr/p"
+   "url": "https://www.walmart.co.cr/atun-costazul-trocitos-aceite-140g-4169-6-6/p"
   },
   {
    "producto": "sal",
@@ -612,10 +620,10 @@
   {
    "producto": "lechuga",
    "tienda": "Masxmenos",
-   "nombre": "Lechuga Americana unidad",
-   "precio": 190,
-   "tamano": 1,
-   "url": "https://www.masxmenos.cr/lechuga-americana-unidad-2/p"
+   "nombre": "Lechuga Cabeza 8 Unidad",
+   "precio": 770,
+   "tamano": 8,
+   "url": "https://www.masxmenos.cr/lechuga-cabeza-8-unidad-5852-6-4/p"
   },
   {
    "producto": "naranja",
@@ -685,7 +693,7 @@
    "producto": "muslo de pollo",
    "tienda": "Masxmenos",
    "nombre": "Muslo entero de pollo a granel Pipasa",
-   "precio": 1620,
+   "precio": 1510,
    "tamano": 1,
    "url": "https://www.masxmenos.cr/muslo-entero-granel-pipasa-kg-2420-6-4/p"
   },
@@ -712,6 +720,14 @@
    "precio": 3100,
    "tamano": 1,
    "url": "https://www.masxmenos.cr/costilla-res-hacienda-1kg-2/p"
+  },
+  {
+   "producto": "pierna de cerdo",
+   "tienda": "Masxmenos",
+   "nombre": "Pierna De Cerdo Pernil Kilo",
+   "precio": 2700,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/pierna-de-cerdo-pernil-kg/p"
   },
   {
    "producto": "chorizo",
@@ -756,10 +772,10 @@
   {
    "producto": "leche",
    "tienda": "Masxmenos",
-   "nombre": "Leche Semidescremada Suli 1.5% Grasa - 1 L",
-   "precio": 800,
-   "tamano": 1,
-   "url": "https://www.masxmenos.cr/leche-suli-semidescremada-1-5-grasa-1-l/p"
+   "nombre": "Leche Semidescremada Dos Pinos Liquido - 1800 ml",
+   "precio": 1380,
+   "tamano": 1.8,
+   "url": "https://www.masxmenos.cr/leche-liquida-dos-pinos-caja/p"
   },
   {
    "producto": "leche en polvo",
@@ -804,10 +820,10 @@
   {
    "producto": "leche condensada",
    "tienda": "Masxmenos",
-   "nombre": "Leche condensada Great Value - 397 g",
-   "precio": 960,
+   "nombre": "Leche Condensada La Lechera Semi descremada - 395 g",
+   "precio": 1100,
    "tamano": 1,
-   "url": "https://www.masxmenos.cr/leche-condensada-great-value-397-g-3/p"
+   "url": "https://www.masxmenos.cr/leche-condensad-la-lechera-semides-395gr-0/p"
   },
   {
    "producto": "leche evaporada",
@@ -1298,6 +1314,14 @@
    "url": "https://www.maxipali.co.cr/costilla-res-hacienda-1kg-2/p"
   },
   {
+   "producto": "pierna de cerdo",
+   "tienda": "Maxi Palí",
+   "nombre": "Pierna de cerdo deshuesada - 1 kg",
+   "precio": 2700,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/pierna-de-cerdo-deshuesada-emp-kg/p"
+  },
+  {
    "producto": "chorizo",
    "tienda": "Maxi Palí",
    "nombre": "Chorizo De Pollo Parrillero Don Cristobal, Precio indicado por Kilo",
@@ -1336,14 +1360,6 @@
    "precio": 970,
    "tamano": 0.5,
    "url": "https://www.maxipali.co.cr/salchicha-suli-de-pollo-500-g-3/p"
-  },
-  {
-   "producto": "leche",
-   "tienda": "Maxi Palí",
-   "nombre": "Leche Semidescremada Dos Pinos Pasteurizada Y Homogenizada - 670ml",
-   "precio": 470,
-   "tamano": 0.67,
-   "url": "https://www.maxipali.co.cr/leche-dos-pinos-homogeniz-pre-pack-670ml-2/p"
   },
   {
    "producto": "leche en polvo",
@@ -1506,6 +1522,14 @@
    "url": "https://www.maxipali.co.cr/aceite-clover-origen-1500ml-3/p"
   },
   {
+   "producto": "azúcar",
+   "tienda": "Maxi Palí",
+   "nombre": "Azúcar Blanca Suli - 2 kg",
+   "precio": 1390,
+   "tamano": 2,
+   "url": "https://www.maxipali.co.cr/azucar-blanca-suli-2kg-4/p"
+  },
+  {
    "producto": "atún en lata",
    "tienda": "Maxi Palí",
    "nombre": "Atún Pacífico Azul trocitos en aceite de soya - 140 g",
@@ -1524,18 +1548,18 @@
   {
    "producto": "harina de trigo",
    "tienda": "Maxi Palí",
-   "nombre": "Harina Los Productos De Mama trigo enriquecida - 1800 g",
-   "precio": 1400,
-   "tamano": 1.8,
-   "url": "https://www.maxipali.co.cr/harina-productos-mama-trigo-1800gr/p"
+   "nombre": "Harina Sabemas de trigo - 2500 g",
+   "precio": 1890,
+   "tamano": 2.5,
+   "url": "https://www.maxipali.co.cr/harina-sabemas-trigo-2500gr-4/p"
   },
   {
    "producto": "mayonesa",
    "tienda": "Maxi Palí",
-   "nombre": "Mayonesa Great Value - 443 ml",
-   "precio": 1340,
-   "tamano": 0.443,
-   "url": "https://www.maxipali.co.cr/mayonesa-great-value-443-ml-4/p"
+   "nombre": "Mayonesa Kraft Real Mayo Tarro PET - 887 ml",
+   "precio": 2620,
+   "tamano": 0.887,
+   "url": "https://www.maxipali.co.cr/kraft-mayonnaise-12-850-g-6/p"
   },
   {
    "producto": "vinagre",
@@ -1628,10 +1652,10 @@
   {
    "producto": "tapa de dulce",
    "tienda": "Maxi Palí",
-   "nombre": "Tapa dulce Doña María molido - 900 g",
-   "precio": 1560,
+   "nombre": "Tapa de dulce granulado Dulce - T panela - 900 g",
+   "precio": 1400,
    "tamano": 0.9,
-   "url": "https://www.maxipali.co.cr/dulce-molido-dona-maria-900gr-doy-pack/p"
+   "url": "https://www.maxipali.co.cr/tapa-de-dulce-granulado-dulce-t-panela-900-g-0/p"
   },
   {
    "producto": "café molido",
