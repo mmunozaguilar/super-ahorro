@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "precios": [
   {
    "producto": "tomate",
    "tienda": "Walmart",
-   "nombre": "Tomate Pera Kilo -6 A 8 Unidades Por Kg. Aproximadamente",
-   "precio": 2113.33,
+   "nombre": "Tomate Seleccion Especial Kilo -4 A 6 Unidades Aproximadamente",
+   "precio": 1992,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/tomate-pera-kilo-a-unidades-por-kg-aproximadamente/p"
+   "url": "https://www.walmart.co.cr/tomate-seleccion-especial-kg-a-unidades-por-kg-aproximadamente/p"
   },
   {
    "producto": "cebolla",
@@ -16,14 +16,6 @@
    "precio": 892,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/cebolla-morada-kilo-a-unidades-por-kg-aproximadamente-4/p"
-  },
-  {
-   "producto": "papa",
-   "tienda": "Walmart",
-   "nombre": "Papa Blanca Nacional Kilo - 4 Unidades Por Kilo Aproximadamente",
-   "precio": 660,
-   "tamano": 1,
-   "url": "https://www.walmart.co.cr/papa-blanca-nacional-kilo-cr-17mar25/p"
   },
   {
    "producto": "zanahoria",
@@ -132,18 +124,10 @@
   {
    "producto": "costilla de res",
    "tienda": "Walmart",
-   "nombre": "Costilla de res Gold San Martín - 1 kg",
-   "precio": 4100,
+   "nombre": "Costilla de res Don Cristóbal - Precio indicado por kilo",
+   "precio": 3100,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/costilla-porcio-gold-san-martin-1-kg-2/p"
-  },
-  {
-   "producto": "pierna de cerdo",
-   "tienda": "Walmart",
-   "nombre": "Pierna De Cerdo Pernil Kilo",
-   "precio": 2700,
-   "tamano": 1,
-   "url": "https://www.walmart.co.cr/pierna-de-cerdo-pernil-kg/p"
+   "url": "https://www.walmart.co.cr/costilla-res-hacienda-1kg-2/p"
   },
   {
    "producto": "chorizo",
@@ -188,10 +172,10 @@
   {
    "producto": "leche",
    "tienda": "Walmart",
-   "nombre": "Leche Semidescremada Suli 1.5% Grasa - 1 L",
-   "precio": 780,
-   "tamano": 1,
-   "url": "https://www.walmart.co.cr/leche-suli-semidescremada-1-5-grasa-1-l/p"
+   "nombre": "Leche Semidescremada Dos Pinos Liquido - 1800 ml",
+   "precio": 1380,
+   "tamano": 1.8,
+   "url": "https://www.walmart.co.cr/leche-liquida-dos-pinos-caja/p"
   },
   {
    "producto": "leche en polvo",
@@ -404,10 +388,10 @@
   {
    "producto": "galletas María",
    "tienda": "Walmart",
-   "nombre": "Galleta Pozuelo María - 168 g",
-   "precio": 750,
+   "nombre": "Galleta Sabemas maría - 168 g",
+   "precio": 730,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/galleta-pozuelo-maria-dulce-168-gr-5/p"
+   "url": "https://www.walmart.co.cr/galleta-sabemas-maria-168gr/p"
   },
   {
    "producto": "galletas soda",
@@ -490,6 +474,14 @@
    "url": "https://www.walmart.co.cr/mermelada-tricopilia-guayaba-900gr/p"
   },
   {
+   "producto": "manteca",
+   "tienda": "Walmart",
+   "nombre": "Manteca Suli vegetal - 1000 g",
+   "precio": 1170,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/suli-manteca-vegetal-1000g-316-6-5/p"
+  },
+  {
    "producto": "tapa de dulce",
    "tienda": "Walmart",
    "nombre": "Tapa Hortifruti de Dulce - 600 g",
@@ -530,6 +522,38 @@
    "url": "https://www.walmart.co.cr/bebida-zuko-durazno-13gr-6/p"
   },
   {
+   "producto": "jabón líquido de trastes",
+   "tienda": "Walmart",
+   "nombre": "Jabón Líquido Para Trastes Salvo Limón Remueve Grasa - 1.2 L",
+   "precio": 3540,
+   "tamano": 1.2,
+   "url": "https://www.walmart.co.cr/lavaplatos-liquido-salvo-limon-1200ml-2/p"
+  },
+  {
+   "producto": "cloro",
+   "tienda": "Walmart",
+   "nombre": "Cloro Great Value original - 9.46 L",
+   "precio": 3630,
+   "tamano": 9.46,
+   "url": "https://www.walmart.co.cr/cloro-great-value-original-9460-ml-4/p"
+  },
+  {
+   "producto": "bolsas de basura",
+   "tienda": "Walmart",
+   "nombre": "Bolsa Basura Vikingo Negra 9 unidades",
+   "precio": 540,
+   "tamano": 9,
+   "url": "https://www.walmart.co.cr/bolsa-basura-vikingo-negra-caj-9-unidad/p"
+  },
+  {
+   "producto": "desinfectante de pisos",
+   "tienda": "Walmart",
+   "nombre": "Desinfectante para pisos Lysol Lavanda - 3785 ml",
+   "precio": 4280,
+   "tamano": 3.785,
+   "url": "https://www.walmart.co.cr/lysol-desinfectante-para-pisos-lavanda-3785ml/p"
+  },
+  {
    "producto": "papel higiénico",
    "tienda": "Walmart",
    "nombre": "Papel Higiénico Supermax Doble Hoja - 12 Rollos",
@@ -549,7 +573,7 @@
    "producto": "tomate",
    "tienda": "Masxmenos",
    "nombre": "Tomate Seleccion Especial Kilo -4 A 6 Unidades Aproximadamente",
-   "precio": 2900,
+   "precio": 1992,
    "tamano": 1,
    "url": "https://www.masxmenos.cr/tomate-seleccion-especial-kg-a-unidades-por-kg-aproximadamente/p"
   },
@@ -580,10 +604,10 @@
   {
    "producto": "lechuga",
    "tienda": "Masxmenos",
-   "nombre": "Lechuga Cabeza 8 Unidad",
-   "precio": 770,
-   "tamano": 8,
-   "url": "https://www.masxmenos.cr/lechuga-cabeza-8-unidad-5852-6-4/p"
+   "nombre": "Lechuga Americana unidad",
+   "precio": 190,
+   "tamano": 1,
+   "url": "https://www.masxmenos.cr/lechuga-americana-unidad-2/p"
   },
   {
    "producto": "naranja",
@@ -682,20 +706,28 @@
    "url": "https://www.masxmenos.cr/costilla-res-hacienda-1kg-2/p"
   },
   {
-   "producto": "pierna de cerdo",
-   "tienda": "Masxmenos",
-   "nombre": "Pierna De Cerdo Jimmy, Precio indicado por Kilo",
-   "precio": 2800,
-   "tamano": 1,
-   "url": "https://www.masxmenos.cr/pierna-de-cerdo-jimmy-kg/p"
-  },
-  {
    "producto": "chorizo",
    "tienda": "Masxmenos",
    "nombre": "Chorizo De Pollo Parrillero Don Cristobal, Precio indicado por Kilo",
    "precio": 3050,
    "tamano": 1,
    "url": "https://www.masxmenos.cr/chorizo-suave-pollo-parrillero-kg-2/p"
+  },
+  {
+   "producto": "jamón",
+   "tienda": "Masxmenos",
+   "nombre": "Jamón de cerdo espiral Smithfield - 4100 g",
+   "precio": 5250,
+   "tamano": 4.1,
+   "url": "https://www.masxmenos.cr/jamon-de-cerdo-smithfield-espiral-empacado-precio-indicado-por-kilo-4536-g/p"
+  },
+  {
+   "producto": "salchichón",
+   "tienda": "Masxmenos",
+   "nombre": "Salchichón Don Cristobal, Jamonado De Pollo -500g",
+   "precio": 1200,
+   "tamano": 0.5,
+   "url": "https://www.masxmenos.cr/salcho-po-jam-dc500g-4/p"
   },
   {
    "producto": "mortadela",
@@ -834,6 +866,22 @@
    "url": "https://www.masxmenos.cr/avena-great-value-en-hojuelas-1-2-kg-7/p"
   },
   {
+   "producto": "frijoles rojos",
+   "tienda": "Masxmenos",
+   "nombre": "Frijoles Ducal Rojos Enteros Sin Preservantes - 1820 g",
+   "precio": 1600,
+   "tamano": 1.82,
+   "url": "https://www.masxmenos.cr/ducal-frijol-entero-olla-rojo-1820gr-4/p"
+  },
+  {
+   "producto": "frijoles molidos",
+   "tienda": "Masxmenos",
+   "nombre": "Frijoles Ducal Negros Molidos - 794 g",
+   "precio": 1125,
+   "tamano": 0.794,
+   "url": "https://www.masxmenos.cr/frijol-ducal-negro-molido-doypack-794-g-0/p"
+  },
+  {
    "producto": "garbanzos",
    "tienda": "Masxmenos",
    "nombre": "Garbanzos Toños enlatados - 800 g",
@@ -892,7 +940,7 @@
   {
    "producto": "harina de trigo",
    "tienda": "Masxmenos",
-   "nombre": "Harina Sabemas de trigo - 2500 g",
+   "nombre": "Harina de Trigo Great Value - 2500 g",
    "precio": 1920,
    "tamano": 2.5,
    "url": "https://www.masxmenos.cr/harina-sabemas-trigo-2500gr-4/p"
@@ -916,10 +964,10 @@
   {
    "producto": "galletas María",
    "tienda": "Masxmenos",
-   "nombre": "Galleta Pozuelo María - 168 g",
-   "precio": 760,
+   "nombre": "Galleta Sabemas maría - 168 g",
+   "precio": 740,
    "tamano": 1,
-   "url": "https://www.masxmenos.cr/galleta-pozuelo-maria-dulce-168-gr-5/p"
+   "url": "https://www.masxmenos.cr/galleta-sabemas-maria-168gr/p"
   },
   {
    "producto": "galletas soda",
@@ -1042,6 +1090,14 @@
    "url": "https://www.masxmenos.cr/bebida-zuko-durazno-13gr-6/p"
   },
   {
+   "producto": "jabón líquido de trastes",
+   "tienda": "Masxmenos",
+   "nombre": "Jabón Líquido Para Trastes Salvo Limón Remueve Grasa - 1.2 L",
+   "precio": 2338,
+   "tamano": 1.2,
+   "url": "https://www.masxmenos.cr/lavaplatos-liquido-salvo-limon-1200ml-2/p"
+  },
+  {
    "producto": "cloro",
    "tienda": "Masxmenos",
    "nombre": "Cloro Great Value original - 9.46 L",
@@ -1106,6 +1162,22 @@
    "url": "https://www.maxipali.co.cr/papa-blanca-nacional-kilo-cr-17mar25/p"
   },
   {
+   "producto": "zanahoria",
+   "tienda": "Maxi Palí",
+   "nombre": "Zanahoria Suelta kilo - 4 Unidades Aproximadamente",
+   "precio": 880,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/zanahoria-kg-a-unidades-por-kg-aproximadamente-5/p"
+  },
+  {
+   "producto": "lechuga",
+   "tienda": "Maxi Palí",
+   "nombre": "Lechuga Cabeza 8 Unidad",
+   "precio": 770,
+   "tamano": 8,
+   "url": "https://www.maxipali.co.cr/lechuga-cabeza-8-unidad-5852-6-4/p"
+  },
+  {
    "producto": "papaya",
    "tienda": "Maxi Palí",
    "nombre": "Papaya Hortifruti - 1 ud",
@@ -1130,12 +1202,28 @@
    "url": "https://www.maxipali.co.cr/repollo-blanco-kilo-4/p"
   },
   {
+   "producto": "pepino",
+   "tienda": "Maxi Palí",
+   "nombre": "Pepino Kilo -4 A 5 Unidades Aproximadamente",
+   "precio": 380,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/pepino-kg-a-unidades-por-kg-aproximadamente-4/p"
+  },
+  {
    "producto": "culantro",
    "tienda": "Maxi Palí",
    "nombre": "Culantro En Rollo unidad",
    "precio": 170,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/culantro-en-rollo-unidad-2/p"
+  },
+  {
+   "producto": "ajo",
+   "tienda": "Maxi Palí",
+   "nombre": "Ajos Hortifruti Pelados y empacados - 100 g",
+   "precio": 390,
+   "tamano": 0.1,
+   "url": "https://www.maxipali.co.cr/ajos-pelados-100gr/p"
   },
   {
    "producto": "yuca",
@@ -1152,6 +1240,14 @@
    "precio": 760,
    "tamano": 0.5,
    "url": "https://www.maxipali.co.cr/chayote-cocoro-tierno-empacado-500-g-1-0-8-2-6-0-1-4-3-3/p"
+  },
+  {
+   "producto": "pollo entero",
+   "tienda": "Maxi Palí",
+   "nombre": "Pollo entero Don Cristóbal sin menudos empacado - Precio indicado por kilo",
+   "precio": 1890,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/pollo-entero-sin-menudos-empacado-kg-2/p"
   },
   {
    "producto": "pechuga de pollo",
@@ -1186,12 +1282,28 @@
    "url": "https://www.maxipali.co.cr/bistec-higado-de-res-kg-7111-6-8/p"
   },
   {
-   "producto": "pierna de cerdo",
+   "producto": "costilla de res",
    "tienda": "Maxi Palí",
-   "nombre": "Pierna de cerdo deshuesada - 1 kg",
-   "precio": 2700,
+   "nombre": "Costilla de res Don Cristóbal - Precio indicado por kilo",
+   "precio": 3100,
    "tamano": 1,
-   "url": "https://www.maxipali.co.cr/pierna-de-cerdo-deshuesada-emp-kg/p"
+   "url": "https://www.maxipali.co.cr/costilla-res-hacienda-1kg-2/p"
+  },
+  {
+   "producto": "chorizo",
+   "tienda": "Maxi Palí",
+   "nombre": "Chorizo De Pollo Parrillero Don Cristobal, Precio indicado por Kilo",
+   "precio": 3050,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/chorizo-suave-pollo-parrillero-kg-2/p"
+  },
+  {
+   "producto": "jamón",
+   "tienda": "Maxi Palí",
+   "nombre": "Jamón Fud Prensado Navideño - 900 g",
+   "precio": 2900,
+   "tamano": 0.9,
+   "url": "https://www.maxipali.co.cr/jamon-fud-prensado-navideno-900-g/p"
   },
   {
    "producto": "salchichón",
@@ -1210,12 +1322,36 @@
    "url": "https://www.maxipali.co.cr/mortadela-suli-burbuja-900-g-8/p"
   },
   {
+   "producto": "salchichas",
+   "tienda": "Maxi Palí",
+   "nombre": "Salchicha Suli De Pollo - 500 g",
+   "precio": 970,
+   "tamano": 0.5,
+   "url": "https://www.maxipali.co.cr/salchicha-suli-de-pollo-500-g-3/p"
+  },
+  {
    "producto": "leche",
    "tienda": "Maxi Palí",
    "nombre": "Leche Semidescremada Dos Pinos Pasteurizada Y Homogenizada - 670ml",
    "precio": 470,
    "tamano": 0.67,
    "url": "https://www.maxipali.co.cr/leche-dos-pinos-homogeniz-pre-pack-670ml-2/p"
+  },
+  {
+   "producto": "leche en polvo",
+   "tienda": "Maxi Palí",
+   "nombre": "Leche Entera Sabemas Polvo - 350 g",
+   "precio": 2000,
+   "tamano": 0.35,
+   "url": "https://www.maxipali.co.cr/leche-sabemas-entera-polvo-350-g-6/p"
+  },
+  {
+   "producto": "queso Turrialba",
+   "tienda": "Maxi Palí",
+   "nombre": "Queso Dos Pinos fresco tipo Turrialba - 500 g",
+   "precio": 2620,
+   "tamano": 0.5,
+   "url": "https://www.maxipali.co.cr/queso-fresco-tipo-turrialba-500-g-8/p"
   },
   {
    "producto": "queso fresco",
@@ -1228,10 +1364,10 @@
   {
    "producto": "mantequilla",
    "tienda": "Maxi Palí",
-   "nombre": "Mantequilla Dos Pinos Light Untable - 210 g",
-   "precio": 1690,
-   "tamano": 0.21,
-   "url": "https://www.maxipali.co.cr/mantequilla-dos-pinos-light-0-grasa-210-g/p"
+   "nombre": "Mantequilla Dutch Farms Sin Sal - 454 g",
+   "precio": 3300,
+   "tamano": 0.454,
+   "url": "https://www.maxipali.co.cr/dutchfarmsmantequillasinsal-454-g-4/p"
   },
   {
    "producto": "huevos",
@@ -1292,10 +1428,10 @@
   {
    "producto": "frijoles negros",
    "tienda": "Maxi Palí",
-   "nombre": "Frijoles Ducal negros enteros - 1820 g",
-   "precio": 1560,
-   "tamano": 1.82,
-   "url": "https://www.maxipali.co.cr/frijoles-ducal-negros-enteros-1820-g-7/p"
+   "nombre": "Frijoles Negros Indiana - 3000 g",
+   "precio": 3650,
+   "tamano": 3,
+   "url": "https://www.maxipali.co.cr/frijoles-negros-indiana-3000-g-2/p"
   },
   {
    "producto": "lentejas",
@@ -1330,12 +1466,28 @@
    "url": "https://www.maxipali.co.cr/frijol-ducal-negro-molido-doypack-794-g-0/p"
   },
   {
+   "producto": "garbanzos",
+   "tienda": "Maxi Palí",
+   "nombre": "Garbanzos Calvo - 800 g",
+   "precio": 1100,
+   "tamano": 0.8,
+   "url": "https://www.maxipali.co.cr/garbanzos-calvo-800gr-8/p"
+  },
+  {
    "producto": "arroz integral",
    "tienda": "Maxi Palí",
    "nombre": "Arroz integral Indiana 99% grano entero - 1000 g",
    "precio": 1050,
    "tamano": 1,
    "url": "https://www.maxipali.co.cr/arroz-integral-indiana-99-grano-entero-1000-g/p"
+  },
+  {
+   "producto": "salsa Lizano",
+   "tienda": "Maxi Palí",
+   "nombre": "Salsa Criolla Lizano Suave Botella - 625 ml",
+   "precio": 1750,
+   "tamano": 0.625,
+   "url": "https://www.maxipali.co.cr/salsa-criolla-lizano-suave-botella-625-ml-1/p"
   },
   {
    "producto": "aceite de cocina",
