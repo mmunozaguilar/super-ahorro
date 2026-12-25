@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "precios": [
   {
    "producto": "tomate",
@@ -18,20 +18,20 @@
    "url": "https://www.walmart.co.cr/cebolla-morada-kilo-a-unidades-por-kg-aproximadamente-4/p"
   },
   {
+   "producto": "papa",
+   "tienda": "Walmart",
+   "nombre": "Papa Blanca Nacional Kilo - 4 Unidades Por Kilo Aproximadamente",
+   "precio": 830,
+   "tamano": 1,
+   "url": "https://www.walmart.co.cr/papa-blanca-nacional-kilo-cr-17mar25/p"
+  },
+  {
    "producto": "zanahoria",
    "tienda": "Walmart",
    "nombre": "Zanahoria Suelta kilo - 4 Unidades Aproximadamente",
    "precio": 880,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/zanahoria-kg-a-unidades-por-kg-aproximadamente-5/p"
-  },
-  {
-   "producto": "lechuga",
-   "tienda": "Walmart",
-   "nombre": "Lechuga Americana unidad",
-   "precio": 190,
-   "tamano": 1,
-   "url": "https://www.walmart.co.cr/lechuga-americana-unidad-2/p"
   },
   {
    "producto": "naranja",
@@ -308,10 +308,10 @@
   {
    "producto": "garbanzos",
    "tienda": "Walmart",
-   "nombre": "Garbanzos Calvo - 800 g",
-   "precio": 1100,
+   "nombre": "Garbanzos Toños enlatados - 800 g",
+   "precio": 1310,
    "tamano": 0.8,
-   "url": "https://www.walmart.co.cr/garbanzos-calvo-800gr-8/p"
+   "url": "https://www.walmart.co.cr/garbanzos-tonos-800gr/p"
   },
   {
    "producto": "arroz integral",
@@ -348,10 +348,10 @@
   {
    "producto": "atún en lata",
    "tienda": "Walmart",
-   "nombre": "Atún Costa Azul en Trocitos en Aceite - 140 g",
-   "precio": 960,
+   "nombre": "Atún Sardimar trozos maíz dulce Kids - 105 g",
+   "precio": 860,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/atun-costazul-trocitos-aceite-140g-4169-6-6/p"
+   "url": "https://www.walmart.co.cr/atun-sardimar-trozos-sardikids-maiz-dul-lite-105gr/p"
   },
   {
    "producto": "sal",
@@ -1076,10 +1076,10 @@
   {
    "producto": "gaseosa",
    "tienda": "Masxmenos",
-   "nombre": "Gaseosa 7UP Lima Limón Pet - 2.5L",
-   "precio": 990,
+   "nombre": "Gaseosa Pepsi Cola Zero Pet - 2.5L",
+   "precio": 1000,
    "tamano": 2.5,
-   "url": "https://www.masxmenos.cr/refresco-gas-7up-lima-limon-pet-2500ml-3/p"
+   "url": "https://www.masxmenos.cr/gaseosa-pepsi-black-2500ml-4/p"
   },
   {
    "producto": "frescos de paquete",
@@ -1124,10 +1124,10 @@
   {
    "producto": "papel higiénico",
    "tienda": "Masxmenos",
-   "nombre": "Papel Higiénico Supermax Doble Hoja - 12 Rollos",
-   "precio": 2700,
-   "tamano": 12,
-   "url": "https://www.masxmenos.cr/sm-papel-higienico-5/p"
+   "nombre": "Papel Higiénico Rosal Black Edition, Doble Hoja - 32 Rollos",
+   "precio": 6480,
+   "tamano": 32,
+   "url": "https://www.masxmenos.cr/papel-higienico-rosal-black-2p-350h-32r/p"
   },
   {
    "producto": "shampoo",
@@ -1420,18 +1420,18 @@
   {
    "producto": "arroz",
    "tienda": "Maxi Palí",
-   "nombre": "Arroz Sabemas Semi Entero 80% Grano Entero - 5000 g",
-   "precio": 2240,
-   "tamano": 5,
-   "url": "https://www.maxipali.co.cr/arroz-sabemas-semi-entero-80-grano-entero-5000-g/p"
+   "nombre": "Arroz Sabemás 91% Grano Entero - 8 kg",
+   "precio": 4090,
+   "tamano": 8,
+   "url": "https://www.maxipali.co.cr/arroz-sabemas-91-grano-entero-8-kg-0/p"
   },
   {
    "producto": "frijoles negros",
    "tienda": "Maxi Palí",
-   "nombre": "Frijoles Negros Indiana - 3000 g",
-   "precio": 3650,
-   "tamano": 3,
-   "url": "https://www.maxipali.co.cr/frijoles-negros-indiana-3000-g-2/p"
+   "nombre": "Frijoles Ducal negros enteros - 1820 g",
+   "precio": 1560,
+   "tamano": 1.82,
+   "url": "https://www.maxipali.co.cr/frijoles-ducal-negros-enteros-1820-g-7/p"
   },
   {
    "producto": "lentejas",
@@ -1540,10 +1540,10 @@
   {
    "producto": "vinagre",
    "tienda": "Maxi Palí",
-   "nombre": "Vinagre Suli Claro - 3700 ml",
-   "precio": 1410,
-   "tamano": 3.7,
-   "url": "https://www.maxipali.co.cr/suli-vinagre-claro-3700-ml-1708-6-2/p"
+   "nombre": "Vinagre Columbia - 3650ml",
+   "precio": 3600,
+   "tamano": 3.65,
+   "url": "https://www.maxipali.co.cr/vinagre-columbia-3650ml/p"
   },
   {
    "producto": "galletas María",
@@ -1636,10 +1636,10 @@
   {
    "producto": "café molido",
    "tienda": "Maxi Palí",
-   "nombre": "Café Los Gemelos molido - 200 g",
-   "precio": 960,
-   "tamano": 0.2,
-   "url": "https://www.maxipali.co.cr/cafe-los-gemelos-mezcla-molido-200-gr-4/p"
+   "nombre": "Café Great Value Tostado y Molido - 1000 g",
+   "precio": 6080,
+   "tamano": 1,
+   "url": "https://www.maxipali.co.cr/cafe-great-value-tostado-y-molido-1000-g/p"
   },
   {
    "producto": "jugo de naranja",
