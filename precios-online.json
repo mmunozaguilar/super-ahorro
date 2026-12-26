@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "precios": [
   {
    "producto": "tomate",
@@ -16,14 +16,6 @@
    "precio": 892,
    "tamano": 1,
    "url": "https://www.walmart.co.cr/cebolla-morada-kilo-a-unidades-por-kg-aproximadamente-4/p"
-  },
-  {
-   "producto": "papa",
-   "tienda": "Walmart",
-   "nombre": "Papa Blanca Nacional Kilo - 4 Unidades Por Kilo Aproximadamente",
-   "precio": 830,
-   "tamano": 1,
-   "url": "https://www.walmart.co.cr/papa-blanca-nacional-kilo-cr-17mar25/p"
   },
   {
    "producto": "zanahoria",
@@ -178,14 +170,6 @@
    "url": "https://www.walmart.co.cr/leche-liquida-dos-pinos-caja/p"
   },
   {
-   "producto": "leche en polvo",
-   "tienda": "Walmart",
-   "nombre": "Leche Entera Coronado En Polvo Instantánea 100% De Vaca - 1.5kg",
-   "precio": 8170,
-   "tamano": 1.5,
-   "url": "https://www.walmart.co.cr/leche-coronado-polvo-entera-1500gr-2/p"
-  },
-  {
    "producto": "queso Turrialba",
    "tienda": "Walmart",
    "nombre": "Queso Dos Pinos fresco tipo Turrialba - 500 g",
@@ -308,10 +292,10 @@
   {
    "producto": "garbanzos",
    "tienda": "Walmart",
-   "nombre": "Garbanzos Toños enlatados - 800 g",
-   "precio": 1310,
+   "nombre": "Garbanzos Calvo - 800 g",
+   "precio": 1100,
    "tamano": 0.8,
-   "url": "https://www.walmart.co.cr/garbanzos-tonos-800gr/p"
+   "url": "https://www.walmart.co.cr/garbanzos-calvo-800gr-8/p"
   },
   {
    "producto": "arroz integral",
@@ -348,10 +332,10 @@
   {
    "producto": "atún en lata",
    "tienda": "Walmart",
-   "nombre": "Atún Sardimar trozos maíz dulce Kids - 105 g",
-   "precio": 860,
+   "nombre": "Atún Costa Azul en Trocitos en Aceite - 140 g",
+   "precio": 960,
    "tamano": 1,
-   "url": "https://www.walmart.co.cr/atun-sardimar-trozos-sardikids-maiz-dul-lite-105gr/p"
+   "url": "https://www.walmart.co.cr/atun-costazul-trocitos-aceite-140g-4169-6-6/p"
   },
   {
    "producto": "sal",
@@ -924,10 +908,10 @@
   {
    "producto": "atún en lata",
    "tienda": "Masxmenos",
-   "nombre": "Atún Costa Azul en Trocitos en Aceite - 140 g",
-   "precio": 980,
+   "nombre": "Atún Sardimar trozos maíz dulce Kids - 105 g",
+   "precio": 860,
    "tamano": 1,
-   "url": "https://www.masxmenos.cr/atun-costazul-trocitos-aceite-140g-4169-6-6/p"
+   "url": "https://www.masxmenos.cr/atun-sardimar-trozos-sardikids-maiz-dul-lite-105gr/p"
   },
   {
    "producto": "sal",
@@ -956,10 +940,10 @@
   {
    "producto": "vinagre",
    "tienda": "Masxmenos",
-   "nombre": "Vinagre Suli Claro - 3700 ml",
-   "precio": 1490,
-   "tamano": 3.7,
-   "url": "https://www.masxmenos.cr/suli-vinagre-claro-3700-ml-1708-6-2/p"
+   "nombre": "Vinagre Alfaro Claro - 3750ml",
+   "precio": 1750,
+   "tamano": 3.75,
+   "url": "https://www.masxmenos.cr/vinagre-alfaro-claro-3750ml-4/p"
   },
   {
    "producto": "galletas María",
@@ -1332,10 +1316,10 @@
   {
    "producto": "leche",
    "tienda": "Maxi Palí",
-   "nombre": "Leche Semidescremada Dos Pinos Pasteurizada Y Homogenizada - 670ml",
-   "precio": 470,
-   "tamano": 0.67,
-   "url": "https://www.maxipali.co.cr/leche-dos-pinos-homogeniz-pre-pack-670ml-2/p"
+   "nombre": "Leche Semidescremada Fresca Coronado 2% Grasa - 946ml",
+   "precio": 680,
+   "tamano": 0.946,
+   "url": "https://www.maxipali.co.cr/leche-coronado-homogenea-semidescremada-2-grasa-946ml-2/p"
   },
   {
    "producto": "leche en polvo",
@@ -1420,10 +1404,10 @@
   {
    "producto": "arroz",
    "tienda": "Maxi Palí",
-   "nombre": "Arroz Sabemás 91% Grano Entero - 8 kg",
-   "precio": 4090,
-   "tamano": 8,
-   "url": "https://www.maxipali.co.cr/arroz-sabemas-91-grano-entero-8-kg-0/p"
+   "nombre": "Arroz Sabemas Semi Entero 80% Grano Entero - 5000 g",
+   "precio": 2240,
+   "tamano": 5,
+   "url": "https://www.maxipali.co.cr/arroz-sabemas-semi-entero-80-grano-entero-5000-g/p"
   },
   {
    "producto": "frijoles negros",
@@ -1532,10 +1516,10 @@
   {
    "producto": "mayonesa",
    "tienda": "Maxi Palí",
-   "nombre": "Mayonesa Kraft Real Mayo Tarro PET - 887 ml",
-   "precio": 2620,
-   "tamano": 0.887,
-   "url": "https://www.maxipali.co.cr/kraft-mayonnaise-12-850-g-6/p"
+   "nombre": "Mayonesa Great Value - 443 ml",
+   "precio": 1340,
+   "tamano": 0.443,
+   "url": "https://www.maxipali.co.cr/mayonesa-great-value-443-ml-4/p"
   },
   {
    "producto": "vinagre",
@@ -1604,10 +1588,10 @@
   {
    "producto": "cereal",
    "tienda": "Maxi Palí",
-   "nombre": "Cereal Suli Arroz Chocolate - 500 g",
+   "nombre": "Cereal Suli Hojuela Chocolate - 500 g",
    "precio": 1000,
    "tamano": 0.5,
-   "url": "https://www.maxipali.co.cr/cereal-suli-arroz-chocolate-500gr-4/p"
+   "url": "https://www.maxipali.co.cr/cereal-suli-hojuela-chocolate-500g-4/p"
   },
   {
    "producto": "mermelada",
